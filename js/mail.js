@@ -4,7 +4,7 @@
 // (for the copy fallback) keeps every line. Nothing is sent: the visitor's mail app does that — and the
 // mail app is the only place anyone types (founder, 2026-09-28): the site itself only offers choices.
 
-import { MAIL, SVC, MAIL_COPY } from './text.js?v=31783de3e240';
+import { MAIL, SVC, MAIL_COPY } from './text.js?v=52f09691b565';
 
 export const MAILTO_LIMIT = 1800;
 // the disclosure over the demo's counts (ship card and mail): these numbers come from a browser simulation
@@ -20,7 +20,7 @@ const cps = (s) => Array.from(s);
 const clip = (s, n) => { const a = cps(s); return a.length > n ? a.slice(0, n).join('') + '…' : s; };
 const oneLine = (s) => s.replace(/\s+/g, ' ').trim();
 
-// mailto:cs@rootkernel.xyz?subject=…&body=… with CRLF (%0D%0A) between lines.
+// mailto:contact@rootkernel.xyz?subject=…&body=… with CRLF (%0D%0A) between lines.
 export function mailtoURL(subject, lines) {
   const body = lines.flatMap((t) => String(t).split(/\r\n|\r|\n/)).map(encodeURIComponent).join('%0D%0A');
   return `mailto:${MAIL}?subject=${encodeURIComponent(subject)}&body=${body}`;

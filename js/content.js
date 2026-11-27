@@ -2,7 +2,7 @@
 // Every founder line, tool name, release line and guardrail string comes from here.
 // Do not retype these strings in other modules; import them.
 
-export const MAIL = 'cs@rootkernel.xyz';
+export const MAIL = 'contact@rootkernel.xyz';
 export const GITHUB = 'https://github.com/irootkernel';
 export const repoUrl = (repo) => `${GITHUB}/${repo}`;
 // a released product's Google Play listing, from its package (PRODUCTS[].play)

@@ -1,7 +1,7 @@
 // scenarios/consult.js — 03 AI · AI 전환(AX) 구축, the development side: a first-draft diagnosis of a team's AI development system (A SC.consult).
 // Taps only (founder, 2026-09-28): after delivery each checkpoint folds open ("How to verify") — an accordion, nothing typed.
-import { COPY, gateSubAt } from '../content.js?v=31783de3e240';
-import { tx, esc, topic, genericRevise, reviseWith } from '../studio/studio.js?v=31783de3e240';
+import { COPY, gateSubAt } from '../content.js?v=52f09691b565';
+import { tx, esc, topic, genericRevise, reviseWith } from '../studio/studio.js?v=52f09691b565';
 
 function closestOf(ctx = {}) {
   if (ctx.closest !== undefined) return ctx.closest || null;
