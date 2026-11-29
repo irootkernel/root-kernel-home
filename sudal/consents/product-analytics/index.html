@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sudal 서비스 이용 분석 및 기능 개선 실험 동의 · Sudal Product Analytics &amp; Feature Experiment Consent</title>
+<meta name="description" content="Sudal 서비스 이용 분석 및 기능 개선 실험 선택 동의서. Sudal Product Analytics &amp; Feature Experiment Consent in Korean and English.">
+<link rel="canonical" href="https://rootkernel.xyz/sudal/consents/product-analytics/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="/favicon.ico">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121314" media="(prefers-color-scheme: dark)">
+<script>
+  // Prefer the URL language (including section links), then the browser language.
+  // With scripting disabled, both articles appear in document order.
+  (function () {
+    var root = document.documentElement;
+    function pick() {
+      var match = /^(ko|en)(?:-|$)/.exec(location.hash.slice(1));
+      var lang = match ? match[1] : /^ko\b/i.test(navigator.language || '') ? 'ko' : 'en';
+      root.setAttribute('data-lang', lang);
+      root.lang = lang;
+    }
+    pick();
+    addEventListener('hashchange', function () {
+      pick();
+      var hash = location.hash;
+      if (hash === '#ko' || hash === '#en') {
+        scrollTo(0, 0);
+      } else if (/^#(?:ko|en)-/.test(hash)) {
+        var section = document.getElementById(hash.slice(1));
+        if (section) section.scrollIntoView();
+      }
+    });
+  })();
+</script>
+<style>
+  :root { --bg: #ffffff; --fg: #1d1d1f; --muted: #5f6368; --line: #e3e3e6; --panel: #f4f5f6; --accent: #0b7f7a; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #121314; --fg: #e8e8ea; --muted: #a2a5a9; --line: #2c2e31; --panel: #1b1d1f; --accent: #3fd0c9; }
+  }
+  html[data-lang="ko"] #en, html[data-lang="en"] #ko { display: none; }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--bg); color: var(--fg);
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", Pretendard, "Noto Sans KR", "Malgun Gothic", "Segoe UI", Roboto, system-ui, sans-serif;
+    font-size: 16px; line-height: 1.75; word-break: keep-all; overflow-wrap: anywhere;
+  }
+  main { max-width: 720px; margin: 0 auto; padding: 40px 20px 72px; }
+  article { min-width: 0; scroll-margin-top: 40px; }
+  html:not([data-lang]) article + article { margin-top: 96px; padding-top: 56px; border-top: 1px solid var(--line); }
+  .bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: 40px; font-size: 14px; }
+  .brand { min-width: 0; color: var(--fg); font-weight: 700; text-decoration: none; }
+  .lang { display: flex; flex-wrap: wrap; min-width: 0; gap: 4px; }
+  .lang a { min-width: 0; color: var(--muted); text-decoration: none; padding: 6px 12px; border-radius: 999px; }
+  .lang a[aria-current="true"] { color: var(--fg); background: var(--panel); font-weight: 600; }
+  h1 { font-size: 30px; line-height: 1.3; letter-spacing: -.02em; margin: 0 0 8px; }
+  .meta { color: var(--muted); font-size: 14px; margin: 0 0 32px; }
+  .meta > div { display: grid; grid-template-columns: minmax(0, 9em) minmax(0, 1fr); gap: 2px 16px; }
+  .meta dt { font-weight: 600; }
+  .meta dd { margin: 0; }
+  .notice, .summary { background: var(--panel); border-radius: 14px; padding: 20px 24px; margin: 28px 0 16px; }
+  .summary h2 { font-size: 16px; margin: 0 0 8px; }
+  .summary ul { margin: 0; }
+  section, h3 { scroll-margin-top: 24px; }
+  h2 { font-size: 19px; line-height: 1.45; margin: 44px 0 12px; }
+  h2 .n { color: var(--accent); margin-right: .5em; font-variant-numeric: tabular-nums; }
+  h3 { font-size: 16px; margin: 24px 0 8px; }
+  p, ol, ul { margin: 0 0 14px; }
+  ol { padding-left: 1.8em; }
+  ul { padding-left: 1.2em; }
+  li + li { margin-top: 6px; }
+  li > ul, li > ol { margin-top: 6px; }
+  a { color: var(--accent); text-underline-offset: 2px; }
+  .table-wrap { overflow-x: auto; max-width: 100%; -webkit-overflow-scrolling: touch; margin: 0 0 16px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.6; }
+  th, td { min-width: 9rem; padding: 10px 12px; border: 1px solid var(--line); text-align: left; vertical-align: top; }
+  th { background: var(--panel); }
+  footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+  footer p { margin: 0 0 4px; }
+  @media (max-width: 560px) {
+    main { padding-top: 24px; }
+    h1 { font-size: 26px; }
+    .meta > div { grid-template-columns: minmax(0, 1fr); margin-bottom: 6px; }
+  }
+  @media print { .lang { display: none; } }
+</style>
+</head>
+<body>
+<main>
+
+<article id="ko" lang="ko">
+  <header>
+    <div class="bar">
+      <a class="brand" href="/">루트커널</a>
+      <nav class="lang" aria-label="언어"><a href="#ko" aria-current="true">한국어</a><a href="#en" lang="en">English</a></nav>
+    </div>
+    <h1>Sudal 서비스 이용 분석 및 기능 개선 실험 동의 (선택)</h1>
+    <dl class="meta">
+      <div><dt>개인정보처리자</dt><dd>루트커널(Root Kernel)</dd></div>
+      <div><dt>대표자</dt><dd>정영훈</dd></div>
+      <div><dt>서비스명</dt><dd>Sudal</dd></div>
+      <div><dt>공개 URL</dt><dd><a href="https://rootkernel.xyz/sudal/consents/product-analytics/">https://rootkernel.xyz/sudal/consents/product-analytics/</a></dd></div>
+      <div><dt>버전</dt><dd><code>sudal-product-analytics-2026-12-01</code></dd></div>
+      <div><dt>공고일</dt><dd><time datetime="2026-12-01T00:00:00+09:00">2026년 12월 1일</time></dd></div>
+      <div><dt>시행일</dt><dd><time datetime="2026-12-01T00:00:00+09:00">2026년 12월 1일</time></dd></div>
+    </dl>
+  </header>
+
+  <p>루트커널(Root Kernel, 이하 “회사”)은 이용자가 선택적으로 동의한 경우에 한하여 Sudal 앱과 웹 서비스의
+  사용성 개선, 제품 지표 분석 및 기능 개선 실험을 위해 아래와 같이 개인정보를 수집·이용합니다.</p>
+
+  <section id="ko-1" aria-labelledby="ko-1-heading">
+    <h2 id="ko-1-heading"><span class="n">1.</span> 수집·이용 목적</h2>
+    <ul>
+      <li>Sudal 앱 및 웹 서비스의 화면 이용 흐름, 기능 사용성 및 오류 패턴 분석</li>
+      <li>서비스 품질 개선을 위한 제품 지표 집계</li>
+      <li>신규 UI·기능의 효과를 비교·검증하기 위한 기능 개선 실험(A/B 테스트) 운영 및 결과 평가</li>
+    </ul>
+  </section>
+
+  <section id="ko-2" aria-labelledby="ko-2-heading">
+    <h2 id="ko-2-heading"><span class="n">2.</span> 수집·이용 항목</h2>
+    <ul>
+      <li><strong>제한된 서비스 이용 이벤트:</strong> 사전에 허용된 화면 노출, 버튼·기능 이용, 흐름 완료·이탈 여부, 발생 시각,
+      앱·웹 플랫폼과 버전, 제한된 이벤트 속성</li>
+      <li><strong>기능 개선 실험 정보:</strong> 실험 식별자, 배정된 실험안(variant), 배정 시각 및 실험 노출 시각</li>
+      <li><strong>계정 연결 정보:</strong> 내부 회원 ID 또는 분석용 내부 식별값(보유기간 종료·철회·탈퇴 시 아래 4. 보유 및 이용기간에 따라 삭제 또는 분리)</li>
+    </ul>
+    <p>회사는 본 동의에 따른 분석 및 실험 정보에 <strong>자유 입력 텍스트(공동 메모·문의 내용), 퀴즈 답안 원문,
+      공동 사진·프로필 이미지 원본, 결제 원문·구매 토큰·영수증, 위치 좌표, 제3자 광고식별자(IDFA/AAID)</strong>를
+    포함하지 않습니다.</p>
+  </section>
+
+  <section id="ko-3" aria-labelledby="ko-3-heading">
+    <h2 id="ko-3-heading"><span class="n">3.</span> 처리 방식 및 외부 제공 여부</h2>
+    <ul>
+      <li>본 동의에 따라 수집되는 정보는 회사 자체 서버 및 Google Cloud 서울 리전(<code>asia-northeast3</code>) 인프라에서
+      처리하며, 제3자 광고 네트워크나 외부 분석 도구(Firebase Analytics 등)로 제공·전송하지 않습니다.</li>
+      <li>인프라 운영 위탁에 관한 세부 사항은 <a href="/sudal/privacy/">Sudal 개인정보 처리방침</a> 제9조를 따릅니다.</li>
+    </ul>
+  </section>
+
+  <section id="ko-4" aria-labelledby="ko-4-heading">
+    <h2 id="ko-4-heading"><span class="n">4.</span> 보유 및 이용기간</h2>
+    <div class="table-wrap" role="region" aria-label="표 · 4. 보유 및 이용기간" tabindex="0">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">구분</th>
+            <th scope="col">보유 및 이용기간</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>원시 이용 행동 이벤트, 실험 배정 및 실험 노출 기록</td>
+            <td>생성일부터 <strong>최대 90일</strong> 보유 후 파기</td>
+          </tr>
+          <tr>
+            <td>동의 철회 또는 회원 탈퇴 시 계정에 연결된 원시 행동·실험 기록</td>
+            <td>신규 수집·노출 기록을 <strong>즉시 중단</strong>하고 <strong>최대 24시간 이내 삭제</strong></td>
+          </tr>
+          <tr>
+            <td>재연결 키가 없는 불가역 집계 통계 및 탈퇴 시 원계정 비연결 파생 통계 1건</td>
+            <td>생성일부터 <strong>최대 24개월</strong></td>
+          </tr>
+          <tr>
+            <td>선택 동의·철회 이력 증빙</td>
+            <td>회원 탈퇴 후 <strong>3년</strong> 분리 보관(재가입한 새 계정과 미연결)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="ko-5" aria-labelledby="ko-5-heading">
+    <h2 id="ko-5-heading"><span class="n">5.</span> 동의 거부 권리, 철회 방법 및 불이익</h2>
+    <ol>
+      <li>본 동의는 <strong>선택사항</strong>이며 기본값은 비동의·비활성화 상태입니다.</li>
+      <li>동의를 거부하거나 추후 철회하더라도 Sudal 가입·로그인 및 모든 핵심 서비스 기능(퀴즈, Space, 비교,
+      공동 기록, Pearl 등)을 제한 없이 이용할 수 있습니다.</li>
+      <li>미동의 또는 철회 상태의 이용자에게는 기능 개선 실험의 <strong>기본안(control)</strong>이 고정 제공되며,
+      실험 노출 기록과 인증된 행동 이벤트는 수집하지 않습니다.</li>
+      <li>이용자는 앱 및 웹의 설정 화면에서 언제든 본 동의를 독립적으로 켜거나 끌 수 있습니다.</li>
+      <li>동의를 철회하면 클라이언트의 미전송 이벤트 큐를 즉시 중단하고, 서버에서 신규 수집 차단 및 기존
+      원시 행동·실험 기록의 24시간 이내 삭제 절차를 진행합니다.</li>
+    </ol>
+  </section>
+
+  <section id="ko-6" aria-labelledby="ko-6-heading">
+    <h2 id="ko-6-heading"><span class="n">6.</span> 문의처 및 관련 문서</h2>
+    <ul>
+      <li><strong>개인정보 보호책임자:</strong> 정영훈 (루트커널 대표)</li>
+      <li><strong>이메일:</strong> <a href="mailto:contact@rootkernel.xyz">contact@rootkernel.xyz</a></li>
+      <li><strong>전화번호:</strong> 010-2516-1729</li>
+      <li><strong>주소:</strong> 서울특별시 구로구 오류로 36-25, 서울50플러스재단 1층 공유오피스 힘나</li>
+      <li><strong>관련 문서:</strong> <a href="/sudal/privacy/">Sudal 개인정보 처리방침</a>, <a href="/sudal/terms/">Sudal 서비스 이용약관</a></li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>루트커널 · 대표 정영훈</p>
+    <p>사업자등록번호 838-78-00573 · 통신판매업 신고번호 제 2026-서울구로-1241 호</p>
+    <p><a href="/">rootkernel.xyz</a></p>
+  </footer>
+</article>
+
+<article id="en" lang="en">
+  <header>
+    <div class="bar">
+      <a class="brand" href="/en/">Root Kernel</a>
+      <nav class="lang" aria-label="Language"><a href="#ko" lang="ko">한국어</a><a href="#en" aria-current="true">English</a></nav>
+    </div>
+    <h1>Sudal Product Analytics &amp; Feature Experiment Consent (Optional)</h1>
+    <dl class="meta">
+      <div><dt>Personal information controller</dt><dd>Root Kernel (루트커널)</dd></div>
+      <div><dt>Representative</dt><dd>Yeonghun Jeong</dd></div>
+      <div><dt>Service</dt><dd>Sudal</dd></div>
+      <div><dt>Public URL</dt><dd><a href="https://rootkernel.xyz/sudal/consents/product-analytics/">https://rootkernel.xyz/sudal/consents/product-analytics/</a></dd></div>
+      <div><dt>Version</dt><dd><code>sudal-product-analytics-2026-12-01</code></dd></div>
+      <div><dt>Publication date</dt><dd><time datetime="2026-12-01T00:00:00+09:00">December 1, 2026</time></dd></div>
+      <div><dt>Effective date</dt><dd><time datetime="2026-12-01T00:00:00+09:00">December 1, 2026</time></dd></div>
+    </dl>
+  </header>
+
+  <p class="notice">In the event of any discrepancy or conflict in interpretation between the Korean and English versions, the Korean version shall prevail.</p>
+  <p>Only where a User gives optional consent, Root Kernel (the “Company”) collects and uses personal information as described below to improve usability, analyze product metrics, and run feature experiments for the Sudal app and web Service.</p>
+
+  <section id="en-1" aria-labelledby="en-1-heading">
+    <h2 id="en-1-heading"><span class="n">1.</span> Purposes of collection and use</h2>
+    <ul>
+      <li>Analyzing how Users move through screens, feature usability, and error patterns in the Sudal app and web Service</li>
+      <li>Aggregating product metrics to improve Service quality</li>
+      <li>Running and evaluating feature experiments (A/B tests) to compare and verify the effectiveness of new interfaces and features</li>
+    </ul>
+  </section>
+
+  <section id="en-2" aria-labelledby="en-2-heading">
+    <h2 id="en-2-heading"><span class="n">2.</span> Information collected and used</h2>
+    <ul>
+      <li><strong>Limited Service usage events:</strong> Preapproved screen views, button and feature usage, completion or abandonment of a flow, event times, app and web platforms and versions, and limited event properties</li>
+      <li><strong>Feature experiment information:</strong> Experiment identifier, assigned variant, assignment time, and exposure time</li>
+      <li><strong>Account-linking information:</strong> Internal member ID or an internal analytics identifier (deleted or separated when the retention period ends, consent is withdrawn, or the account closes, as described in Section 4)</li>
+    </ul>
+    <p>The Company does not include <strong>free-text entries (shared notes or inquiry content), original quiz answers, original shared photos or profile images, raw payment data, purchase tokens or receipts, location coordinates, or third-party advertising identifiers (IDFA/AAID)</strong> in the analytics and experiment information covered by this consent.</p>
+  </section>
+
+  <section id="en-3" aria-labelledby="en-3-heading">
+    <h2 id="en-3-heading"><span class="n">3.</span> Processing and external disclosure</h2>
+    <ul>
+      <li>Information collected under this consent is processed on the Company’s servers and infrastructure in the Google Cloud Seoul region (<code>asia-northeast3</code>). The Company does not disclose or transmit it to third-party advertising networks or external analytics tools such as Firebase Analytics.</li>
+      <li>See Section 9 of the <a href="/sudal/privacy/#en">Sudal Privacy Policy</a> for details on outsourced infrastructure operations.</li>
+    </ul>
+  </section>
+
+  <section id="en-4" aria-labelledby="en-4-heading">
+    <h2 id="en-4-heading"><span class="n">4.</span> Retention and use periods</h2>
+    <div class="table-wrap" role="region" aria-label="Table · 4. Retention and use periods" tabindex="0">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Category</th>
+            <th scope="col">Retention and use period</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Raw usage behavior events and experiment assignment and exposure records</td>
+            <td>Destroyed after retention for <strong>up to 90 days</strong> from creation</td>
+          </tr>
+          <tr>
+            <td>Account-linked raw behavior and experiment records when consent is withdrawn or the account closes</td>
+            <td>New collection and exposure recording <strong>stop immediately</strong> and the records are <strong>deleted within 24 hours</strong></td>
+          </tr>
+          <tr>
+            <td>Irreversible aggregate statistics with no relinking key and one derived statistic on account closure that is not linked to the original account</td>
+            <td><strong>Up to 24 months</strong> from creation</td>
+          </tr>
+          <tr>
+            <td>Proof of optional consent and withdrawal history</td>
+            <td>Kept separately for <strong>3 years</strong> after account closure and not linked to a new account created on re-registration</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="en-5" aria-labelledby="en-5-heading">
+    <h2 id="en-5-heading"><span class="n">5.</span> Right to refuse, how to withdraw, and effects</h2>
+    <ol>
+      <li>This consent is <strong>optional</strong>. Consent is off and the feature is disabled by default.</li>
+      <li>Users who refuse or later withdraw consent can still register, sign in, and access all core Sudal features, including quizzes, Space, comparisons, shared records, and Pearl, without restriction.</li>
+      <li>Users who have not consented or have withdrawn consent always receive the <strong>control variant</strong> in feature experiments. The Company does not collect experiment exposures or authenticated behavior events for those Users.</li>
+      <li>Users can independently turn this consent on or off at any time in app or web settings.</li>
+      <li>On withdrawal, the client immediately stops the queue of unsent events. The server blocks new collection and initiates the procedure to delete existing raw behavior and experiment records within 24 hours.</li>
+    </ol>
+  </section>
+
+  <section id="en-6" aria-labelledby="en-6-heading">
+    <h2 id="en-6-heading"><span class="n">6.</span> Contact and related documents</h2>
+    <ul>
+      <li><strong>Privacy officer:</strong> Yeonghun Jeong (Chief Executive Officer of Root Kernel)</li>
+      <li><strong>Email:</strong> <a href="mailto:contact@rootkernel.xyz">contact@rootkernel.xyz</a></li>
+      <li><strong>Phone:</strong> 010-2516-1729</li>
+      <li><strong>Address:</strong> Himna Shared Office, 1st floor, Seoul 50 Plus Foundation, 36-25 Oryu-ro, Guro-gu, Seoul, Republic of Korea</li>
+      <li><strong>Related documents:</strong> <a href="/sudal/privacy/#en">Sudal Privacy Policy</a>, <a href="/sudal/terms/#en">Sudal Terms of Service</a></li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>Root Kernel · Chief Executive Officer Yeonghun Jeong</p>
+    <p>Business registration no. 838-78-00573 · Mail-order business registration no. No. 2026-서울구로-1241 (2026 Seoul Guro 1241)</p>
+    <p><a href="/en/">rootkernel.xyz</a></p>
+  </footer>
+</article>
+
+</main>
+</body>
+</html>

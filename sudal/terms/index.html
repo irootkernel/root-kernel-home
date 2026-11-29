@@ -1,0 +1,1200 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sudal 서비스 이용약관 · Sudal Terms of Service</title>
+<meta name="description" content="Sudal 서비스 이용약관 및 영문 번역. Sudal Terms of Service in Korean and English.">
+<link rel="canonical" href="https://rootkernel.xyz/sudal/terms/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="/favicon.ico">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121314" media="(prefers-color-scheme: dark)">
+<script>
+  // Prefer the URL language (including section links), then the browser language.
+  // With scripting disabled, both articles appear in document order.
+  (function () {
+    var root = document.documentElement;
+    function pick() {
+      var match = /^(ko|en)(?:-|$)/.exec(location.hash.slice(1));
+      var lang = match ? match[1] : /^ko\b/i.test(navigator.language || '') ? 'ko' : 'en';
+      root.setAttribute('data-lang', lang);
+      root.lang = lang;
+    }
+    pick();
+    addEventListener('hashchange', function () {
+      pick();
+      var hash = location.hash;
+      if (hash === '#ko' || hash === '#en') {
+        scrollTo(0, 0);
+      } else if (/^#(?:ko|en)-/.test(hash)) {
+        var section = document.getElementById(hash.slice(1));
+        if (section) section.scrollIntoView();
+      }
+    });
+  })();
+</script>
+<style>
+  :root { --bg: #ffffff; --fg: #1d1d1f; --muted: #5f6368; --line: #e3e3e6; --panel: #f4f5f6; --accent: #0b7f7a; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #121314; --fg: #e8e8ea; --muted: #a2a5a9; --line: #2c2e31; --panel: #1b1d1f; --accent: #3fd0c9; }
+  }
+  html[data-lang="ko"] #en, html[data-lang="en"] #ko { display: none; }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--bg); color: var(--fg);
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", Pretendard, "Noto Sans KR", "Malgun Gothic", "Segoe UI", Roboto, system-ui, sans-serif;
+    font-size: 16px; line-height: 1.75; word-break: keep-all; overflow-wrap: anywhere;
+  }
+  main { max-width: 720px; margin: 0 auto; padding: 40px 20px 72px; }
+  article { min-width: 0; scroll-margin-top: 40px; }
+  html:not([data-lang]) article + article { margin-top: 96px; padding-top: 56px; border-top: 1px solid var(--line); }
+  .bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: 40px; font-size: 14px; }
+  .brand { min-width: 0; color: var(--fg); font-weight: 700; text-decoration: none; }
+  .lang { display: flex; flex-wrap: wrap; min-width: 0; gap: 4px; }
+  .lang a { min-width: 0; color: var(--muted); text-decoration: none; padding: 6px 12px; border-radius: 999px; }
+  .lang a[aria-current="true"] { color: var(--fg); background: var(--panel); font-weight: 600; }
+  h1 { font-size: 30px; line-height: 1.3; letter-spacing: -.02em; margin: 0 0 8px; }
+  .meta { color: var(--muted); font-size: 14px; margin: 0 0 32px; }
+  .meta > div { display: grid; grid-template-columns: minmax(0, 9em) minmax(0, 1fr); gap: 2px 16px; }
+  .meta dt { font-weight: 600; }
+  .meta dd { margin: 0; }
+  .notice, .summary { background: var(--panel); border-radius: 14px; padding: 20px 24px; margin: 28px 0 16px; }
+  .summary h2 { font-size: 16px; margin: 0 0 8px; }
+  .summary ul { margin: 0; }
+  section, h3 { scroll-margin-top: 24px; }
+  h2 { font-size: 19px; line-height: 1.45; margin: 44px 0 12px; }
+  h2 .n { color: var(--accent); margin-right: .5em; font-variant-numeric: tabular-nums; }
+  h3 { font-size: 16px; margin: 24px 0 8px; }
+  p, ol, ul { margin: 0 0 14px; }
+  ol { padding-left: 1.8em; }
+  ul { padding-left: 1.2em; }
+  li + li { margin-top: 6px; }
+  li > ul, li > ol { margin-top: 6px; }
+  a { color: var(--accent); text-underline-offset: 2px; }
+  .table-wrap { overflow-x: auto; max-width: 100%; -webkit-overflow-scrolling: touch; margin: 0 0 16px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.6; }
+  th, td { min-width: 9rem; padding: 10px 12px; border: 1px solid var(--line); text-align: left; vertical-align: top; }
+  th { background: var(--panel); }
+  footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+  footer p { margin: 0 0 4px; }
+  @media (max-width: 560px) {
+    main { padding-top: 24px; }
+    h1 { font-size: 26px; }
+    .meta > div { grid-template-columns: minmax(0, 1fr); margin-bottom: 6px; }
+  }
+  @media print { .lang { display: none; } }
+</style>
+</head>
+<body>
+<main>
+
+<article id="ko" lang="ko">
+  <header>
+    <div class="bar">
+      <a class="brand" href="/">루트커널</a>
+      <nav class="lang" aria-label="언어"><a href="#ko" aria-current="true">한국어</a><a href="#en" lang="en">English</a></nav>
+    </div>
+    <h1>Sudal 서비스 이용약관</h1>
+    <dl class="meta">
+      <div><dt>서비스 제공자</dt><dd>루트커널(Root Kernel)</dd></div>
+      <div><dt>대표자</dt><dd>정영훈</dd></div>
+      <div><dt>주소</dt><dd>서울특별시 구로구 오류로 36-25, 서울50플러스재단 1층 공유오피스 힘나</dd></div>
+      <div><dt>고객지원</dt><dd><a href="mailto:contact@rootkernel.xyz">contact@rootkernel.xyz</a> / <a href="tel:010-2516-1729">010-2516-1729</a></dd></div>
+      <div><dt>사업자등록번호</dt><dd>838-78-00573</dd></div>
+      <div><dt>통신판매업 신고번호</dt><dd>제 2026-서울구로-1241 호</dd></div>
+      <div><dt>공개 URL</dt><dd><a href="https://rootkernel.xyz/sudal/terms/">https://rootkernel.xyz/sudal/terms/</a></dd></div>
+      <div><dt>버전</dt><dd><code>sudal-terms-2026-12-01</code></dd></div>
+      <div><dt>공고일</dt><dd><time datetime="2026-12-01T00:00:00+09:00">2026년 12월 1일</time></dd></div>
+      <div><dt>시행일</dt><dd><time datetime="2026-12-01T00:00:00+09:00">2026년 12월 1일</time></dd></div>
+    </dl>
+  </header>
+
+  <p>루트커널(Root Kernel, 이하 “회사”)이 제공하는 Sudal 서비스를 이용해 주셔서 감사합니다.
+  이 약관은 서비스 이용과 관련하여 회사와 이용자 사이의 권리, 의무 및 책임사항을 정합니다.</p>
+
+  <section id="ko-1" aria-labelledby="ko-1-heading">
+    <h2 id="ko-1-heading"><span class="n">제1조</span> (목적)</h2>
+    <p>이 약관은 회사가 제공하는 Sudal 모바일 애플리케이션, 웹 서비스 및 이에 부수하는 고객지원·결제·법적 고지 서비스(이하 “서비스”)의 이용조건과 회사 및 이용자의 권리, 의무와 책임사항을 정하는 것을 목적으로 합니다.</p>
+  </section>
+
+  <section id="ko-2" aria-labelledby="ko-2-heading">
+    <h2 id="ko-2-heading"><span class="n">제2조</span> (용어의 정의)</h2>
+    <p>이 약관에서 사용하는 용어의 뜻은 다음과 같습니다.</p>
+    <ol>
+      <li><strong>“이용자”</strong>란 이 약관에 따라 서비스를 이용하는 사람을 말합니다.</li>
+      <li><strong>“회원”</strong>이란 만 14세 이상임을 확인하고 이 약관에 동의한 뒤, 회사가 지원하는 외부 인증수단으로 인증을 완료하여 Sudal 계정이 생성된 이용자를 말합니다.</li>
+      <li><strong>“프로필”</strong>이란 닉네임, 프로필 이미지, 언어·지역 설정 등 서비스에서 회원을 나타내기 위한 정보를 말합니다.</li>
+      <li><strong>“퀴즈”</strong>란 회사가 선정하여 제공하는 선택형 질문을 말하며, <strong>“퀴즈 세트”</strong>란 여러 퀴즈를 순서에 따라 구성한 묶음을 말합니다.</li>
+      <li><strong>“Space”</strong>란 회원들이 퀴즈 답안을 확인·수정하고 서로의 결과를 비교하기 위해 생성하거나 참여하는 실시간 공간을 말합니다.</li>
+      <li><strong>“비교 결과”</strong>란 비교가 개시된 시점의 참가자별 답안 스냅샷, 일치율, 비교 시각 등 Space에서 생성된 결과를 말합니다.</li>
+      <li><strong>“공동 기록”</strong>이란 같은 비교에 참여한 회원들이 함께 열람하는 비교 결과, 공동 사진 및 공동 메모를 말합니다.</li>
+      <li><strong>“이용자 콘텐츠”</strong>란 회원이 서비스에 입력, 작성, 업로드 또는 전송한 프로필 이미지, 공동 사진, 공동 메모, 퀴즈 제안 및 그 밖의 자료를 말합니다.</li>
+      <li><strong>“퀴즈 제안”</strong>이란 회원이 공식 퀴즈로 검토해 달라는 목적으로 회사에 제출한 질문, 선택지, 제목 및 설명을 말합니다.</li>
+      <li><strong>“Pearl”</strong>이란 서비스에서 지정된 기능을 이용할 때 사용하는 서비스 내부의 전자적 이용 단위를 말합니다.</li>
+      <li><strong>“유료 Pearl”</strong>이란 회원이 금전을 지급하여 구매한 상품에 포함된 Pearl을 말하며, 기본 지급분과 구매에 따라 추가로 지급되는 Pearl을 모두 포함합니다.</li>
+      <li><strong>“무상 Pearl”</strong>이란 유료 구매와 무관하게 제공된 Pearl을 말합니다. 무상 Pearl은 매일 정해진 지급 구간의 첫 방문에 제공되는 <strong>“일일 무상 Pearl”</strong>과 프로필 입력 보상, 이벤트, 프로모션 또는 운영상 지급으로 제공되는 <strong>“보너스 Pearl”</strong>로 구분합니다.</li>
+      <li><strong>“구명조끼”</strong>란 Space의 지정된 단계에서 Pearl을 예약하거나 사용하여 본인 또는 다른 참가자의 지정 기능 이용을 지원하는 서비스 내 기능을 말합니다.</li>
+      <li><strong>“결제사업자”</strong>란 Apple App Store 또는 Google Play를 말합니다.</li>
+      <li><strong>“회원 탈퇴”</strong>란 회원이 자발적으로 이용계약의 종료를 요청하는 것을 말합니다.</li>
+      <li><strong>“이용제한”</strong>이란 약관 또는 법령 위반에 따라 회사가 경고, 콘텐츠 제한, 기능 제한, 일시정지, 계정정지 또는 재가입 제한을 적용하는 것을 말합니다.</li>
+      <li>이 약관에서 정하지 않은 용어는 관계 법령, 서비스 화면의 개별 안내 및 일반적인 거래 관행에 따릅니다.</li>
+    </ol>
+  </section>
+
+  <section id="ko-3" aria-labelledby="ko-3-heading">
+    <h2 id="ko-3-heading"><span class="n">제3조</span> (약관의 게시와 사업자 정보)</h2>
+    <ol>
+      <li>회사는 이용자가 이 약관을 쉽게 확인할 수 있도록 로그인·가입 화면, 앱 내 법적 문서 화면 또는 공개된 약관 페이지에 게시합니다.</li>
+      <li>회사는 유료서비스를 제공하는 경우 관계 법령에서 요구하는 사업자 정보와 거래조건을 구매 화면 또는 연결 화면에 표시합니다.</li>
+      <li>이용자는 다음 연락처를 통해 서비스, 결제, 환불, 이용제한 및 권리침해에 관해 문의할 수 있습니다.
+        <ul>
+          <li>이메일: <a href="mailto:contact@rootkernel.xyz">contact@rootkernel.xyz</a></li>
+          <li>전화번호: 010-2516-1729</li>
+          <li>주소: 서울특별시 구로구 오류로 36-25, 서울50플러스재단 1층 공유오피스 힘나</li>
+        </ul>
+      </li>
+    </ol>
+  </section>
+
+  <section id="ko-4" aria-labelledby="ko-4-heading">
+    <h2 id="ko-4-heading"><span class="n">제4조</span> (약관의 효력 및 변경)</h2>
+    <ol>
+      <li>이 약관은 이용자가 내용을 확인하고 동의한 뒤 이용계약이 성립한 때부터 효력이 발생합니다.</li>
+      <li>회사는 관계 법령을 위반하지 않는 범위에서 이 약관을 변경할 수 있습니다.</li>
+      <li>회사가 약관을 변경하는 경우 적용일과 변경 사유를 명시하여 원칙적으로 적용일 7일 전부터 알립니다. 이용자에게 불리하거나 권리·의무에 중대한 영향을 미치는 변경은 원칙적으로 적용일 30일 전부터 알립니다.</li>
+      <li>회사는 변경 전후의 내용을 이용자가 이해하기 쉽게 비교하여 표시하도록 노력합니다.</li>
+      <li>문구 정리, 연락처 변경 등 이용자의 권리·의무에 실질적인 영향을 주지 않는 변경은 사전 공지 후 적용할 수 있습니다.</li>
+      <li>이용자의 권리를 축소하거나 의무를 확대하는 중대하거나 불리한 변경에 관계 법령상 별도 동의가 필요한 경우 회사는 별도의 동의를 받습니다. 이용자의 침묵만으로 불리한 변경에 동의한 것으로 간주하지 않습니다.</li>
+      <li>회원이 변경 약관에 동의하지 않는 경우 회원 탈퇴를 요청할 수 있습니다. 변경 내용을 기존 계약에 적용할 수 없고 서비스 제공을 계속하기 어려운 경우 회사는 관계 법령에 따라 이용계약을 종료할 수 있습니다.</li>
+      <li>이 약관과 회사가 회원과 개별적으로 합의한 내용이 다르면 개별 합의가 우선합니다.</li>
+    </ol>
+  </section>
+
+  <section id="ko-5" aria-labelledby="ko-5-heading">
+    <h2 id="ko-5-heading"><span class="n">제5조</span> (이용계약의 성립)</h2>
+    <ol>
+      <li>이용계약은 다음 절차가 모두 완료되어 회사의 서버에 Sudal 계정이 생성된 때 성립합니다.
+        <ol>
+          <li>이용자가 만 14세 이상임을 확인할 것</li>
+          <li>이 약관에 동의할 것</li>
+          <li>개인정보 처리방침을 확인할 것</li>
+          <li>Google, Apple, Kakao, Naver, Facebook 등 회사가 지원하는 인증수단 중 하나로 인증할 것</li>
+          <li>회사가 인증정보를 검증하고 회원 등록을 승인할 것</li>
+        </ol>
+      </li>
+      <li>회사는 다음 각 호의 어느 하나에 해당하는 경우 가입을 거절하거나 등록 완료 후 이용계약을 취소·종료할 수 있습니다.
+        <ol>
+          <li>타인의 인증정보 또는 결제수단을 도용한 경우</li>
+          <li>만 14세 미만인 사람이 가입을 신청하거나 연령 제한을 우회한 사실이 확인된 경우</li>
+          <li>허위 정보를 제공하거나 서비스 운영을 방해할 목적으로 가입한 경우</li>
+          <li>유효한 이용제한 또는 재가입 제한을 우회하려는 경우</li>
+          <li>기술적·운영상 계정을 수용하기 어렵거나 법령상 서비스를 제공할 수 없는 경우</li>
+          <li>그 밖에 가입 과정에서 위법하거나 부정한 행위가 확인된 경우</li>
+        </ol>
+      </li>
+      <li>회사가 가입을 거절하거나 이용계약을 종료할 때에는 관계 법령상 허용되는 범위에서 사유와 이의제기 방법을 알립니다.</li>
+      <li>외부 인증사업자의 계정정지, 서비스 장애 또는 정책 변경으로 인증을 유지할 수 없는 경우 Sudal 로그인이 제한될 수 있습니다.</li>
+    </ol>
+  </section>
+
+  <section id="ko-6" aria-labelledby="ko-6-heading">
+    <h2 id="ko-6-heading"><span class="n">제6조</span> (만 14세 미만 및 미성년자의 이용)</h2>
+    <ol>
+      <li>서비스의 가입 대상은 만 14세 이상입니다.</li>
+      <li>만 14세 미만인 사람은 회원으로 가입하거나 서비스를 이용할 수 없습니다.</li>
+      <li>출생연도는 선택 프로필 정보이며 제1항의 법적 연령 확인을 대신하지 않습니다. 회사는 만 14세 이상에 해당하는 출생연도 범위만 선택지로 제공할 수 있습니다.</li>
+      <li>서비스 이용 중 회원이 만 14세 미만임이 확인되거나 합리적으로 의심되는 경우 회사는 서비스 이용을 제한하고 추가 확인을 요청할 수 있습니다. 회사가 법정대리인 동의 기능을 제공하지 않는 동안에는 해당 계정의 이용계약을 종료하고 개인정보를 개인정보 처리방침에 따라 처리할 수 있습니다.</li>
+      <li>만 14세 이상인 미성년자가 유료 Pearl을 구매하거나 퀴즈 제안 채택에 관한 별도 계약을 체결하는 경우 관계 법령에 따라 법정대리인의 동의가 필요할 수 있습니다.</li>
+      <li>법정대리인의 동의 없이 체결된 미성년자의 계약은 관계 법령에 따라 미성년자 또는 법정대리인이 취소할 수 있습니다. 다만, 법정대리인이 처분을 허락한 재산의 범위에서 구매한 경우 또는 미성년자가 속임수로 성년자이거나 법정대리인의 동의가 있는 것으로 믿게 한 경우 등 법령상 취소할 수 없는 경우는 제외합니다.</li>
+    </ol>
+  </section>
+
+  <section id="ko-7" aria-labelledby="ko-7-heading">
+    <h2 id="ko-7-heading"><span class="n">제7조</span> (계정과 인증수단의 관리)</h2>
+    <ol>
+      <li>회원은 자신의 인증수단, 로그인 제공자 계정 및 기기를 안전하게 관리해야 하며 정당한 권한 없이 제3자가 이용하도록 해서는 안 됩니다.</li>
+      <li>회원은 계정 도용, 인증정보 유출 또는 비정상적인 결제를 알게 된 경우 즉시 인증사업자, 결제사업자 및 회사에 알리고 필요한 보호조치를 해야 합니다.</li>
+      <li>회사는 보안상 필요한 경우 재인증, 로그아웃, 토큰 폐기 또는 일시적인 계정 보호조치를 할 수 있습니다.</li>
+      <li>회원은 닉네임과 프로필 이미지 등 서비스에 표시되는 정보가 타인의 권리나 법령을 침해하지 않도록 관리해야 합니다.</li>
+      <li>회사의 고의 또는 과실이 없는 상태에서 회원의 인증수단 관리 소홀로 발생한 손해는 회원이 부담할 수 있습니다.</li>
+    </ol>
+  </section>
+
+  <section id="ko-8" aria-labelledby="ko-8-heading">
+    <h2 id="ko-8-heading"><span class="n">제8조</span> (서비스의 내용)</h2>
+    <ol>
+      <li>회사는 다음 서비스를 제공할 수 있습니다.
+        <ol>
+          <li>회원 인증, 계정 및 프로필 관리</li>
+          <li>퀴즈와 퀴즈 세트의 조회·풀이·답안 저장·수정</li>
+          <li>Space 생성·참여·진행·퇴장 및 실시간 상태 동기화</li>
+          <li>참가자 사이의 답안 비교, 일치율 및 비교 결과 제공</li>
+          <li>공동 사진과 공동 메모의 작성·업로드·조회</li>
+          <li>친구 관계, 온라인·오프라인 상태, 초대 및 비교 기록 탐색</li>
+          <li>퀴즈 제안의 제출·수정·취소 및 검토 결과 확인</li>
+          <li>Pearl의 지급·구매·예약·사용·회수·환불 및 거래내역 제공</li>
+          <li>구명조끼, 출석 혜택, 프로필 입력 보상 및 이벤트 기능</li>
+          <li>선택한 이용자에 대한 푸시 알림, 오류 분석, 서비스 이용 분석 및 기능 개선 실험</li>
+          <li>회사가 편집·제공하는 공지, 추천 퀴즈 및 홈 콘텐츠</li>
+          <li>그 밖에 회사가 서비스 화면에서 안내하는 기능</li>
+        </ol>
+      </li>
+      <li>서비스는 비교 세션의 현장 위치나 위치 좌표를 수집·저장하는 기능을 제공하지 않습니다.</li>
+      <li>기능별 이용 조건, 인원, 용량, 지원 기기, 이용 가능 지역, 보관기간 및 운영 방식은 서비스 화면의 개별 안내에 따를 수 있습니다.</li>
+      <li>일부 기능은 외부 인증·결제·클라우드 사업자의 시스템을 이용하므로 해당 사업자의 이용조건과 정책이 함께 적용될 수 있습니다.</li>
+    </ol>
+  </section>
+
+  <section id="ko-9" aria-labelledby="ko-9-heading">
+    <h2 id="ko-9-heading"><span class="n">제9조</span> (서비스의 변경, 중단 및 종료)</h2>
+    <ol>
+      <li>회사는 서비스 개선, 보안, 법령 준수, 외부 플랫폼 변경 또는 운영상 필요에 따라 서비스의 전부 또는 일부를 변경할 수 있습니다.</li>
+      <li>회원의 권리·의무 또는 유료서비스 이용에 중대한 영향을 미치는 변경은 합리적인 기간 전에 알립니다. 긴급한 보안 대응이나 장애 조치처럼 사전 통지가 어려운 경우 사후에 지체 없이 알립니다.</li>
+      <li>회사는 다음 사유가 있는 경우 서비스의 전부 또는 일부를 일시 중단할 수 있습니다.
+        <ol>
+          <li>정기·긴급 점검 또는 설비 교체</li>
+          <li>통신망, 클라우드, 인증사업자 또는 결제사업자의 장애</li>
+          <li>보안사고 또는 부정 이용에 대한 긴급 대응</li>
+          <li>천재지변, 전쟁, 국가비상사태 또는 이에 준하는 불가항력</li>
+          <li>법령, 법원 또는 행정기관의 적법한 명령</li>
+        </ol>
+      </li>
+      <li>회사가 서비스를 전부 종료하는 경우 종료일, 종료 사유와 유료 Pearl 및 진행 중인 결제·환불의 처리방법을 합리적인 기간 전에 알립니다.</li>
+      <li>회사의 책임 있는 사유로 유료서비스를 제공할 수 없는 경우 회사는 관계 법령에 따라 대체 제공, 환불 또는 손해배상 등 필요한 조치를 합니다.</li>
+    </ol>
+  </section>
+
+  <section id="ko-10" aria-labelledby="ko-10-heading">
+    <h2 id="ko-10-heading"><span class="n">제10조</span> (Space 참여와 비교)</h2>
+    <ol>
+      <li>Space를 생성한 회원은 호스트가 되며, 서비스가 정한 범위에서 참가자를 초대하고 진행 상태를 관리할 수 있습니다.</li>
+      <li>참가자는 QR 코드, 입장코드, 초대 또는 회사가 제공하는 방법으로 Space에 참여할 수 있습니다.</li>
+      <li>회사는 Space별 최소·최대 인원, 입장 가능 상태, 동시 참여 수, 생성 횟수 및 연결 수에 기술적 제한을 둘 수 있습니다.</li>
+      <li>비교에는 비교 개시 시점에 저장된 참가자의 최종 답안이 사용됩니다. 비교가 완료된 뒤 답안을 변경하더라도 이미 생성된 비교 결과에는 반영되지 않습니다.</li>
+      <li>호스트 또는 관리자는 서비스 운영과 참가자 보호를 위해 참가자를 해당 Space에서 퇴장시킬 수 있습니다. Space 퇴장은 별도의 계정 이용제한 사유가 없는 한 회원 계정 전체의 이용제한을 의미하지 않습니다.</li>
+      <li>연결 종료, 재접속, 참가 취소, Space 종료 또는 진행 상태 변경에 따라 실시간 상태와 Pearl 예약이 갱신될 수 있습니다.</li>
+      <li>회사는 네트워크 지연, 참가자 이탈, 기기 상태 또는 외부 시스템 장애로 실시간 상태가 일시적으로 다르게 표시될 수 있음을 안내하고 합리적인 범위에서 복구·동기화 조치를 합니다.</li>
+    </ol>
+  </section>
+
+  <section id="ko-11" aria-labelledby="ko-11-heading">
+    <h2 id="ko-11-heading"><span class="n">제11조</span> (친구 관계, 접속 상태 및 알림)</h2>
+    <ol>
+      <li>서비스가 안내한 기준에 따라 같은 Space에서 비교를 완료한 회원 사이에 친구 관계가 자동으로 생성될 수 있습니다.</li>
+      <li>친구를 삭제하더라도 과거 비교 결과와 공동 기록은 이 약관 및 개인정보 처리방침에서 정한 기간 동안 유지될 수 있습니다. 이후 다시 비교를 완료하면 친구 관계가 다시 생성될 수 있습니다.</li>
+      <li>친구 또는 같은 Space 참가자에게 닉네임, 프로필 이미지와 온라인·오프라인 상태가 표시될 수 있습니다.</li>
+      <li>푸시 알림은 회원이 별도로 동의하고 기기 알림 권한을 허용한 경우에만 제공됩니다. 회원은 앱 설정 또는 기기 설정에서 알림을 해제할 수 있습니다.</li>
+      <li>회사는 알림이 선택 기능이라는 이유만으로 알림 미수신에 따른 모든 결과를 회원에게 전가하지 않으며, 거래·계정 상태 등 중요한 사항은 가능한 경우 앱 내 화면 또는 별도 공지로도 제공합니다.</li>
+    </ol>
+  </section>
+
+  <section id="ko-12" aria-labelledby="ko-12-heading">
+    <h2 id="ko-12-heading"><span class="n">제12조</span> (이용자의 의무와 금지행위)</h2>
+    <p>회원은 다음 행위를 해서는 안 됩니다.</p>
+    <ol>
+      <li>법령, 이 약관 또는 서비스의 개별 운영기준을 위반하는 행위</li>
+      <li>타인의 계정, 개인정보, 콘텐츠 또는 결제수단을 도용하는 행위</li>
+      <li>타인을 사칭하거나 나이, 권한, 출처 또는 권리관계를 허위로 표시하는 행위</li>
+      <li>저작권, 상표권, 초상권, 개인정보, 명예 또는 그 밖의 제3자 권리를 침해하는 행위</li>
+      <li>혐오·차별·협박·괴롭힘·음란물·불법정보·악성정보를 작성하거나 전송하는 행위</li>
+      <li>공동 사진이나 메모에 제3자의 개인정보를 정당한 근거 없이 포함하거나 권리침해 신고를 방해하는 행위</li>
+      <li>악성코드 배포, 비정상적인 자동화, 취약점 악용, 역설계 또는 과도한 요청으로 서비스의 안정적 운영을 방해하는 행위</li>
+      <li>입장코드, 다운로드 링크, 업로드 주소 또는 접근권한을 허용 범위를 넘어 공유하거나 사용하는 행위</li>
+      <li>Pearl, 구명조끼, 프로필 보상, 출석 혜택, 결제, 환불 또는 이벤트를 비정상적이거나 부정한 방법으로 취득·이용하는 행위</li>
+      <li>정당한 사유 없이 반복적으로 결제를 취소하거나 chargeback 등 결제사업자의 절차를 악용하는 행위</li>
+      <li>이용제한 또는 재가입 제한을 우회하는 행위</li>
+      <li>회사 또는 제3자에게 손해를 주거나 서비스의 공정성과 신뢰성을 훼손하는 그 밖의 행위</li>
+    </ol>
+  </section>
+
+  <section id="ko-13" aria-labelledby="ko-13-heading">
+    <h2 id="ko-13-heading"><span class="n">제13조</span> (회사의 콘텐츠와 지식재산권)</h2>
+    <ol>
+      <li>서비스의 소프트웨어, 상호, 로고, UI, 데이터베이스 구조, 회사가 직접 제작하거나 적법하게 이용권을 확보한 공식 퀴즈와 콘텐츠에 관한 권리는 회사 또는 정당한 권리자에게 있습니다.</li>
+      <li>회사는 회원에게 서비스 이용을 위한 개인적이고 비독점적이며 양도할 수 없는 제한적 이용권만 부여합니다.</li>
+      <li>회원은 회사 또는 권리자의 사전 허락 없이 서비스나 공식 콘텐츠를 복제, 배포, 판매, 대여, 공중송신, 데이터 수집, 상업적 이용 또는 2차적 저작물 작성에 이용해서는 안 됩니다. 관계 법령이 명시적으로 허용하는 경우는 제외합니다.</li>
+      <li>이 조는 회원이 적법하게 보유한 이용자 콘텐츠의 권리를 회사에 이전하는 것으로 해석되지 않습니다.</li>
+    </ol>
+  </section>
+
+  <section id="ko-14" aria-labelledby="ko-14-heading">
+    <h2 id="ko-14-heading"><span class="n">제14조</span> (이용자 콘텐츠의 권리와 이용허락)</h2>
+    <ol>
+      <li>제16조의 퀴즈 제안을 제외한 이용자 콘텐츠의 권리는 해당 콘텐츠를 작성했거나 적법한 권리를 보유한 회원에게 있습니다.</li>
+      <li>회원은 회사에 이용자 콘텐츠를 서비스 안에서 저장, 복제, 전송, 표시, 형식 변환, 크기 조정, 백업 및 기술적으로 처리할 수 있는 비독점적이고 무상인 이용권을 허락합니다.</li>
+      <li>제2항의 이용권은 서비스 제공, 회원이 선택한 공유, 보안, 장애 대응, 형식 변환 및 삭제·백업 처리에 필요한 범위로 제한됩니다.</li>
+      <li>제2항의 이용권은 원칙적으로 회원이 콘텐츠를 삭제하거나 탈퇴하면 종료됩니다. 다만 다음 경우에는 필요한 범위와 기간 동안 존속할 수 있습니다.
+        <ol>
+          <li>공동 기록으로서 다른 참가자에게 계속 제공할 필요가 있는 경우</li>
+          <li>법령상 보존 의무 또는 분쟁 대응의 필요가 있는 경우</li>
+          <li>백업에서 정해진 기간 동안 순차적으로 삭제되는 경우</li>
+        </ol>
+      </li>
+      <li>회원은 자신이 제출하는 콘텐츠에 필요한 권리를 보유하며, 해당 콘텐츠가 법령 또는 제3자의 권리를 침해하지 않음을 보증합니다.</li>
+      <li>회사는 위법하거나 이 약관에 위반되는 콘텐츠를 삭제, 마스킹, 임시 차단 또는 접근 제한할 수 있습니다. 긴급한 안전·보안 사유가 없는 한 회사는 조치 사유와 이의제기 방법을 알립니다.</li>
+    </ol>
+  </section>
+
+  <section id="ko-15" aria-labelledby="ko-15-heading">
+    <h2 id="ko-15-heading"><span class="n">제15조</span> (공동 기록의 이용과 보관)</h2>
+    <ol>
+      <li>비교 결과, 공동 사진 및 공동 메모는 같은 비교에 참여한 회원들이 함께 생성·열람하는 공동 기록입니다.</li>
+      <li>각 참가자는 하나의 공동 메모를 작성·수정·삭제할 수 있으며, 같은 비교의 모든 참가자는 각 참가자가 작성한 공동 메모를 함께 열람할 수 있습니다. 다른 참가자가 작성한 공동 메모를 수정하거나 삭제할 수는 없습니다.</li>
+      <li>회사는 공동 사진 등 업로드 이미지가 서비스에 게시되기 전에 EXIF의 위치정보 등 서비스 제공에 불필요한 위치 메타데이터를 제거합니다.</li>
+      <li>한 참가자가 탈퇴하더라도 탈퇴하지 않은 다른 참가자가 남아 있는 동안에는 탈퇴자의 닉네임·프로필 이미지 등 직접 식별정보를 <code>탈퇴한 사용자</code> 표식으로 대체한 뒤 공동 기록을 유지할 수 있습니다.</li>
+      <li>해당 비교의 모든 참가자가 탈퇴하면 공동 사진과 공동 메모는 지체 없이 삭제합니다. 비교 결과는 서비스 화면 제공을 종료하고 직접 식별정보를 제거하며, 회사는 개인을 식별할 수 없는 통계만 남길 수 있습니다.</li>
+      <li>기간제 이용제한은 과거 공동 기록의 삭제 사유가 아닙니다. 이용제한 중에는 기록에 접근할 수 없지만, 제한이 끝난 뒤 기존 기록을 다시 이용할 수 있습니다.</li>
+      <li>이용제한을 받은 회원이 탈퇴하면 해당 회원의 직접 식별정보는 제4항과 같이 대체되며, 이용제한의 효력은 제22조에 따라 유지됩니다.</li>
+      <li>회원 또는 제3자가 공동 사진·메모에 관하여 개인정보, 초상권, 저작권 또는 그 밖의 권리침해를 신고하면 회사는 다른 참가자의 권리와 관계 법령을 함께 검토하여 삭제, 마스킹, 접근 제한 또는 임시 차단 등의 조치를 할 수 있습니다.</li>
+      <li>공동 기록의 구체적인 보유기간과 개인정보 처리 방법은 개인정보 처리방침에 따릅니다.</li>
+    </ol>
+  </section>
+
+  <section id="ko-16" aria-labelledby="ko-16-heading">
+    <h2 id="ko-16-heading"><span class="n">제16조</span> (퀴즈 제안의 검토와 채택)</h2>
+    <ol>
+      <li>공식 퀴즈는 회사가 직접 선정하여 제공합니다. 이용자가 제출한 퀴즈 제안은 회사의 내부 검토를 거쳐 채택된 경우에만 다른 이용자에게 제공됩니다.</li>
+      <li>회원은 회사가 퀴즈 제안을 접수하고 검토하는 동안 해당 제안을 저장, 복제하고 내부 검토 화면에 표시하는 데 필요한 범위에서 비독점적이고 무상인 이용을 허락합니다.</li>
+      <li>제2항의 이용허락은 적합성, 권리관계, 안전성 및 기술적 적용 가능성을 검토하기 위한 범위로 제한됩니다. 회사는 이 이용허락만으로 제안을 공식 퀴즈로 공개하거나 광고·판매 등 상업적 목적으로 이용하지 않습니다.</li>
+      <li>회사가 퀴즈 제안을 공식 콘텐츠로 채택하여 공개, 수정, 번역, 결합, 각색, 배포 또는 상품화하려면 해당 회원과 별도 계약을 체결하거나 명시적인 동의를 받습니다. 이 경우 이용할 권리의 종류와 범위, 기간, 지역, 매체, 2차적저작물 작성 여부, 성명 표시 여부 및 보상 조건을 별도로 정합니다.</li>
+      <li>회사는 제출된 제안을 검토하거나 채택할 의무를 부담하지 않습니다.</li>
+      <li>회원은 자신이 직접 작성했거나 제출·검토를 허락할 적법한 권한이 있는 내용만 제출해야 하며, 제3자의 저작물, 개인정보, 영업비밀 또는 불법정보를 권한 없이 포함해서는 안 됩니다.</li>
+      <li>회원은 공식 채택에 관한 별도 계약이나 명시적 동의가 이루어지기 전까지 서비스에서 제공하는 방법으로 제안을 취소할 수 있습니다.</li>
+      <li>미성년자와 공식 채택에 관한 별도 계약을 체결하는 경우 회사는 관계 법령에 따라 법정대리인의 동의를 확인할 수 있습니다.</li>
+      <li>공식 채택 후의 이용범위와 탈퇴 후 권리관계는 별도 계약 또는 명시적 동의의 내용에 따릅니다.</li>
+    </ol>
+  </section>
+
+  <section id="ko-17" aria-labelledby="ko-17-heading">
+    <h2 id="ko-17-heading"><span class="n">제17조</span> (Pearl의 종류와 이용)</h2>
+    <ol>
+      <li>
+        <p>Pearl은 서비스에서 지정한 기능에만 사용할 수 있으며, 현금, 예금, 유가증권 또는 투자상품이 아닙니다.</p>
+      </li>
+      <li>
+        <p>Pearl은 회사가 별도로 허용하지 않는 한 현금으로 교환하거나 회원 사이에서 직접 양도·대여·판매·담보 제공할 수 없습니다.</p>
+      </li>
+      <li>
+        <p>다른 참가자의 구명조끼를 후원하는 기능은 지정된 서비스 기능의 비용을 대신 부담하는 것이며 Pearl 자체를 상대방에게 이전하는 것은 아닙니다.</p>
+      </li>
+      <li>
+        <p>회사는 유료 Pearl과 무상 Pearl을 구분하여 관리합니다.</p>
+      </li>
+      <li>
+        <p>Pearl을 사용하거나 예약할 때에는 다음 순서로 배분합니다.</p>
+        <ol>
+          <li>사용할 수 있는 일일 무상 Pearl</li>
+          <li>사용할 수 있는 보너스 Pearl</li>
+          <li>유료 Pearl</li>
+        </ol>
+        <p>일일 무상 Pearl과 보너스 Pearl은 각 종류 안에서 유효기간이 먼저 끝나는 지급분부터 배분합니다. 같은 종류에서 유효기간이 같으면 거래원장에 먼저 기록된 지급분을 우선합니다. 유효기간이 기록되지 않은 기존 보너스 Pearl은 유효기간이 있는 보너스 Pearl보다 나중에, 유료 Pearl보다 먼저 배분합니다. 유료 Pearl은 구매일시가 빠른 구매 건부터 배분하고, 구매일시가 같으면 거래원장에 먼저 기록된 구매 건을 우선합니다. 구매 건별 사용·예약·예약해제·회수·환불 수량의 배분에도 같은 기준을 적용하며, 회사는 구매 건별 지급 수량, 각 거래의 배분 수량 및 잔여 수량을 거래원장에 기록합니다.</p>
+      </li>
+      <li>
+        <p>구명조끼 등에 Pearl을 예약하면 해당 수량은 예약 기간 동안 다른 용도로 사용할 수 없습니다. 서비스가 정한 확정 조건이 충족되면 실제 사용으로 처리합니다. 예약 기간 중 무상 Pearl의 유효기간이 지났더라도 예약이 확정되면 정상적으로 사용된 것으로 처리합니다. 참가 취소·Space 종료 등으로 예약이 해제되는 시점에 이미 유효기간이 지난 무상 Pearl은 복원하지 않고 소멸하며, 그 밖의 Pearl은 원래 부담한 회원에게 반환합니다.</p>
+      </li>
+      <li>
+        <p>무상 Pearl의 지급 조건, 수량, 사용처, 유효기간 및 소멸 조건은 지급 당시 서비스 화면에 표시합니다. 무상 Pearl은 안내된 유효기간이 지나면 소멸하며 현금으로 환불되지 않습니다.</p>
+      </li>
+      <li>
+        <p>유료 Pearl은 별도의 유효기간 없이 서비스 운영 기간 동안 사용할 수 있습니다. 서비스 종료 시 미사용 유료 Pearl의 처리는 제21조에 따릅니다.</p>
+      </li>
+      <li>
+        <p>회사는 회원이 유료·무상 Pearl 잔액, 예약, 사용, 회수, 환불 및 거래내역을 확인할 수 있는 수단을 제공합니다.</p>
+      </li>
+      <li>
+        <p>시스템 오류로 Pearl이 잘못 지급·차감·예약된 경우 회사는 객관적인 거래기록에 따라 이를 정정하고 회원에게 알립니다.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section id="ko-18" aria-labelledby="ko-18-heading">
+    <h2 id="ko-18-heading"><span class="n">제18조</span> (유료 Pearl의 구매)</h2>
+    <ol>
+      <li>유료 Pearl은 Apple App Store 또는 Google Play를 통해 구매할 수 있습니다.</li>
+      <li>회사는 구매 전에 다음 정보를 구매 화면 또는 연결 화면에 표시합니다.
+        <ol>
+          <li>판매자와 고객지원 정보</li>
+          <li>상품명과 해당 구매상품에 포함된 전체 유료 Pearl 수량(기본 지급분과 추가 지급분 포함)</li>
+          <li>실제 결제가격, 통화, 세금 및 추가 부담금</li>
+          <li>구매 건별 유료 Pearl의 실제 단가 또는 그 계산방법</li>
+          <li>공급 시기와 사용방법</li>
+          <li>유료 Pearl에는 별도의 유효기간이 없다는 사실과 서비스 종료 시 처리방법</li>
+          <li>청약철회·환불 조건, 제한 사유 및 신청방법</li>
+          <li>미성년자의 계약취소에 관한 사항</li>
+          <li>그 밖에 관계 법령에서 요구하는 중요한 거래조건</li>
+        </ol>
+      </li>
+      <li>실제 결제금액과 상품 조건은 결제 직전 구매 화면에 표시된 내용을 기준으로 합니다.</li>
+      <li>회사는 결제사업자로부터 전달받은 주문번호, 구매 토큰 또는 영수증을 검증한 뒤 유료 Pearl을 지급합니다.</li>
+      <li>구매 증빙이 유효하지 않거나, 이미 처리된 거래이거나, 결제 확인이 완료되지 않았거나, 부정 결제가 의심되는 경우 회사는 지급을 보류하거나 거절할 수 있습니다.</li>
+      <li>회원은 본인 명의이거나 적법하게 사용할 권한이 있는 결제수단만 사용해야 합니다.</li>
+      <li>미성년자는 법정대리인의 동의를 받은 뒤 유료 Pearl을 구매해야 합니다. 법정대리인의 동의가 없는 경우 제6조와 관계 법령에 따라 구매계약이 취소될 수 있습니다.</li>
+      <li>결제사업자의 환율, 세금, 결제수수료, 가족결제 또는 계정 정책이 함께 적용될 수 있습니다.</li>
+    </ol>
+  </section>
+
+  <section id="ko-19" aria-labelledby="ko-19-heading">
+    <h2 id="ko-19-heading"><span class="n">제19조</span> (청약철회 및 유료 Pearl의 환불)</h2>
+    <ol>
+      <li>
+        <p>회원은 관계 법령에서 정한 기간과 방법에 따라 유료 Pearl 구매계약의 청약철회, 해제 또는 해지를 요청할 수 있습니다.</p>
+      </li>
+      <li>
+        <p>원칙적으로 회원은 계약내용에 관한 서면을 받은 날 또는 유료 Pearl을 공급받은 날 중 늦은 날부터 7일 이내에 청약철회를 할 수 있습니다.</p>
+      </li>
+      <li>
+        <p>유료 Pearl의 전부 또는 일부를 사용하여 디지털콘텐츠 또는 서비스 제공이 개시된 경우 사용된 부분에 대한 청약철회가 제한될 수 있습니다. 다만 사용되지 않은 유료 Pearl 등 가분적인 미사용 부분에 관한 법정 권리는 제한되지 않습니다.</p>
+      </li>
+      <li>
+        <p>회사가 청약철회를 제한하려면 구매 전에 제한 사실을 명확하게 표시하고 관계 법령에서 요구하는 조치를 합니다.</p>
+      </li>
+      <li>
+        <p>표시·광고 또는 계약내용과 다르게 이행된 경우 회원은 유료 Pearl을 공급받은 날부터 3개월 이내이면서 그 사실을 안 날 또는 알 수 있었던 날부터 30일 이내에 청약철회 등을 요청할 수 있습니다.</p>
+      </li>
+      <li>
+        <p>유료 Pearl의 환불은 해당 구매가 이루어진 Apple App Store 또는 Google Play의 환불 절차를 통해서만 접수·심사·처리하는 것을 원칙으로 합니다. 회사는 별도의 현금 지급이나 계좌이체 방식으로 환불하지 않습니다. 다만 관계 법령상 달리 처리해야 하는 경우에는 그 법령에 따릅니다.</p>
+      </li>
+      <li>
+        <p>회원은 결제사업자가 안내하는 방법으로 환불을 신청해야 합니다. 회사의 고객지원은 환불 절차 안내, 거래 확인 및 결제사업자가 허용하는 범위의 처리 협조를 담당하며, 고객지원 문의만으로 결제사업자에 대한 환불 신청이 완료된 것으로 보지 않습니다.</p>
+      </li>
+      <li>
+        <p>환불의 승인 여부, 승인 금액, 환불 방법 및 처리 시점은 결제사업자의 심사와 정책에 따를 수 있습니다. 결제사업자가 환불을 거절하거나 처리를 지연한 경우 회원은 해당 결제사업자에 직접 문의하거나 이의를 제기해야 하며, 회사는 필요한 범위에서 거래정보 제공에 협조합니다. 이 항은 관계 법령에 따른 회원의 권리 또는 회사의 의무를 제한하지 않습니다.</p>
+      </li>
+      <li>
+        <p>회사가 결제사업자에 제공하거나 회원에게 안내하는 구매 건별 환불 가능 유료 Pearl 수량은 다음을 합산하여 산정할 수 있습니다.</p>
+        <ol>
+          <li>아직 사용되지 않은 유료 Pearl 잔액</li>
+          <li>환불 처리 과정에서 정상적으로 해제된 미확정 구명조끼 예약 중 유료 Pearl로 부담한 수량</li>
+          <li>거래원장상 아직 서비스 제공에 사용되지 않은 것으로 확인되는 그 밖의 유료 Pearl</li>
+        </ol>
+      </li>
+      <li>
+        <p>다음 항목은 원칙적으로 환불 가능 수량에서 제외됩니다.</p>
+        <ol>
+          <li>무상 Pearl</li>
+          <li>이미 사용된 유료 Pearl</li>
+          <li>이미 환불되었거나 취소된 수량</li>
+          <li>부정한 방법으로 취득한 Pearl</li>
+        </ol>
+      </li>
+      <li>
+        <p>회사가 산정하는 구매 건별 환불 예정액은 원칙적으로 다음 기준을 사용합니다.</p>
+        <p><strong>환불 예정액 = 해당 구매 건의 환불 가능 유료 Pearl 수량 × 해당 구매 건의 실제 유료 Pearl 1개당 단가</strong></p>
+        <p>실제 유료 Pearl 1개당 단가는 해당 구매 건의 실제 결제금액을 그 구매상품에서 지급된 전체 유료 Pearl 수량으로 나누어 산정합니다. 구매에 따라 추가로 지급된 Pearl도 유료 Pearl로 보아 계산 분모에 포함하며, 구매와 무관하게 별도로 지급된 무상 Pearl은 제외합니다. 환불액은 결제 통화의 최소 단위와 결제사업자의 처리 기준에 따라 조정될 수 있습니다.</p>
+      </li>
+      <li>
+        <p>구매 건이 여러 개인 경우 어떤 구매 건의 Pearl이 사용·예약·환불되었는지는 제17조 제5항과 회사의 거래원장에 따릅니다.</p>
+      </li>
+      <li>
+        <p>회사가 산정한 환불 가능 수량이나 환불 예정액은 결제사업자의 심사를 위한 참고정보이며, 결제사업자가 실제 승인·처리한 금액 또는 방식과 다를 수 있습니다. 관계 법령상 달리 정해진 경우를 제외하고 실제 환불 처리는 결제사업자가 확정한 결과에 따릅니다.</p>
+      </li>
+      <li>
+        <p>결제사업자가 부분 환불, 전액 환불, 결제취소, chargeback 또는 구매 무효 처리를 확정하면 회사는 그 결과를 제20조에 따라 Pearl 거래원장에 반영합니다.</p>
+      </li>
+      <li>
+        <p>관계 법령상 회사가 환급 조치를 해야 하는 경우 회사는 법령에서 정한 기간 안에 결제사업자를 통한 취소·환급 절차를 진행하고 필요한 조치를 합니다. 실제 입금 시점은 결제사업자의 처리기간에 따라 달라질 수 있습니다.</p>
+      </li>
+      <li>
+        <p>과오금의 반환도 원래 구매가 이루어진 결제사업자의 결제 취소·환급 수단을 이용하는 것을 원칙으로 하며, 관계 법령상 달리 처리해야 하는 경우에는 그 법령에 따릅니다.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section id="ko-20" aria-labelledby="ko-20-heading">
+    <h2 id="ko-20-heading"><span class="n">제20조</span> (결제취소·chargeback에 따른 회수와 정산)</h2>
+    <ol>
+      <li>결제사업자가 부분 환불, 전액 환불, 결제취소, chargeback 또는 구매 무효 처리를 확정하면 회사는 해당 구매 건에 대응하는 유료 Pearl을 거래원장에 반영하여 회수할 수 있습니다.</li>
+      <li>부분 환불이 이루어진 경우 회사는 결제사업자가 확정한 환불 금액 또는 비율에 대응하는 유료 Pearl을 회수합니다.</li>
+      <li>전액 환불, chargeback 또는 구매 무효 처리가 이루어진 경우 회사는 해당 구매 건으로 지급된 유료 Pearl 전부를 회수할 수 있습니다.</li>
+      <li>환불 또는 결제취소로 해당 구매 건에서 회수해야 할 유료 Pearl이 이미 사용되었거나 서비스 이용을 위해 예약되어 현재 회수 가능한 수량보다 많은 경우에만 그 차이를 서비스 내부의 <strong>회수 부족분</strong>으로 기록할 수 있습니다. 예약 중인 유료 Pearl은 환불·회수 기준에서 사용에 준하여 취급하며, 서비스가 정한 확정 조건이 충족될 때 실제 사용으로 처리합니다. 예약이 해제되면 남아 있는 회수 부족분의 범위에서 반환분을 회수하며, 이미 상계·면제되거나 회수 의무가 취소된 수량을 중복 회수하지 않습니다.</li>
+      <li>회사의 책임 있는 사유로 인한 환불 또는 관계 법령상 회원에게 회수 부족분을 부담시킬 수 없는 경우에는 회수 부족분을 기록하지 않습니다.</li>
+      <li>회수 부족분이 기록된 경우 회사는 이후 해당 회원에게 유료 Pearl 또는 무상 Pearl이 지급되면 Pearl의 종류와 관계없이 그 수량 범위에서 회수 부족분을 우선 상계할 수 있습니다. 상계된 Pearl은 사용 가능 잔액에 포함되지 않습니다.</li>
+      <li>회사는 회수 부족분의 원인이 된 거래, 계산근거, 상계 내역과 처리 결과를 거래내역에 표시합니다.</li>
+      <li>단순히 회수 부족분이 존재한다는 이유만으로 회원을 영구적으로 이용제한하지 않습니다. 다만 결제사기, 고의적인 chargeback 악용 또는 반복적인 부정 환불이 확인되면 제22조에 따라 별도의 이용제한을 적용할 수 있습니다.</li>
+      <li>회사의 오류로 회수 또는 회수 부족분이 잘못 기록된 경우 회사는 지체 없이 정정합니다. 회원은 <a href="mailto:contact@rootkernel.xyz">contact@rootkernel.xyz</a>를 통해 산정 결과에 이의를 제기할 수 있습니다.</li>
+    </ol>
+  </section>
+
+  <section id="ko-21" aria-labelledby="ko-21-heading">
+    <h2 id="ko-21-heading"><span class="n">제21조</span> (유료서비스의 중단 또는 종료)</h2>
+    <ol>
+      <li>유료 Pearl은 별도의 유효기간 없이 서비스가 운영되는 동안 사용할 수 있습니다.</li>
+      <li>회사가 서비스 전부 또는 유료 Pearl 판매·유료 기능의 전부나 중요한 일부를 종료하는 경우 원칙적으로 종료일 30일 전까지 종료일, 종료 사유, 미사용 유료 Pearl과 진행 중인 결제·환불의 처리방법, 환불 신청기간 및 문의처를 알립니다.</li>
+      <li>회사는 서비스 종료 후 최소 30일간 환불 신청과 문의를 접수할 수 있는 창구를 운영합니다. 무상 Pearl은 환불 대상이 아닙니다.</li>
+      <li>미사용 유료 Pearl의 환불은 원칙적으로 해당 구매가 이루어진 Apple App Store 또는 Google Play의 절차와 관계 법령에 따라 처리합니다.</li>
+      <li>결제사업자를 통한 환불이 불가능하거나 추가 확인이 필요한 경우 회사는 제4항의 환불 절차 또는 관계 법령상 필요한 조치를 진행하기 위해 앱 내 공지, 공개 웹페이지 또는 회사가 보유한 연락수단으로 본인·결제 확인정보의 제공을 요청할 수 있습니다. 회사가 회원과 연락할 수 없거나 회원이 공지된 접수기간 안에 환불을 신청하지 않거나 필요한 정보를 제공하지 않아 절차를 완료할 수 없는 경우, 회사는 그 사유를 기록한 뒤 해당 건의 처리를 종결할 수 있습니다. 이는 환불권 자체의 소멸을 의미하지 않으며, 관계 법령에 따른 회원의 권리를 제한하지 않습니다.</li>
+      <li>회사의 책임 있는 사유로 구매한 유료서비스를 제공할 수 없거나 중대한 하자가 발생한 경우 회사는 관계 법령과 결제사업자의 절차에 따라 보완 제공, 대체 제공, 환불 또는 손해배상 등의 조치를 합니다.</li>
+      <li>서비스 종료는 회원의 법정 청약철회권, 환불권 또는 손해배상청구권을 배제하지 않습니다.</li>
+    </ol>
+  </section>
+
+  <section id="ko-22" aria-labelledby="ko-22-heading">
+    <h2 id="ko-22-heading"><span class="n">제22조</span> (이용제한 및 이의제기)</h2>
+    <ol>
+      <li>회사는 회원이 이 약관, 개별 운영기준 또는 법령을 위반한 경우 위반의 내용, 고의성, 반복성, 피해 규모와 시정 여부를 고려하여 다음 조치를 할 수 있습니다.
+        <ol>
+          <li>경고 또는 시정요구</li>
+          <li>콘텐츠 삭제·마스킹·접근 제한</li>
+          <li>특정 기능 또는 Space 참여 제한</li>
+          <li>일정 기간의 서비스 이용정지</li>
+          <li>현재 이용계약의 종료 및 재가입 제한</li>
+        </ol>
+      </li>
+      <li>이용정지 또는 재가입 제한 기간은 위반의 심각성에 따라 정하며 <strong>최대 3년</strong>으로 합니다.</li>
+      <li>다음 행위는 중대한 위반으로 판단될 수 있습니다.
+        <ol>
+          <li>결제사기, 반복적인 부정 환불 또는 chargeback 악용</li>
+          <li>계정 탈취, 악성코드 배포, 취약점 악용 또는 서비스 공격</li>
+          <li>다른 이용자에 대한 중대한 괴롭힘, 협박 또는 권리침해</li>
+          <li>불법정보 유통 또는 범죄에 서비스를 이용하는 행위</li>
+          <li>이용제한을 반복적으로 우회하는 행위</li>
+          <li>그 밖에 회사나 이용자에게 중대한 피해를 발생시키는 행위</li>
+        </ol>
+      </li>
+      <li>회사는 원칙적으로 조치의 사유, 범위, 기간 및 이의제기 방법을 회원에게 알리고 가능한 경우 소명 기회를 제공합니다.</li>
+      <li>긴급한 위해 방지, 보안, 수사기관의 적법한 요청 또는 제3자 권리 보호를 위해 선조치가 필요한 경우 회사는 먼저 조치한 뒤 사후에 알릴 수 있습니다.</li>
+      <li>회원은 조치 통지를 받은 날부터 합리적인 기간 안에 <a href="mailto:contact@rootkernel.xyz">contact@rootkernel.xyz</a>를 통해 이의를 제기할 수 있습니다. 회사는 제출된 자료를 검토하고 결과를 안내합니다.</li>
+      <li>기간제 이용제한은 과거 공동 기록의 삭제 사유가 아니며, 제한이 끝나면 서비스 정책에 따라 기존 기록에 다시 접근할 수 있습니다.</li>
+      <li>이용제한을 받은 회원이 탈퇴하더라도 해당 이용제한은 원래 정한 종료일까지 유지됩니다. 회사는 재가입 제한을 집행하기 위해 개인정보 처리방침에서 정한 식별정보를 이용제한 종료일까지, 최대 3년간 별도로 보관할 수 있습니다.</li>
+    </ol>
+  </section>
+
+  <section id="ko-23" aria-labelledby="ko-23-heading">
+    <h2 id="ko-23-heading"><span class="n">제23조</span> (회원 탈퇴와 재가입)</h2>
+    <ol>
+      <li>회원은 앱에서 제공하는 회원 탈퇴 기능을 통해 언제든지 이용계약 종료를 요청할 수 있습니다. 회사는 오조작 방지를 위해 명시적인 최종 확인을 요구할 수 있습니다.</li>
+      <li>회사는 탈퇴 요청을 즉시 접수하고 서비스 이용을 중단하며 개인정보와 계정 정리 절차를 시작합니다.</li>
+      <li>탈퇴 시 회사는 회원의 현재 Pearl 잔액, 구매 건별 사용·예약·환불 상태와 미확정 구명조끼 예약을 확인합니다.</li>
+      <li>회원이 부담한 미확정 Pearl 예약은 제17조 제6항에 따라 해제·반환 또는 소멸 처리합니다. 다른 회원이 탈퇴 회원의 구명조끼를 위해 부담한 Pearl도 같은 기준에 따라 원래 부담한 회원에게 반환하거나, 반환 시점에 이미 유효기간이 지난 무상 Pearl이면 소멸 처리합니다.</li>
+      <li>회원 탈퇴는 유료 Pearl의 환불 신청이나 자동 환불을 의미하지 않습니다. 환불을 원하는 회원은 제19조에 따라 Apple App Store 또는 Google Play의 환불 절차를 이용해야 합니다.</li>
+      <li>탈퇴 전에 이미 결제사업자에 접수된 환불과 탈퇴 후 결제사업자로부터 전달되는 환불 결과는 일반 회원정보와 분리된 결제·환불 기록을 이용하여 계속 처리할 수 있습니다. 회원 탈퇴만으로 관계 법령상 환불권이 소멸하지 않습니다.</li>
+      <li>무상 Pearl은 탈퇴 시 소멸합니다.</li>
+      <li>회사는 닉네임, 프로필 이미지, 선택 프로필, 친구 관계, 개인 퀴즈 답안 및 알림 토큰 등 직접 식별정보를 개인정보 처리방침에 따라 삭제합니다.</li>
+      <li>공동 기록에서는 탈퇴 회원의 닉네임과 프로필 이미지를 삭제하고 <code>탈퇴한 사용자</code> 표식으로 대체합니다. 공동 기록의 유지와 삭제는 제15조에 따릅니다.</li>
+      <li>결제·환불·분쟁 기록, 약관 동의 이력 및 관계 법령상 보존해야 하는 기록은 일반 회원정보와 분리하여 정해진 목적과 기간 동안 보관할 수 있습니다.</li>
+      <li>정상 탈퇴자는 회사의 개인정보 및 계정 정리 작업이 완료된 뒤 이전에 사용한 로그인 제공자 계정으로 다시 가입할 수 있습니다.</li>
+      <li>재가입 시 새로운 회원 계정과 Sudal 회원 ID가 발급될 수 있으며, 과거 계정의 비교 기록, 친구 관계, 퀴즈 답안, 프로필 또는 Pearl은 새 계정과 연결하거나 복원하지 않습니다.</li>
+      <li>과거 계정의 환불이 진행 중이더라도 제11항의 조건을 충족하면 재가입할 수 있습니다. 진행 중인 환불은 새 계정이나 새 Pearl 지갑에 연결되지 않습니다.</li>
+      <li>이용제한 중인 회원도 탈퇴할 수 있습니다. 다만 이용제한과 재가입 제한은 제22조에 따라 원래 종료일까지 계속 적용됩니다.</li>
+      <li>별도 계약이나 명시적 동의를 거쳐 공식 채택된 퀴즈 제안의 탈퇴 후 권리관계는 해당 별도 계약 또는 동의에 따릅니다.</li>
+      <li>탈퇴한 회원은 Apple App Store 또는 Google Play 주문번호·구매 영수증, 결제일·금액·상품명 또는 그 밖의 합리적인 확인자료를 제출하여 법정 보존기간 안의 본인 결제·환불 내역을 요청할 수 있습니다. 이 절차는 과거 계정을 복원하거나 새 계정과 연결하기 위한 용도로 사용되지 않습니다.</li>
+    </ol>
+  </section>
+
+  <section id="ko-24" aria-labelledby="ko-24-heading">
+    <h2 id="ko-24-heading"><span class="n">제24조</span> (개인정보 보호)</h2>
+    <ol>
+      <li>회사는 관계 법령에 따라 회원의 개인정보를 보호합니다.</li>
+      <li>개인정보의 처리 목적, 항목, 보유기간, 공동 기록, 회원 탈퇴, 결제기록, 처리위탁, 국외 이전 및 권리행사에 관한 구체적인 내용은 별도의 <strong>Sudal 개인정보 처리방침</strong>에 따릅니다.</li>
+      <li>개인정보 처리방침은 다음 주소에서 확인할 수 있습니다.
+        <ul>
+          <li><a href="https://rootkernel.xyz/sudal/privacy/">https://rootkernel.xyz/sudal/privacy/</a></li>
+        </ul>
+      </li>
+      <li>회원 탈퇴 또는 동의 철회가 있더라도 회사는 전자상거래 기록, 분쟁 기록 및 이용제한 우회 방지정보를 관계 법령과 개인정보 처리방침에서 정한 목적·기간 동안 분리 보관할 수 있습니다.</li>
+    </ol>
+  </section>
+
+  <section id="ko-25" aria-labelledby="ko-25-heading">
+    <h2 id="ko-25-heading"><span class="n">제25조</span> (통지)</h2>
+    <ol>
+      <li>회사는 앱 내 공지, 법적 문서 화면, 공개된 서비스 문서 페이지, 이메일, 푸시 알림 또는 그 밖에 이용자가 확인할 수 있는 합리적인 방법으로 통지할 수 있습니다.</li>
+      <li>회원 전체에 대한 일반적인 통지는 앱 내 공지 또는 공개 문서 페이지에 7일 이상 게시하는 방법으로 할 수 있습니다.</li>
+      <li>이용자의 거래, 이용제한, 약관상 권리·의무 또는 서비스 종료에 중대한 영향을 미치는 사항은 회사가 보유하고 회원이 사용하기로 한 연락수단이나 앱 내 개별 화면을 통해 가능한 범위에서 별도로 알립니다.</li>
+      <li>푸시 알림을 선택하지 않은 회원에게 푸시 알림만으로 중요한 통지가 완료된 것으로 처리하지 않습니다.</li>
+    </ol>
+  </section>
+
+  <section id="ko-26" aria-labelledby="ko-26-heading">
+    <h2 id="ko-26-heading"><span class="n">제26조</span> (손해배상과 책임의 제한)</h2>
+    <ol>
+      <li>회사 또는 회원이 이 약관이나 법령을 위반하여 상대방에게 손해를 입힌 경우 귀책사유가 있는 당사자는 관계 법령에 따라 그 손해를 배상합니다.</li>
+      <li>회사는 천재지변, 전쟁, 국가비상사태, 이용자에게 책임 있는 사유 또는 회사가 합리적으로 통제할 수 없는 통신망·클라우드·인증·결제 플랫폼의 장애로 서비스를 제공할 수 없는 경우 책임이 제한될 수 있습니다.</li>
+      <li>회사는 회원이 작성한 콘텐츠의 정확성이나 회원 사이의 행위를 보증하지 않습니다. 다만 회사가 위법성 또는 권리침해를 알았거나 알 수 있었음에도 관계 법령상 필요한 조치를 하지 않은 경우는 제외합니다.</li>
+      <li>회사는 무료로 제공하는 서비스와 관련하여 회사의 고의 또는 과실 없이 발생한 손해에 대해서는 관계 법령이 허용하는 범위에서 책임을 지지 않습니다.</li>
+      <li>이 조는 회사의 고의 또는 중대한 과실로 인한 책임, 소비자의 법정 권리 또는 관계 법령상 제한할 수 없는 책임을 배제하거나 감경하지 않습니다.</li>
+    </ol>
+  </section>
+
+  <section id="ko-27" aria-labelledby="ko-27-heading">
+    <h2 id="ko-27-heading"><span class="n">제27조</span> (분쟁 해결 및 준거법)</h2>
+    <ol>
+      <li>회사와 회원은 서비스 이용과 관련한 분쟁을 원만하게 해결하기 위해 성실하게 협의합니다.</li>
+      <li>회원은 콘텐츠 또는 전자상거래 관련 피해에 관하여 콘텐츠분쟁조정위원회, 한국소비자원, 전자문서·전자거래분쟁조정위원회 등 관계 법령에 따른 기관에 조정 또는 피해구제를 신청할 수 있습니다.</li>
+      <li>이 약관과 서비스 이용계약에는 대한민국 법령을 적용합니다.</li>
+      <li>회사와 회원 사이의 소송은 「민사소송법」 등 관계 법령이 정하는 관할법원에 제기합니다. 이 약관은 소비자에게 부당하게 불리한 전속관할을 정하지 않습니다.</li>
+    </ol>
+  </section>
+
+  <section id="ko-addendum" aria-labelledby="ko-addendum-heading">
+    <h2 id="ko-addendum-heading">부칙</h2>
+    <ol>
+      <li>이 약관은 2026년 12월 1일부터 시행합니다.</li>
+      <li>이 약관 시행 전에 별도의 Sudal 이용약관이 적용되지 않은 경우 이전 약관은 없습니다.</li>
+    </ol>
+  </section>
+
+  <footer>
+    <p>루트커널 · 대표 정영훈</p>
+    <p><a href="/">rootkernel.xyz</a></p>
+  </footer>
+</article>
+
+<article id="en" lang="en">
+  <header>
+    <div class="bar">
+      <a class="brand" href="/en/">Root Kernel</a>
+      <nav class="lang" aria-label="Language"><a href="#ko" lang="ko">한국어</a><a href="#en" aria-current="true">English</a></nav>
+    </div>
+    <h1>Sudal Terms of Service</h1>
+    <dl class="meta">
+      <div><dt>Service provider</dt><dd>Root Kernel (루트커널)</dd></div>
+      <div><dt>Representative</dt><dd>Yeonghun Jeong</dd></div>
+      <div><dt>Address</dt><dd>Himna Shared Office, 1st floor, Seoul 50 Plus Foundation, 36-25 Oryu-ro, Guro-gu, Seoul, Republic of Korea</dd></div>
+      <div><dt>Customer support</dt><dd><a href="mailto:contact@rootkernel.xyz">contact@rootkernel.xyz</a> / <a href="tel:010-2516-1729">010-2516-1729</a></dd></div>
+      <div><dt>Business registration no.</dt><dd>838-78-00573</dd></div>
+      <div><dt>Mail-order business registration no.</dt><dd>No. 2026-서울구로-1241 (2026 Seoul Guro 1241)</dd></div>
+      <div><dt>Public URL</dt><dd><a href="https://rootkernel.xyz/sudal/terms/">https://rootkernel.xyz/sudal/terms/</a></dd></div>
+      <div><dt>Version</dt><dd><code>sudal-terms-2026-12-01</code></dd></div>
+      <div><dt>Publication date</dt><dd><time datetime="2026-12-01T00:00:00+09:00">December 1, 2026</time></dd></div>
+      <div><dt>Effective date</dt><dd><time datetime="2026-12-01T00:00:00+09:00">December 1, 2026</time></dd></div>
+    </dl>
+  </header>
+
+  <p class="notice">In the event of any discrepancy or conflict in interpretation between the Korean and English versions, the Korean version shall prevail.</p>
+  <p>Root Kernel (the “Company”) thanks you for using Sudal. These terms set out the rights, obligations, and responsibilities of the Company and users in connection with the use of the Service.</p>
+
+  <section id="en-1" aria-labelledby="en-1-heading">
+    <h2 id="en-1-heading"><span class="n">Article 1</span> (Purpose)</h2>
+    <p>These terms govern the use of the Sudal mobile application, web service, and associated customer support, payment, and legal notice services provided by the Company (the “Service”). They also set out the rights, obligations, and responsibilities of the Company and users.</p>
+  </section>
+
+  <section id="en-2" aria-labelledby="en-2-heading">
+    <h2 id="en-2-heading"><span class="n">Article 2</span> (Definitions)</h2>
+    <p>The following definitions apply in these terms.</p>
+    <ol>
+      <li>A <strong>“User”</strong> is a person who uses the Service under these terms.</li>
+      <li>A <strong>“Member”</strong> is a User for whom a Sudal account has been created after confirming that they are at least 14 years old, agreeing to these terms, and completing authentication through an external method supported by the Company.</li>
+      <li>A <strong>“Profile”</strong> is information that identifies a Member within the Service, such as a nickname, profile image, and language and region settings.</li>
+      <li>A <strong>“Quiz”</strong> is a multiple-choice question selected and provided by the Company. A <strong>“Quiz Set”</strong> is a collection of Quizzes arranged in order.</li>
+      <li>A <strong>“Space”</strong> is a real-time area that Members create or join to review or edit Quiz answers and compare their results.</li>
+      <li>A <strong>“Comparison Result”</strong> is a result generated in a Space, including a snapshot of each participant’s answers when the comparison starts, the match rate, and the time of comparison.</li>
+      <li>A <strong>“Shared Record”</strong> is a Comparison Result, shared photo, or shared note that Members who took part in the same comparison can view together.</li>
+      <li><strong>“User Content”</strong> includes profile images, shared photos, shared notes, Quiz Proposals, and other materials a Member enters, creates, uploads, or transmits through the Service.</li>
+      <li>A <strong>“Quiz Proposal”</strong> is a question, answer choices, title, and description that a Member submits for the Company to consider as an official Quiz.</li>
+      <li><strong>“Pearl”</strong> is an electronic unit used within the Service to access designated features.</li>
+      <li><strong>“Paid Pearl”</strong> is Pearl included in a product a Member buys with money. It includes both the base amount and any additional Pearl granted as part of the purchase.</li>
+      <li><strong>“Free Pearl”</strong> is Pearl granted independently of a paid purchase. It includes <strong>“Daily Free Pearl”</strong>, granted on the first visit in each designated daily grant window, and <strong>“Bonus Pearl”</strong>, granted for completing a profile, through events or promotions, or for operational reasons.</li>
+      <li>A <strong>“Life Jacket”</strong> is a feature that reserves or spends Pearl at designated stages of a Space to support access to designated features for the Member or another participant.</li>
+      <li>A <strong>“Payment Provider”</strong> is the Apple App Store or Google Play.</li>
+      <li><strong>“Account Closure”</strong> is a Member’s voluntary request to end the service agreement.</li>
+      <li>A <strong>“Use Restriction”</strong> is a warning, content or feature restriction, temporary suspension, account suspension, or restriction on re-registration imposed by the Company for a violation of these terms or applicable law.</li>
+      <li>Terms not defined here have the meanings given in applicable law, the specific guidance shown in the Service, and ordinary commercial practice.</li>
+    </ol>
+  </section>
+
+  <section id="en-3" aria-labelledby="en-3-heading">
+    <h2 id="en-3-heading"><span class="n">Article 3</span> (Publication of these terms and business information)</h2>
+    <ol>
+      <li>The Company publishes these terms on the sign-in or registration screen, the in-app legal documents screen, or a public terms page so that Users can easily review them.</li>
+      <li>When providing paid services, the Company displays the business information and transaction terms required by applicable law on the purchase screen or a linked screen.</li>
+      <li>Users may ask about the Service, payments, refunds, Use Restrictions, and infringements of rights through the following contacts.
+        <ul>
+          <li>Email: <a href="mailto:contact@rootkernel.xyz">contact@rootkernel.xyz</a></li>
+          <li>Phone: 010-2516-1729</li>
+          <li>Address: Himna Shared Office, 1st floor, Seoul 50 Plus Foundation, 36-25 Oryu-ro, Guro-gu, Seoul, Republic of Korea</li>
+        </ul>
+      </li>
+    </ol>
+  </section>
+
+  <section id="en-4" aria-labelledby="en-4-heading">
+    <h2 id="en-4-heading"><span class="n">Article 4</span> (Effect and amendment of these terms)</h2>
+    <ol>
+      <li>These terms take effect when the User has reviewed and agreed to them and the service agreement is formed.</li>
+      <li>The Company may amend these terms within the limits of applicable law.</li>
+      <li>When amending these terms, the Company states the effective date and reason for the change and generally gives notice starting at least 7 days before the effective date. For changes unfavorable to Users or materially affecting their rights or obligations, the Company generally gives notice starting at least 30 days before the effective date.</li>
+      <li>The Company makes reasonable efforts to present the old and new provisions in a way that makes them easy to compare.</li>
+      <li>Changes that do not materially affect Users’ rights or obligations, such as editorial changes or updates to contact details, may take effect after advance notice.</li>
+      <li>If applicable law requires separate consent for a material or unfavorable change, such as one that reduces Users’ rights or expands their obligations, the Company obtains that consent separately. A User’s silence alone does not constitute consent to an unfavorable change.</li>
+      <li>A Member who does not agree to the amended terms may request Account Closure. If the changes cannot apply to the existing agreement and continued provision of the Service is impracticable, the Company may end the service agreement in accordance with applicable law.</li>
+      <li>If these terms differ from an agreement the Company has individually made with a Member, the individual agreement prevails.</li>
+    </ol>
+  </section>
+
+  <section id="en-5" aria-labelledby="en-5-heading">
+    <h2 id="en-5-heading"><span class="n">Article 5</span> (Formation of the service agreement)</h2>
+    <ol>
+      <li>The service agreement is formed when all of the following steps are complete and a Sudal account is created on the Company’s server.
+        <ol>
+          <li>The User confirms that they are at least 14 years old.</li>
+          <li>The User agrees to these terms.</li>
+          <li>The User acknowledges the Privacy Policy.</li>
+          <li>The User authenticates through a method supported by the Company, such as Google, Apple, Kakao, Naver, or Facebook.</li>
+          <li>The Company verifies the authentication information and approves the registration.</li>
+        </ol>
+      </li>
+      <li>The Company may refuse registration or cancel or end the service agreement after registration in any of the following cases.
+        <ol>
+          <li>The applicant has misappropriated another person’s credentials or means of payment.</li>
+          <li>A person under 14 applies to register, or the Company confirms that the age restriction has been bypassed.</li>
+          <li>The applicant supplies false information or registers to disrupt the Service.</li>
+          <li>The applicant attempts to evade an active Use Restriction or restriction on re-registration.</li>
+          <li>Technical or operational constraints make it difficult to accommodate the account, or the Company cannot provide the Service under applicable law.</li>
+          <li>Other unlawful or fraudulent conduct is identified during registration.</li>
+        </ol>
+      </li>
+      <li>When refusing registration or ending an agreement, the Company communicates the reason and how to appeal to the extent permitted by applicable law.</li>
+      <li>Sudal sign-in may be restricted if authentication cannot be maintained because an external authentication provider suspends an account, experiences an outage, or changes its policies.</li>
+    </ol>
+  </section>
+
+  <section id="en-6" aria-labelledby="en-6-heading">
+    <h2 id="en-6-heading"><span class="n">Article 6</span> (Use by children under 14 and by minors)</h2>
+    <ol>
+      <li>Registration is open to persons aged 14 or older.</li>
+      <li>Persons under 14 may not register as Members or use the Service.</li>
+      <li>Year of birth is optional Profile information. It does not substitute for the legal age confirmation in paragraph 1. The Company may offer only a range of birth years corresponding to persons aged 14 or older.</li>
+      <li>If the Company confirms or reasonably suspects during use of the Service that a Member is under 14, it may restrict use and request further verification. While the Company does not offer a legal representative consent feature, it may end the service agreement for the account and handle personal information under the Privacy Policy.</li>
+      <li>A minor aged 14 or older may need consent from a legal representative under applicable law to purchase Paid Pearl or enter a separate agreement for the adoption of a Quiz Proposal.</li>
+      <li>Under applicable law, a minor or their legal representative may cancel an agreement made without the representative’s consent. This does not apply where the law bars cancellation, including where the purchase was within the scope of property the representative permitted the minor to dispose of, or the minor used deception to make others believe they were an adult or had the representative’s consent.</li>
+    </ol>
+  </section>
+
+  <section id="en-7" aria-labelledby="en-7-heading">
+    <h2 id="en-7-heading"><span class="n">Article 7</span> (Management of accounts and authentication methods)</h2>
+    <ol>
+      <li>Members must safeguard their authentication methods, sign-in provider accounts, and devices and must not allow unauthorized third parties to use them.</li>
+      <li>Members who become aware of account theft, disclosure of authentication information, or an irregular payment must promptly notify the authentication provider, the Payment Provider, and the Company and take necessary protective steps.</li>
+      <li>When required for security, the Company may require reauthentication, sign Members out, revoke tokens, or temporarily protect an account.</li>
+      <li>Members must ensure that information displayed in the Service, such as nicknames and profile images, does not violate applicable law or others’ rights.</li>
+      <li>A Member may bear losses resulting from negligent management of their authentication methods where the Company did not act intentionally or negligently.</li>
+    </ol>
+  </section>
+
+  <section id="en-8" aria-labelledby="en-8-heading">
+    <h2 id="en-8-heading"><span class="n">Article 8</span> (Features of the Service)</h2>
+    <ol>
+      <li>The Company may provide the following features.
+        <ol>
+          <li>Member authentication and management of accounts and Profiles</li>
+          <li>Viewing and answering Quizzes and Quiz Sets, and saving and editing answers</li>
+          <li>Creating, joining, running, and leaving Spaces, and synchronizing status in real time</li>
+          <li>Comparing participants’ answers and providing match rates and Comparison Results</li>
+          <li>Creating, uploading, and viewing shared photos and shared notes</li>
+          <li>Friend relationships, online or offline status, invitations, and browsing comparison history</li>
+          <li>Submission, editing, and cancellation of Quiz Proposals, and access to review results</li>
+          <li>Granting, purchasing, reserving, spending, reclaiming, and refunding Pearl, and providing transaction history</li>
+          <li>Life Jackets, check-in benefits, rewards for completing a Profile, and event features</li>
+          <li>Push notifications, error analysis, product analytics, and feature experiments for Users who opt in</li>
+          <li>Announcements, recommended Quizzes, and home content edited and provided by the Company</li>
+          <li>Other features described on Service screens</li>
+        </ol>
+      </li>
+      <li>The Service does not offer a feature that collects or stores the physical location or coordinates of a comparison session.</li>
+      <li>Conditions for use, participant limits, capacity, supported devices, availability by region, retention periods, and operation of specific features may be governed by guidance shown on the relevant Service screens.</li>
+      <li>Some features use external authentication, payment, or cloud systems, so the providers’ terms and policies may also apply.</li>
+    </ol>
+  </section>
+
+  <section id="en-9" aria-labelledby="en-9-heading">
+    <h2 id="en-9-heading"><span class="n">Article 9</span> (Modification, interruption, and termination of the Service)</h2>
+    <ol>
+      <li>The Company may change all or part of the Service for improvements, security, compliance with applicable law, changes to external platforms, or operational needs.</li>
+      <li>The Company gives reasonable advance notice of changes that materially affect Members’ rights or obligations or use of paid services. Where advance notice is impracticable, such as for emergency security response or outage remediation, the Company gives notice without delay afterward.</li>
+      <li>The Company may temporarily suspend all or part of the Service for any of the following reasons.
+        <ol>
+          <li>Scheduled or emergency maintenance or equipment replacement</li>
+          <li>Failures of a communications network, cloud provider, authentication provider, or Payment Provider</li>
+          <li>Emergency response to a security incident or misuse</li>
+          <li>Natural disaster, war, national emergency, or comparable force majeure</li>
+          <li>Applicable law or a lawful order of a court or administrative authority</li>
+        </ol>
+      </li>
+      <li>If the Company ends the entire Service, it gives reasonable advance notice of the date and reason for termination and how Paid Pearl and pending payments and refunds will be handled.</li>
+      <li>If paid services cannot be provided for reasons attributable to the Company, it takes necessary measures such as providing a substitute, refunding, or paying damages under applicable law.</li>
+    </ol>
+  </section>
+
+  <section id="en-10" aria-labelledby="en-10-heading">
+    <h2 id="en-10-heading"><span class="n">Article 10</span> (Joining Spaces and making comparisons)</h2>
+    <ol>
+      <li>The Member who creates a Space becomes its host and may invite participants and manage progress within the limits set by the Service.</li>
+      <li>Participants may join through a QR code, entry code, invitation, or another method provided by the Company.</li>
+      <li>The Company may set technical limits on minimum and maximum participants per Space, the states in which entry is allowed, simultaneous participation, the number of Spaces created, and the number of connections.</li>
+      <li>A comparison uses each participant’s final answers saved when the comparison begins. Answer changes made after the comparison is complete do not affect the Comparison Result already generated.</li>
+      <li>A host or administrator may remove a participant from a Space to operate the Service or protect participants. Removal from a Space does not restrict use of the entire Member account unless there is a separate basis for a Use Restriction.</li>
+      <li>Real-time status and Pearl reservations may update after disconnection, reconnection, cancellation of participation, closure of the Space, or a change in progress.</li>
+      <li>The Company informs Users that real-time status may temporarily display differently because of network delays, participant departures, device conditions, or external system failures, and takes reasonable steps to restore and synchronize it.</li>
+    </ol>
+  </section>
+
+  <section id="en-11" aria-labelledby="en-11-heading">
+    <h2 id="en-11-heading"><span class="n">Article 11</span> (Friends, online status, and notifications)</h2>
+    <ol>
+      <li>A friend relationship may be created automatically between Members who complete a comparison in the same Space, according to the criteria communicated through the Service.</li>
+      <li>Removing a friend may leave prior Comparison Results and Shared Records available for the periods set out in these terms and the Privacy Policy. A friend relationship may be created again after another comparison is completed.</li>
+      <li>Nicknames, profile images, and online or offline status may be shown to friends or participants in the same Space.</li>
+      <li>Push notifications are provided only if the Member gives separate consent and grants device notification permission. Members can turn off notifications in app settings or device settings.</li>
+      <li>The Company does not shift all consequences of missed notifications to Members solely because notifications are optional. Where possible, the Company also communicates important matters such as transactions or account status on in-app screens or in separate notices.</li>
+    </ol>
+  </section>
+
+  <section id="en-12" aria-labelledby="en-12-heading">
+    <h2 id="en-12-heading"><span class="n">Article 12</span> (Users’ obligations and prohibited conduct)</h2>
+    <p>Members must not engage in any of the following conduct.</p>
+    <ol>
+      <li>Violating applicable law, these terms, or specific operating rules for the Service</li>
+      <li>Misappropriating another person’s account, personal information, content, or means of payment</li>
+      <li>Impersonating another person or misrepresenting age, authority, origin, or ownership of rights</li>
+      <li>Infringing copyright, trademarks, portrait rights, privacy, reputation, or other third-party rights</li>
+      <li>Creating or transmitting hateful, discriminatory, threatening, harassing, obscene, unlawful, or malicious material</li>
+      <li>Including a third party’s personal information in a shared photo or note without a legitimate basis, or obstructing reports of infringements of rights</li>
+      <li>Disrupting the stable operation of the Service by distributing malware, using irregular automation, exploiting vulnerabilities, reverse engineering, or making excessive requests</li>
+      <li>Sharing or using entry codes, download links, upload URLs, or access permissions beyond the scope authorized</li>
+      <li>Acquiring or using Pearl, Life Jackets, Profile rewards, check-in benefits, payments, refunds, or events through irregular or fraudulent means</li>
+      <li>Repeatedly canceling payments without a legitimate reason or abusing Payment Provider procedures such as chargebacks</li>
+      <li>Evading Use Restrictions or restrictions on re-registration</li>
+      <li>Otherwise harming the Company or a third party or undermining the fairness or reliability of the Service</li>
+    </ol>
+  </section>
+
+  <section id="en-13" aria-labelledby="en-13-heading">
+    <h2 id="en-13-heading"><span class="n">Article 13</span> (Company content and intellectual property)</h2>
+    <ol>
+      <li>The rights in the Service’s software, trade name, logo, UI, database structure, and official Quizzes and content that the Company creates or lawfully licenses belong to the Company or the lawful rights holder.</li>
+      <li>The Company grants Members only a limited, personal, nonexclusive, nontransferable license to use the Service.</li>
+      <li>Without prior permission from the Company or the rights holder, Members must not use the Service or official content for reproduction, distribution, sale, rental, public transmission, data collection, commercial use, or creation of derivative works. This does not apply where expressly permitted by applicable law.</li>
+      <li>This article does not transfer a Member’s lawful rights in User Content to the Company.</li>
+    </ol>
+  </section>
+
+  <section id="en-14" aria-labelledby="en-14-heading">
+    <h2 id="en-14-heading"><span class="n">Article 14</span> (Rights in and license to User Content)</h2>
+    <ol>
+      <li>Except for Quiz Proposals under Article 16, rights in User Content belong to the Member who created it or lawfully holds those rights.</li>
+      <li>Members grant the Company a nonexclusive, royalty-free license to store, reproduce, transmit, display, convert formats, resize, back up, and technically process User Content within the Service.</li>
+      <li>The license in paragraph 2 is limited to what is needed to provide the Service, carry out sharing selected by the Member, protect security, respond to incidents, convert formats, and carry out deletion and backup.</li>
+      <li>The license in paragraph 2 generally ends when the Member deletes the content or closes the account. It may continue only to the extent and for the period needed in the following circumstances.
+        <ol>
+          <li>A Shared Record needs to remain available to other participants.</li>
+          <li>The law requires retention or the content is needed to address a dispute.</li>
+          <li>The content is being deleted from backups in sequence over the designated period.</li>
+        </ol>
+      </li>
+      <li>Members warrant that they hold the rights needed to submit their content and that it does not violate applicable law or any third-party rights.</li>
+      <li>The Company may delete, mask, temporarily block, or restrict access to unlawful content or content that violates these terms. Unless an urgent safety or security reason applies, the Company gives notice of the reason and the means of appeal.</li>
+    </ol>
+  </section>
+
+  <section id="en-15" aria-labelledby="en-15-heading">
+    <h2 id="en-15-heading"><span class="n">Article 15</span> (Use and retention of Shared Records)</h2>
+    <ol>
+      <li>Comparison Results, shared photos, and shared notes are Shared Records that Members in the same comparison create and view together.</li>
+      <li>Each participant may create, edit, or delete one shared note. All participants in the same comparison can view the shared notes each participant has created. A participant may not edit or delete another participant’s note.</li>
+      <li>Before uploaded images, including shared photos, are posted to the Service, the Company removes location metadata unnecessary for providing the Service, such as EXIF location data.</li>
+      <li>If one participant closes their account while another participant remains, the Company may retain Shared Records after replacing direct identifiers of the departing participant, such as the nickname and profile image, with the label <code>Former user</code>.</li>
+      <li>If all participants in the comparison close their accounts, the Company deletes shared photos and notes without delay. The Company stops displaying the Comparison Result in the Service and removes direct identifiers, and may retain only statistics that cannot identify individuals.</li>
+      <li>A time-limited Use Restriction is not a reason to delete past Shared Records. The Member cannot access those records during the restriction and can use them again after it ends.</li>
+      <li>If a Member subject to a Use Restriction closes their account, their direct identifiers are replaced as described in paragraph 4, and the Use Restriction remains in effect under Article 22.</li>
+      <li>If a Member or third party reports an infringement of privacy, portrait rights, copyright, or other rights in relation to a shared photo or note, the Company may delete or mask the material, restrict access, or temporarily block it after considering other participants’ rights and applicable law.</li>
+      <li>The Privacy Policy governs specific retention periods for Shared Records and the handling of personal information.</li>
+    </ol>
+  </section>
+
+  <section id="en-16" aria-labelledby="en-16-heading">
+    <h2 id="en-16-heading"><span class="n">Article 16</span> (Review and adoption of Quiz Proposals)</h2>
+    <ol>
+      <li>The Company selects and provides official Quizzes. A Quiz Proposal submitted by a User is made available to other Users only if the Company adopts it after internal review.</li>
+      <li>Members grant the Company nonexclusive, royalty-free permission to store, reproduce, and display a Quiz Proposal on internal review screens to the extent needed to receive and review the proposal.</li>
+      <li>The permission in paragraph 2 is limited to reviewing suitability, rights, safety, and technical feasibility. That permission alone does not allow the Company to publish the proposal as an official Quiz or use it for commercial purposes such as advertising or sale.</li>
+      <li>To adopt a Quiz Proposal as official content and publish, edit, translate, combine, adapt, distribute, or commercialize it, the Company enters a separate agreement with the Member or obtains express consent. The type and scope of rights, duration, territories, media, whether derivative works may be created, whether the Member’s name appears, and any compensation terms are determined separately.</li>
+      <li>The Company has no obligation to review or adopt a submitted proposal.</li>
+      <li>Members may submit only material they created or are legally authorized to submit and make available for review. They must not include third-party works, personal information, trade secrets, or unlawful information without authorization.</li>
+      <li>A Member may cancel a proposal using the method provided in the Service until a separate agreement or express consent for official adoption is in place.</li>
+      <li>Where a separate agreement for official adoption is made with a minor, the Company may confirm the legal representative’s consent under applicable law.</li>
+      <li>The scope of use after official adoption and the parties’ rights after Account Closure are governed by the separate agreement or express consent.</li>
+    </ol>
+  </section>
+
+  <section id="en-17" aria-labelledby="en-17-heading">
+    <h2 id="en-17-heading"><span class="n">Article 17</span> (Types and use of Pearl)</h2>
+    <ol>
+      <li>
+        <p>Pearl can be used only for designated features of the Service. It is not cash, a deposit, a security, or an investment product.</p>
+      </li>
+      <li>
+        <p>Unless separately permitted by the Company, Pearl cannot be exchanged for cash or transferred, lent, sold, or pledged directly between Members.</p>
+      </li>
+      <li>
+        <p>Sponsoring another participant’s Life Jacket pays for a designated feature on that participant’s behalf. The Pearl itself is not transferred to the other participant.</p>
+      </li>
+      <li>
+        <p>The Company accounts for Paid Pearl and Free Pearl separately.</p>
+      </li>
+      <li>
+        <p>When Pearl is spent or reserved, it is allocated in the following order.</p>
+        <ol>
+          <li>Available Daily Free Pearl</li>
+          <li>Available Bonus Pearl</li>
+          <li>Paid Pearl</li>
+        </ol>
+        <p>Within each of the Daily Free Pearl and Bonus Pearl categories, grants that expire first are allocated first. If grants of the same type expire at the same time, the grant recorded earlier in the transaction ledger takes priority. Existing Bonus Pearl with no recorded expiration is allocated after Bonus Pearl with an expiration and before Paid Pearl. Paid Pearl is allocated from earlier purchases first. If purchases have the same timestamp, the purchase recorded earlier in the ledger takes priority. The same rules apply to the allocation of amounts spent, reserved, released from reservation, reclaimed, or refunded by purchase. The Company records the amount granted for each purchase, the amount allocated for each transaction, and the remaining amount in the ledger.</p>
+      </li>
+      <li>
+        <p>Pearl reserved for a Life Jacket or similar feature cannot be used for anything else while reserved. When the conditions set by the Service for confirming the reservation are met, the Pearl is treated as spent. If Free Pearl expires during a reservation, it is still treated as validly spent if the reservation is confirmed. If a reservation is released because a participant cancels, the Space ends, or for a similar reason, any already expired Free Pearl lapses without restoration. Other Pearl is returned to the Member who originally provided it.</p>
+      </li>
+      <li>
+        <p>The grant conditions, amount, permitted uses, validity period, and expiration conditions of Free Pearl are displayed in the Service when granted. Free Pearl lapses after the stated validity period and is not refundable in cash.</p>
+      </li>
+      <li>
+        <p>Paid Pearl has no separate expiration date and may be used while the Service operates. Article 21 governs unused Paid Pearl when the Service ends.</p>
+      </li>
+      <li>
+        <p>The Company gives Members a way to view Paid and Free Pearl balances, reservations, spending, recovery, refunds, and transaction history.</p>
+      </li>
+      <li>
+        <p>If a system error causes Pearl to be granted, deducted, or reserved incorrectly, the Company corrects it based on objective transaction records and notifies the Member.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section id="en-18" aria-labelledby="en-18-heading">
+    <h2 id="en-18-heading"><span class="n">Article 18</span> (Purchase of Paid Pearl)</h2>
+    <ol>
+      <li>Paid Pearl may be purchased through the Apple App Store or Google Play.</li>
+      <li>Before purchase, the Company displays the following information on the purchase screen or a linked screen.
+        <ol>
+          <li>Seller and customer support information</li>
+          <li>Product name and total Paid Pearl included in the purchase, including the base and additional amounts</li>
+          <li>Actual purchase price, currency, taxes, and additional charges</li>
+          <li>Actual unit price of Paid Pearl for each purchase or how it is calculated</li>
+          <li>Time of supply and instructions for use</li>
+          <li>The fact that Paid Pearl has no separate expiration date and how it is handled if the Service ends</li>
+          <li>Conditions, grounds for restrictions, and application procedures for withdrawal from a purchase or a refund</li>
+          <li>Information on cancellation of contracts by minors</li>
+          <li>Other material transaction terms required by applicable law</li>
+        </ol>
+      </li>
+      <li>The actual payment amount and product terms are as shown on the purchase screen immediately before payment.</li>
+      <li>The Company grants Paid Pearl after verifying the order number, purchase token, or receipt received from the Payment Provider.</li>
+      <li>The Company may defer or refuse to grant Pearl if proof of purchase is invalid, the transaction has already been processed, payment verification is incomplete, or the Company suspects a fraudulent payment.</li>
+      <li>Members must use only payment methods in their own name or that they are lawfully authorized to use.</li>
+      <li>Minors must obtain their legal representative’s consent before purchasing Paid Pearl. Without that consent, a purchase agreement may be canceled under Article 6 and applicable law.</li>
+      <li>The Payment Provider’s exchange rates, taxes, payment fees, family billing, and account policies may also apply.</li>
+    </ol>
+  </section>
+
+  <section id="en-19" aria-labelledby="en-19-heading">
+    <h2 id="en-19-heading"><span class="n">Article 19</span> (Withdrawal from purchases and refunds of Paid Pearl)</h2>
+    <ol>
+      <li>
+        <p>A Member may request withdrawal from, rescission of, or termination of a Paid Pearl purchase agreement in the manner and within the time prescribed by applicable law.</p>
+      </li>
+      <li>
+        <p>As a general rule, the Member may withdraw within 7 days of receiving written details of the agreement or receiving the Paid Pearl, whichever is later.</p>
+      </li>
+      <li>
+        <p>If all or part of the Paid Pearl has been spent and provision of the digital content or service has begun, withdrawal may be limited for the portion spent. Statutory rights in a divisible unused portion, such as unused Paid Pearl, are unaffected.</p>
+      </li>
+      <li>
+        <p>To restrict withdrawal, the Company clearly discloses the restriction before purchase and takes steps required by applicable law.</p>
+      </li>
+      <li>
+        <p>If performance differs from the description, advertising, or agreement, the Member may request withdrawal or other relief within 3 months of receiving the Paid Pearl and within 30 days of learning or reasonably being able to learn of the discrepancy.</p>
+      </li>
+      <li>
+        <p>As a general rule, Paid Pearl refund requests are submitted, reviewed, and processed exclusively through the refund procedures of the Apple App Store or Google Play where the purchase was made. The Company does not issue separate cash or bank transfer refunds. If applicable law requires a different process, that law applies.</p>
+      </li>
+      <li>
+        <p>Members must request refunds as directed by the Payment Provider. Customer support can explain the process, verify transactions, and assist to the extent permitted by the Payment Provider. Contacting customer support alone does not submit a refund request to the Payment Provider.</p>
+      </li>
+      <li>
+        <p>Refund approval, amount, method, and timing may depend on review and policies of the Payment Provider. If the provider denies or delays a refund, the Member must contact or appeal to the provider directly. The Company helps provide transaction information as needed. This paragraph does not limit rights of Members or obligations of the Company under applicable law.</p>
+      </li>
+      <li>
+        <p>The Company may calculate the quantity of refundable Paid Pearl for each purchase that it reports to the Payment Provider or communicates to the Member by adding the following.</p>
+        <ol>
+          <li>Unused Paid Pearl balance</li>
+          <li>Paid Pearl used to fund unconfirmed Life Jacket reservations that were properly released in the refund process</li>
+          <li>Other Paid Pearl that the transaction ledger confirms has not yet been used to provide the Service</li>
+        </ol>
+      </li>
+      <li>
+        <p>As a general rule, the following are excluded from the refundable quantity.</p>
+        <ol>
+          <li>Free Pearl</li>
+          <li>Paid Pearl already spent</li>
+          <li>Amounts already refunded or canceled</li>
+          <li>Pearl acquired by fraudulent means</li>
+        </ol>
+      </li>
+      <li>
+        <p>As a general rule, the Company uses the following formula to estimate the refund for each purchase.</p>
+        <p><strong>Estimated refund = quantity of refundable Paid Pearl from the purchase × actual price per Paid Pearl for that purchase</strong></p>
+        <p>The actual price per Paid Pearl is the amount paid for the purchase divided by the total Paid Pearl granted for the product. Additional Pearl granted with the purchase counts as Paid Pearl and is included in the denominator. Free Pearl granted independently of the purchase is excluded. The amount may be adjusted according to the smallest unit of the payment currency and the Payment Provider’s processing rules.</p>
+      </li>
+      <li>
+        <p>Where there are multiple purchases, Article 17(5) and the Company’s transaction ledger determine which purchase the spent, reserved, or refunded Pearl came from.</p>
+      </li>
+      <li>
+        <p>The refundable quantity or estimated refund calculated by the Company is reference information for the Payment Provider’s review. It may differ from the amount or method the provider actually approves and processes. Except as otherwise required by applicable law, the actual refund follows the Payment Provider’s final determination.</p>
+      </li>
+      <li>
+        <p>If the Payment Provider confirms a partial refund, full refund, payment cancellation, chargeback, or purchase invalidation, the Company reflects it in the Pearl transaction ledger under Article 20.</p>
+      </li>
+      <li>
+        <p>If applicable law requires the Company to reimburse the Member, the Company initiates cancellation or reimbursement through the Payment Provider and takes necessary measures within the statutory time. When the funds are actually credited may depend on the Payment Provider’s processing time.</p>
+      </li>
+      <li>
+        <p>Overpayments and mistaken payments are generally returned through the cancellation or reimbursement method of the Payment Provider where the original purchase was made. Where applicable law requires other handling, that law applies.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section id="en-20" aria-labelledby="en-20-heading">
+    <h2 id="en-20-heading"><span class="n">Article 20</span> (Recovery and settlement after payment cancellation or chargeback)</h2>
+    <ol>
+      <li>If the Payment Provider confirms a partial refund, full refund, payment cancellation, chargeback, or purchase invalidation, the Company may reflect the result in the transaction ledger and reclaim the Paid Pearl associated with the purchase.</li>
+      <li>If a partial refund is issued, the Company reclaims Paid Pearl corresponding to the refund amount or proportion confirmed by the Payment Provider.</li>
+      <li>If a full refund, chargeback, or purchase invalidation occurs, the Company may reclaim all Paid Pearl granted with that purchase.</li>
+      <li>Only if the Paid Pearl to be reclaimed from that purchase due to a refund or payment cancellation exceeds the amount currently recoverable because it has already been spent or reserved for use in the Service may the Company record the difference as an internal <strong>recovery shortfall</strong>. Reserved Paid Pearl is treated like spent Pearl for refund and recovery purposes and is counted as actually spent when the Service’s confirmation conditions are met. If the reservation is released, the Company recovers returned Pearl up to the remaining shortfall and does not recover any amount twice where it has already been offset or waived or the recovery obligation has been canceled.</li>
+      <li>The Company does not record a recovery shortfall for refunds due to reasons attributable to the Company or in cases where applicable law prevents it from charging the Member with the shortfall.</li>
+      <li>If a shortfall is recorded, the Company may first offset it against later grants of Paid or Free Pearl to the Member, up to the amount granted, regardless of the type of Pearl. Pearl used for an offset is excluded from the available balance.</li>
+      <li>The Company shows the underlying transaction, basis for the calculation, offsets, and outcome in the transaction history.</li>
+      <li>The Company does not permanently restrict a Member solely because of a shortfall. If payment fraud, intentional chargeback abuse, or repeated fraudulent refunds are confirmed, it may impose a separate Use Restriction under Article 22.</li>
+      <li>If a recovery or shortfall was recorded incorrectly due to a Company error, the Company corrects it without delay. A Member may dispute the calculation at <a href="mailto:contact@rootkernel.xyz">contact@rootkernel.xyz</a>.</li>
+    </ol>
+  </section>
+
+  <section id="en-21" aria-labelledby="en-21-heading">
+    <h2 id="en-21-heading"><span class="n">Article 21</span> (Interruption or termination of paid services)</h2>
+    <ol>
+      <li>Paid Pearl may be used while the Service operates, with no separate expiration date.</li>
+      <li>If the Company ends the entire Service or all or a material part of Paid Pearl sales or paid features, it generally gives notice at least 30 days before termination. The notice states the termination date and reason, how unused Paid Pearl and pending payments and refunds are handled, the refund request period, and contact details.</li>
+      <li>For at least 30 days after the Service ends, the Company keeps a channel open for refund requests and inquiries. Free Pearl is not refundable.</li>
+      <li>Refunds of unused Paid Pearl are generally handled under applicable law and the procedures of the Apple App Store or Google Play where the purchase was made.</li>
+      <li>If a refund through the Payment Provider is unavailable or more verification is needed, the Company may request identity and payment verification information through an in-app notice, a public webpage, or contact details it holds, to carry out the refund process in paragraph 4 or measures required by applicable law. If the Company cannot complete the process because it cannot contact the Member, the Member did not apply within the announced period, or the Member did not provide the required information, the Company may close the case after recording the reason. This does not extinguish the underlying right to a refund or limit the Member’s rights under applicable law.</li>
+      <li>If a purchased paid service cannot be supplied for reasons attributable to the Company or has a material defect, the Company takes appropriate measures such as supplemental or substitute provision, a refund, or damages under applicable law and the Payment Provider’s procedures.</li>
+      <li>Ending the Service does not exclude Members’ statutory rights of withdrawal, refund, or damages.</li>
+    </ol>
+  </section>
+
+  <section id="en-22" aria-labelledby="en-22-heading">
+    <h2 id="en-22-heading"><span class="n">Article 22</span> (Use Restrictions and appeals)</h2>
+    <ol>
+      <li>If a Member violates these terms, specific operating rules, or applicable law, the Company may take the following measures after considering the nature, intent, frequency, and impact of the violation and whether it was remedied.
+        <ol>
+          <li>Warning or demand for corrective action</li>
+          <li>Deletion, masking, or access restriction for content</li>
+          <li>Restrictions on particular features or participation in a Space</li>
+          <li>Suspension of access to the Service for a specified time</li>
+          <li>Termination of the current service agreement and restriction on re-registration</li>
+        </ol>
+      </li>
+      <li>The duration of a suspension or restriction on re-registration depends on the severity of the violation and is limited to <strong>3 years</strong>.</li>
+      <li>The following conduct may be treated as a serious violation.
+        <ol>
+          <li>Payment fraud, repeated fraudulent refunds, or chargeback abuse</li>
+          <li>Account takeover, malware distribution, exploitation of vulnerabilities, or attacks on the Service</li>
+          <li>Serious harassment, threats, or infringements of the rights of other Users</li>
+          <li>Distribution of unlawful information or use of the Service to commit a crime</li>
+          <li>Repeated evasion of Use Restrictions</li>
+          <li>Other conduct that causes substantial harm to the Company or Users</li>
+        </ol>
+      </li>
+      <li>The Company generally informs the Member of the reason, scope, duration, and appeal method, and gives the Member an opportunity to respond where possible.</li>
+      <li>Where advance action is needed to prevent imminent harm, protect security, respond to a lawful request from an investigative authority, or protect third-party rights, the Company may act first and give notice afterward.</li>
+      <li>A Member may appeal at <a href="mailto:contact@rootkernel.xyz">contact@rootkernel.xyz</a> within a reasonable period after receiving the notice. The Company reviews the material submitted and communicates the result.</li>
+      <li>A time-limited Use Restriction is not a reason to delete past Shared Records. A Member may regain access to existing records after the restriction ends, subject to Service policy.</li>
+      <li>If a Member subject to a Use Restriction closes their account, the restriction remains in force until its original end date. The Company may separately retain identifiers specified in the Privacy Policy to enforce the re-registration restriction until the Use Restriction ends, for up to 3 years.</li>
+    </ol>
+  </section>
+
+  <section id="en-23" aria-labelledby="en-23-heading">
+    <h2 id="en-23-heading"><span class="n">Article 23</span> (Account Closure and re-registration)</h2>
+    <ol>
+      <li>Members may request termination of the service agreement at any time using the Account Closure feature in the app. The Company may require express final confirmation to prevent mistakes.</li>
+      <li>The Company immediately accepts the request, stops use of the Service, and begins cleaning up personal information and the account.</li>
+      <li>On Account Closure, the Company checks the Member’s current Pearl balance, the status of Pearl spent, reserved, and refunded per purchase, and unconfirmed Life Jacket reservations.</li>
+      <li>Unconfirmed reservations funded by the Member are released and the Pearl is returned or expires under Article 17(6). Pearl another Member contributed to the departing Member’s Life Jacket is returned to the original contributor on the same basis or lapses if it is Free Pearl that has already expired at the time of return.</li>
+      <li>Account Closure does not constitute a refund request for Paid Pearl and does not trigger an automatic refund. A Member who wants a refund must follow the Apple App Store or Google Play refund procedures under Article 19.</li>
+      <li>The Company may continue to process refund requests already filed with the Payment Provider before Account Closure, as well as refund results received from the Payment Provider afterward, using payment and refund records separated from ordinary membership information. Account Closure alone does not extinguish statutory refund rights.</li>
+      <li>Free Pearl lapses on Account Closure.</li>
+      <li>The Company deletes direct identifiers, such as nicknames, profile images, optional Profile information, friend relationships, personal Quiz answers, and notification tokens, under the Privacy Policy.</li>
+      <li>The Company removes the departing Member’s nickname and profile image from Shared Records and replaces them with the label <code>Former user</code>. Article 15 governs retention and deletion of Shared Records.</li>
+      <li>Payment, refund, and dispute records, records of agreement to these terms, and records required to be retained under applicable law may be kept separately from ordinary membership information for the specified purposes and periods.</li>
+      <li>A Member who closes their account in the ordinary course may register again using the same sign-in provider account after the Company finishes cleaning up personal information and the account.</li>
+      <li>Upon re-registration, a new Member account and Sudal Member ID may be issued. Prior Comparison Records, friendships, Quiz answers, Profiles, and Pearl are neither linked to the new account nor restored.</li>
+      <li>A Member may register again even if a refund for the old account is pending, provided that paragraph 11 is satisfied. The pending refund is not linked to the new account or the new Pearl Wallet.</li>
+      <li>A Member under a Use Restriction may also close their account. The Use Restriction and any restriction on re-registration continue until the original end date under Article 22.</li>
+      <li>Rights after Account Closure concerning Quiz Proposals officially adopted through a separate agreement or express consent are governed by that agreement or consent.</li>
+      <li>A former Member may request their payment and refund history within the statutory retention period by submitting an Apple App Store or Google Play order number or purchase receipt, the payment date, amount, and product name, or other reasonable proof. This procedure is not used to restore the old account or link it to a new account.</li>
+    </ol>
+  </section>
+
+  <section id="en-24" aria-labelledby="en-24-heading">
+    <h2 id="en-24-heading"><span class="n">Article 24</span> (Protection of personal information)</h2>
+    <ol>
+      <li>The Company protects Members’ personal information under applicable law.</li>
+      <li>The separate <strong>Sudal Privacy Policy</strong> governs the specifics of processing purposes, data categories, retention, Shared Records, Account Closure, payment records, outsourced processing, international transfers, and exercising rights.</li>
+      <li>The Privacy Policy is available at the following address.
+        <ul>
+          <li><a href="https://rootkernel.xyz/sudal/privacy/#en">https://rootkernel.xyz/sudal/privacy/</a></li>
+        </ul>
+      </li>
+      <li>Following Account Closure or withdrawal of consent, the Company may separately retain electronic commerce records, dispute records, and information used to prevent evasion of Use Restrictions for the purposes and periods set out in applicable law and the Privacy Policy.</li>
+    </ol>
+  </section>
+
+  <section id="en-25" aria-labelledby="en-25-heading">
+    <h2 id="en-25-heading"><span class="n">Article 25</span> (Notices)</h2>
+    <ol>
+      <li>The Company may give notice through in-app announcements, legal document screens, public Service document pages, email, push notifications, or other reasonable methods accessible to Users.</li>
+      <li>General notices to all Members may be published in the app or on a public document page for at least 7 days.</li>
+      <li>Matters materially affecting a User’s transaction, Use Restrictions, rights or obligations under these terms, or termination of the Service are communicated separately to the extent possible through contact methods the Company holds and the Member has agreed to use, or through an individual in-app screen.</li>
+      <li>The Company does not treat a push notification alone as completion of an important notice for Members who have not opted in to push notifications.</li>
+    </ol>
+  </section>
+
+  <section id="en-26" aria-labelledby="en-26-heading">
+    <h2 id="en-26-heading"><span class="n">Article 26</span> (Damages and limitation of liability)</h2>
+    <ol>
+      <li>If the Company or a Member causes loss to the other by violating these terms or applicable law, the party at fault compensates the other under applicable law.</li>
+      <li>The Company’s liability may be limited if it cannot provide the Service because of natural disasters, war, a national emergency, causes attributable to Users, or failures of communication, cloud, authentication, or payment platforms beyond its reasonable control.</li>
+      <li>The Company does not guarantee the accuracy of Member content or conduct between Members, except where the Company knew or could have known of unlawful conduct or an infringement and failed to take action required by applicable law.</li>
+      <li>To the extent allowed by applicable law, the Company is not liable for loss from services provided free of charge where the Company did not act intentionally or negligently.</li>
+      <li>This article does not exclude or reduce liability for the Company’s intentional conduct or gross negligence, statutory consumer rights, or liability that cannot be limited under applicable law.</li>
+    </ol>
+  </section>
+
+  <section id="en-27" aria-labelledby="en-27-heading">
+    <h2 id="en-27-heading"><span class="n">Article 27</span> (Dispute resolution and governing law)</h2>
+    <ol>
+      <li>The Company and Members consult in good faith to resolve disputes about use of the Service amicably.</li>
+      <li>For harm relating to content or electronic commerce, Members may seek mediation or redress from bodies designated under applicable law, such as the Content Dispute Resolution Committee, the Korea Consumer Agency, or the Electronic Documents and Transactions Dispute Resolution Committee.</li>
+      <li>The laws of the Republic of Korea govern these terms and the service agreement.</li>
+      <li>Litigation between the Company and a Member is brought in the court of competent jurisdiction under the Civil Procedure Act and other applicable law. These terms do not establish exclusive jurisdiction that is unfairly unfavorable to consumers.</li>
+    </ol>
+  </section>
+
+  <section id="en-addendum" aria-labelledby="en-addendum-heading">
+    <h2 id="en-addendum-heading">Supplementary provisions</h2>
+    <ol>
+      <li>These terms take effect on December 1, 2026.</li>
+      <li>If no separate Sudal terms of service applied before these terms took effect, there are no previous terms.</li>
+    </ol>
+  </section>
+
+  <footer>
+    <p>Root Kernel · Chief Executive Officer Yeonghun Jeong</p>
+    <p><a href="/en/">rootkernel.xyz</a></p>
+  </footer>
+</article>
+
+</main>
+</body>
+</html>

@@ -1,0 +1,1803 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sudal 개인정보 처리방침 · Sudal Privacy Policy</title>
+<meta name="description" content="Sudal 개인정보 처리방침 및 영문 번역. Sudal Privacy Policy in Korean and English.">
+<link rel="canonical" href="https://rootkernel.xyz/sudal/privacy/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="/favicon.ico">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121314" media="(prefers-color-scheme: dark)">
+<script>
+  // Prefer the URL language (including section links), then the browser language.
+  // With scripting disabled, both articles appear in document order.
+  (function () {
+    var root = document.documentElement;
+    function pick() {
+      var match = /^(ko|en)(?:-|$)/.exec(location.hash.slice(1));
+      var lang = match ? match[1] : /^ko\b/i.test(navigator.language || '') ? 'ko' : 'en';
+      root.setAttribute('data-lang', lang);
+      root.lang = lang;
+    }
+    pick();
+    addEventListener('hashchange', function () {
+      pick();
+      var hash = location.hash;
+      if (hash === '#ko' || hash === '#en') {
+        scrollTo(0, 0);
+      } else if (/^#(?:ko|en)-/.test(hash)) {
+        var section = document.getElementById(hash.slice(1));
+        if (section) section.scrollIntoView();
+      }
+    });
+  })();
+</script>
+<style>
+  :root { --bg: #ffffff; --fg: #1d1d1f; --muted: #5f6368; --line: #e3e3e6; --panel: #f4f5f6; --accent: #0b7f7a; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #121314; --fg: #e8e8ea; --muted: #a2a5a9; --line: #2c2e31; --panel: #1b1d1f; --accent: #3fd0c9; }
+  }
+  html[data-lang="ko"] #en, html[data-lang="en"] #ko { display: none; }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--bg); color: var(--fg);
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", Pretendard, "Noto Sans KR", "Malgun Gothic", "Segoe UI", Roboto, system-ui, sans-serif;
+    font-size: 16px; line-height: 1.75; word-break: keep-all; overflow-wrap: anywhere;
+  }
+  main { max-width: 720px; margin: 0 auto; padding: 40px 20px 72px; }
+  article { min-width: 0; scroll-margin-top: 40px; }
+  html:not([data-lang]) article + article { margin-top: 96px; padding-top: 56px; border-top: 1px solid var(--line); }
+  .bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: 40px; font-size: 14px; }
+  .brand { min-width: 0; color: var(--fg); font-weight: 700; text-decoration: none; }
+  .lang { display: flex; flex-wrap: wrap; min-width: 0; gap: 4px; }
+  .lang a { min-width: 0; color: var(--muted); text-decoration: none; padding: 6px 12px; border-radius: 999px; }
+  .lang a[aria-current="true"] { color: var(--fg); background: var(--panel); font-weight: 600; }
+  h1 { font-size: 30px; line-height: 1.3; letter-spacing: -.02em; margin: 0 0 8px; }
+  .meta { color: var(--muted); font-size: 14px; margin: 0 0 32px; }
+  .meta > div { display: grid; grid-template-columns: minmax(0, 9em) minmax(0, 1fr); gap: 2px 16px; }
+  .meta dt { font-weight: 600; }
+  .meta dd { margin: 0; }
+  .notice, .summary { background: var(--panel); border-radius: 14px; padding: 20px 24px; margin: 28px 0 16px; }
+  .summary h2 { font-size: 16px; margin: 0 0 8px; }
+  .summary ul { margin: 0; }
+  section, h3 { scroll-margin-top: 24px; }
+  h2 { font-size: 19px; line-height: 1.45; margin: 44px 0 12px; }
+  h2 .n { color: var(--accent); margin-right: .5em; font-variant-numeric: tabular-nums; }
+  h3 { font-size: 16px; margin: 24px 0 8px; }
+  p, ol, ul { margin: 0 0 14px; }
+  ol { padding-left: 1.8em; }
+  ul { padding-left: 1.2em; }
+  li + li { margin-top: 6px; }
+  li > ul, li > ol { margin-top: 6px; }
+  a { color: var(--accent); text-underline-offset: 2px; }
+  .table-wrap { overflow-x: auto; max-width: 100%; -webkit-overflow-scrolling: touch; margin: 0 0 16px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.6; }
+  th, td { min-width: 9rem; padding: 10px 12px; border: 1px solid var(--line); text-align: left; vertical-align: top; }
+  th { background: var(--panel); }
+  footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+  footer p { margin: 0 0 4px; }
+  @media (max-width: 560px) {
+    main { padding-top: 24px; }
+    h1 { font-size: 26px; }
+    .meta > div { grid-template-columns: minmax(0, 1fr); margin-bottom: 6px; }
+  }
+  @media print { .lang { display: none; } }
+</style>
+</head>
+<body>
+<main>
+
+<article id="ko" lang="ko">
+  <header>
+    <div class="bar">
+      <a class="brand" href="/">루트커널</a>
+      <nav class="lang" aria-label="언어"><a href="#ko" aria-current="true">한국어</a><a href="#en" lang="en">English</a></nav>
+    </div>
+    <h1>Sudal 개인정보 처리방침</h1>
+    <dl class="meta">
+      <div><dt>개인정보처리자</dt><dd>루트커널(Root Kernel)</dd></div>
+      <div><dt>대표자</dt><dd>정영훈</dd></div>
+      <div><dt>서비스명</dt><dd>Sudal</dd></div>
+      <div><dt>공개 URL</dt><dd><a href="https://rootkernel.xyz/sudal/privacy/">https://rootkernel.xyz/sudal/privacy/</a></dd></div>
+      <div><dt>버전</dt><dd><code>sudal-privacy-2026-12-01</code></dd></div>
+      <div><dt>공고일</dt><dd><time datetime="2026-12-01T00:00:00+09:00">2026년 12월 1일</time></dd></div>
+      <div><dt>시행일</dt><dd><time datetime="2026-12-01T00:00:00+09:00">2026년 12월 1일</time></dd></div>
+    </dl>
+  </header>
+
+  <p>루트커널(Root Kernel, 이하 “회사”)은 Sudal 서비스(이하 “서비스”)를 제공하면서 이용자의 개인정보를 중요하게 생각하며, 「개인정보 보호법」 등 관계 법령을 준수하기 위하여 다음과 같이 개인정보 처리방침을 수립·공개합니다.</p>
+
+  <aside class="summary" aria-labelledby="ko-summary">
+    <h2 id="ko-summary">주요 내용</h2>
+    <ul>
+      <li>서비스 가입 대상은 <strong>만 14세 이상</strong>입니다. 최초 회원 등록 단계에서 만 14세 이상 여부를 확인하며, 출생연도 입력은 선택사항입니다.</li>
+      <li>최초 회원 가입 시 만 14세 이상·이용약관·개인정보 처리방침을 필수로 확인합니다. FCM 국외 이전, Crashlytics 국외 이전 및
+      서비스 이용 분석·기능 개선 실험 동의는 선택사항이며, 동의하지 않아도 서비스의 핵심 기능을 이용할 수 있습니다.</li>
+      <li>서비스는 <strong>기기 GPS, 위치 권한 또는 위치 좌표를 사용하지 않습니다.</strong> 거주지역은 이용자가 대한민국 시·도와
+      시·군·구를 직접 선택하며, 선택한 행정구역 코드와 이름만 저장합니다.</li>
+      <li>회원 탈퇴 요청은 즉시 접수하여 서비스 이용을 중단하고 직접 식별정보 삭제를 시작합니다. 공동 기록에는
+        <code>탈퇴한 사용자</code> 표식을 적용합니다. 정상 탈퇴자는 요청 시점부터 24시간이 지나고 개인정보 정리 작업이 완료된 뒤
+      새 계정으로 재가입할 수 있으며, 과거 계정과 연결되지 않습니다.</li>
+      <li>결제·환불 기록은 일반 회원정보와 분리하여 관계 법령에서 정한 기간 동안 보관합니다.</li>
+      <li>이용제한 우회 방지정보는 이용제한 종료일까지, <strong>최대 3년</strong>간 별도 보관할 수 있습니다.</li>
+    </ul>
+  </aside>
+
+  <section id="ko-1" aria-labelledby="ko-1-heading">
+    <h2 id="ko-1-heading"><span class="n">1.</span> 개인정보의 처리 목적</h2>
+    <p>회사는 다음 목적에 필요한 범위에서 개인정보를 처리합니다.</p>
+    <ol>
+      <li>회원 가입, 연령 확인, 로그인 및 계정 관리</li>
+      <li>닉네임·프로필 이미지 등 프로필 기능 제공</li>
+      <li>친구 관계, 온라인·오프라인 상태 및 초대 기능 제공</li>
+      <li>퀴즈 풀이, 답안 저장·수정 및 퀴즈 세트 기록 제공</li>
+      <li>Space 생성·참여·진행·종료 및 참가자 상태 동기화</li>
+      <li>참가자 간 비교 결과, 공동 사진 및 공동 메모 제공</li>
+      <li>이용자가 제출한 퀴즈 제안의 접수·검토 및 결과 안내</li>
+      <li>Pearl 잔액, 적립·사용·예약·구매, 일반·탈퇴 후 분리 환불 및 거래내역 관리</li>
+      <li>푸시 알림 제공, 알림 설정 관리 및 인앱 중요 통지 제공</li>
+      <li>고객문의, 개인정보 권리행사, 공동 기록 권리침해 신고·이의제기 처리, 결제·환불 및 분쟁 처리</li>
+      <li>부정 이용 방지, 이용제한 집행, 보안 및 서비스 안정성 확보</li>
+      <li>선택 동의 기반 서비스 이용 행동 분석·기능 개선 실험, 웹 비회원 익명 이용 통계 작성, 오류 분석 및 서비스 품질 개선</li>
+    </ol>
+    <p>회사는 위 목적과 다른 용도로 개인정보를 이용하지 않습니다. 처리 목적이 변경되는 경우 관계 법령에 따라 필요한 고지 또는 동의 절차를 진행합니다.</p>
+  </section>
+
+  <section id="ko-2" aria-labelledby="ko-2-heading">
+    <h2 id="ko-2-heading"><span class="n">2.</span> 처리하는 개인정보의 항목</h2>
+    <h3 id="ko-2.1">2.1 회원 가입 및 서비스 이용 정보</h3>
+    <div class="table-wrap" role="region" aria-label="표 · 2. 처리하는 개인정보의 항목" tabindex="0">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">구분</th>
+            <th scope="col">처리 항목</th>
+            <th scope="col">필수 여부</th>
+            <th scope="col">처리 목적</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>가입·인증</td>
+            <td>Firebase UID, 로그인 제공자(Google, Apple, Kakao, Naver, Facebook), 제공자별 계정 식별정보, 인증 토큰, 로그인 제공자가 전달하는 이메일·이름·프로필 이미지(제공되는 경우), 내부 회원 ID, 가입일, 최근 로그인 시각, 계정 상태·역할</td>
+            <td>필수</td>
+            <td>회원 식별, 로그인, 계정 관리</td>
+          </tr>
+          <tr>
+            <td>연령 확인</td>
+            <td>내부 회원 ID 또는 탈퇴 후 분리된 확인 주체, 만 14세 이상 확인 결과, 확인 시각, 적용 문구·버전, 앱 버전</td>
+            <td>필수</td>
+            <td>가입 대상 확인 및 아동 개인정보 보호</td>
+          </tr>
+          <tr>
+            <td>이용약관 동의</td>
+            <td>내부 회원 ID 또는 탈퇴 후 분리된 확인 주체, 이용약관 버전, 동의 시각, 앱 버전</td>
+            <td>필수</td>
+            <td>서비스 이용계약 체결·변경 확인 및 분쟁 대응</td>
+          </tr>
+          <tr>
+            <td>개인정보 처리방침 고지·확인</td>
+            <td>내부 회원 ID 또는 탈퇴 후 분리된 확인 주체, 개인정보 처리방침 버전, 확인 시각, 앱 버전</td>
+            <td>필수</td>
+            <td>개인정보 처리 내용 고지·확인 및 분쟁 대응</td>
+          </tr>
+          <tr>
+            <td>FCM 국외 이전 동의</td>
+            <td>내부 회원 ID 또는 탈퇴 후 분리된 확인 주체, 동의·철회 결과와 시각, 적용 문구·버전, 앱 버전</td>
+            <td>선택</td>
+            <td>푸시 알림을 위한 개인정보 국외 이전 동의와 현재 설정 확인</td>
+          </tr>
+          <tr>
+            <td>Crashlytics 국외 이전 동의</td>
+            <td>내부 회원 ID 또는 탈퇴 후 분리된 확인 주체, 동의·철회 결과와 시각, 적용 문구·버전, 앱 버전</td>
+            <td>선택</td>
+            <td>오류 분석을 위한 개인정보 국외 이전 동의와 현재 설정 확인</td>
+          </tr>
+          <tr>
+            <td>서비스 이용 분석 및 기능 개선 실험 동의</td>
+            <td>내부 회원 ID 또는 탈퇴 후 분리된 확인 주체, 동의·철회 결과와 시각, 적용 문구·버전, 앱·웹 버전</td>
+            <td>선택</td>
+            <td>서비스 이용 행동 분석과 기능 개선 실험에 대한 선택 동의와 현재 설정 확인</td>
+          </tr>
+          <tr>
+            <td>그 밖의 별도 동의·철회 이력</td>
+            <td>선택정보 수집 동의 등 별도 동의가 필요한 경우 그 동의, 각 동의 문구의 버전, 동의·철회 시각, 앱·웹 버전</td>
+            <td>해당 시 필수</td>
+            <td>동의 내용 확인, 철회 처리 및 분쟁 대응</td>
+          </tr>
+          <tr>
+            <td>로그인 확인 snapshot</td>
+            <td>만 14세 이상, 이용약관, 개인정보 처리방침의 확인 상태, 문구·문서 버전, 로그인 시도 식별값</td>
+            <td>필수</td>
+            <td>외부 인증 결과를 현재 로그인 시도의 필수 확인 내용과 결합</td>
+          </tr>
+          <tr>
+            <td>기본 프로필</td>
+            <td>닉네임, 프로필 이미지, 언어·국가 또는 지역 설정, 프로필 ID</td>
+            <td>필수 또는 기본 설정</td>
+            <td>서비스 내 프로필 표시와 환경 설정</td>
+          </tr>
+          <tr>
+            <td>선택 프로필</td>
+            <td>성별, 출생연도, 대한민국 거주 행정구역 코드·이름</td>
+            <td>선택</td>
+            <td>프로필 구성, 서비스 개선·통계 및 프로필 입력 보상 Pearl 지급</td>
+          </tr>
+          <tr>
+            <td>친구·접속 상태</td>
+            <td>본인·상대방 프로필 ID, 친구 관계, 생성·삭제 시각, 최근 비교 시각, 접속·백그라운드 상태, 마지막 활동 시각</td>
+            <td>기능 이용 시 필수</td>
+            <td>친구 목록, 과거 비교 탐색, 온라인·오프라인 표시 및 초대 기능</td>
+          </tr>
+          <tr>
+            <td>퀴즈</td>
+            <td>프로필 ID, 퀴즈·퀴즈 세트 ID, 선택한 답, 제출·수정·완료 시각</td>
+            <td>기능 이용 시 필수</td>
+            <td>퀴즈 풀이, 답안 관리 및 비교</td>
+          </tr>
+          <tr>
+            <td>Space</td>
+            <td>회원·프로필 ID, Space ID, 역할, 초대·참여·준비·이탈 상태, 입장·활동 시각, 진행 상태, 입장코드 관련 기록</td>
+            <td>기능 이용 시 필수</td>
+            <td>Space 생성·참여·진행·종료 및 상태 동기화</td>
+          </tr>
+          <tr>
+            <td>비교 결과</td>
+            <td>참가자 프로필, 비교 당시 표시 이름·아바타, 답안 스냅샷, 일치율 등 비교 결과, 비교 시각, 즐겨찾기</td>
+            <td>기능 이용 시 필수</td>
+            <td>참가자 간 비교 결과와 기록 제공</td>
+          </tr>
+          <tr>
+            <td>공동 메모</td>
+            <td>작성자 회원·프로필 ID, Space ID, 메모 내용, 작성·수정 시각</td>
+            <td>선택</td>
+            <td>해당 비교 참가자들이 함께 보는 기록 제공</td>
+          </tr>
+          <tr>
+            <td>공동 사진</td>
+            <td>업로더 회원 ID, Space ID, 사진 파일, 파일 형식·크기·저장경로·버전, 업로드·수정 시각</td>
+            <td>선택</td>
+            <td>해당 비교 참가자들이 함께 보는 사진 기록 제공</td>
+          </tr>
+          <tr>
+            <td>퀴즈 제안</td>
+            <td>회원 ID, 제목, 본문, 질문, 보기, 검토 상태, 제출·수정·취소·처리 시각</td>
+            <td>선택</td>
+            <td>퀴즈 제안 접수·검토 및 결과 안내</td>
+          </tr>
+          <tr>
+            <td>알림</td>
+            <td>회원 ID, 앱 설치 ID, FCM 토큰, 운영체제, 앱 버전, 알림 설정, 마지막 확인 시각, 발송·오류 정보</td>
+            <td>선택</td>
+            <td>푸시 알림 제공 및 기기 토큰 관리</td>
+          </tr>
+          <tr>
+            <td>인앱 중요 통지</td>
+            <td>회원 ID, 통지 유형(거래·환불, 이용제한, 약관·정책 변경, 서비스 종료), 제한된 매개변수, 발송·읽음·닫음 시각(자유 입력·원시 거래/결제 식별자 제외)</td>
+            <td>기능 이용 시 필수</td>
+            <td>푸시 동의 여부와 무관한 중요 통지 전달 및 다중 기기 읽음 상태 동기화</td>
+          </tr>
+          <tr>
+            <td>오류 진단</td>
+            <td>앱 설치 ID, Crashlytics 설치 식별자, 기기·앱 정보, 충돌·오류 정보, 스택 트레이스</td>
+            <td>선택</td>
+            <td>장애 분석 및 앱 안정성 개선</td>
+          </tr>
+          <tr>
+            <td>서비스 이용 행동 및 기능 개선 실험</td>
+            <td>내부 회원 ID, 허용된 제한 화면·상호작용 이벤트, 발생 시각, 플랫폼·앱·웹 버전, 실험 식별자, 배정 variant, 배정·노출 시각(자유 입력·퀴즈 답안 원문·사진/메모 원본·결제 원문·광고식별자 제외)</td>
+            <td>선택</td>
+            <td>서비스 사용성·제품 지표 분석 및 기능 개선 실험(A/B 테스트) 운영·평가</td>
+          </tr>
+          <tr>
+            <td>Pearl</td>
+            <td>회원 ID, 유료·무상 Pearl 잔액, 구매 건별 수량·실제 단가·잔여 수량, 결제 건별 예약·사용·회수·환불 배분, 거래 설명·참조값·시각</td>
+            <td>기능 이용 시 필수</td>
+            <td>Pearl 지급·사용·정산 및 일반·탈퇴 후 분리 환불 계산</td>
+          </tr>
+          <tr>
+            <td>결제·환불</td>
+            <td>회원 ID, 상품 ID, 주문·거래 ID, 결제 사업자, 구매 토큰·영수증, 거래 조회용 일방향 변환값, 금액·통화·세금·상태, 환불 요청·승인·거절·부분 환불·취소·회수 시각과 사유</td>
+            <td>결제 시 필수</td>
+            <td>결제 검증, Pearl 지급·회수, 일반·탈퇴 후 분리 환불, 거래내역 제공 및 분쟁 대응</td>
+          </tr>
+          <tr>
+            <td>고객지원·권리행사</td>
+            <td>문의자의 이름·이메일·전화번호 등 회신정보(제공한 경우), 문의 내용, 본인확인 자료, 주문번호·영수증 등 증빙, 답변·처리 내용과 시각</td>
+            <td>해당 시 필수</td>
+            <td>문의, 개인정보 권리행사, 탈퇴 후 거래내역 제공 및 분쟁 처리</td>
+          </tr>
+          <tr>
+            <td>공동 기록 권리침해 신고·조치·이의제기</td>
+            <td>대상 공동 기록 ID, 신고자·피신고자 회원 ID, 신고 유형(개인정보·초상권·저작권), 제한된 사유 코드, 가시성 조치 상태(정상 공개·임시 차단·마스킹·접근 제한·삭제), 처리자·시각, 이의제기 및 처리 결과(사진·메모 원문 복사 제외)</td>
+            <td>해당 시 필수</td>
+            <td>공동 사진·메모 권리침해 신고 접수, 가시성 조치 집행, 이의제기 처리 및 분쟁 대응</td>
+          </tr>
+          <tr>
+            <td>이용제한</td>
+            <td>회원 ID, 계정 상태, 위반 내용, 이용제한 사유·기간·확정일, 이의제기 및 처리 기록</td>
+            <td>해당 시 필수</td>
+            <td>부정 이용 방지와 이용제한 집행</td>
+          </tr>
+          <tr>
+            <td>재가입 방지정보</td>
+            <td>로그인 제공자 식별정보를 일방향 변환한 값, 제공자 종류, 이용제한 사유·시작일·종료일, 변환키 버전</td>
+            <td>해당 시 필수</td>
+            <td>탈퇴 후 이용제한 우회 방지</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p>선택 프로필을 입력하지 않아도 서비스의 핵심 기능을 이용할 수 있습니다. 다만 선택 프로필 입력을 조건으로 제공되는 Pearl 보상은 지급되지 않을 수 있습니다.</p>
+    <p>회사는 공식 퀴즈를 직접 선정하며, 정치적 견해, 종교·신념, 건강, 성생활 등 민감정보를 직접 수집하는 문항은 제공하지 않습니다. 향후 이러한 문항을 제공하는 경우 별도의 동의 절차를 마련하고 본 처리방침을 변경합니다. 이용자가 제안한 퀴즈는 내부 검토를 거쳐 회사가 채택한 경우에만 다른 이용자에게 제공됩니다.</p>
+    <p>회사는 주민등록번호, 결제카드 번호 전체 또는 계좌 비밀번호를 직접 수집·저장하지 않습니다. 결제 과정에서 앱마켓 사업자가 해당 정보를 자신의 개인정보 처리방침에 따라 처리하며, 회사는 거래 검증에 필요한 주문번호, 영수증 또는 구매 토큰 등을 전달받습니다.</p>
+    <p>Firebase Authentication에서 이메일 등 인증정보가 처리될 수 있으나, 회사의 일반 서비스 데이터베이스에는 이메일 주소를 기본 프로필 정보로 저장하지 않는 것을 원칙으로 합니다.</p>
+    <p>모바일 앱의 신규 회원 가입 절차에서는 Firebase 인증 전에 만 14세 이상·이용약관·개인정보 처리방침의 세 필수 항목을
+      확인하고, 인증 후에는 계정에 저장된 선택 동의 3종(FCM 국외 이전, Crashlytics 국외 이전, 서비스 이용 분석 및 기능 개선
+      실험)의 현재 상태를 표시합니다. 기존 회원 로그인 경로에서 미등록 계정이 확인되면 제7조에 따라 서비스 이용을 허용하지 않고
+      가입 절차를 안내합니다. 웹 서비스는 앱에서 가입을 완료한 회원이 로그인하여 이용하며, 웹 설정 화면에서
+      <code>서비스 이용 분석 및 기능 개선 실험</code> 선택 동의의 현재 상태를 확인하고 독립적으로 동의·철회할 수 있습니다. 선택 동의를
+      건너뛰거나 모두 거부해도 서비스 이용을 진행할 수 있습니다. 앱은 외부 인증을 완료하는 동안에만 필수 확인 내용과 버전을
+    임시 저장하고, 인증 성공·취소·실패 또는 로그아웃 시 임시 값을 삭제합니다.</p>
+    <p>최초 가입 또는 적용되는 이용약관·개인정보 처리방침 버전이 변경되어 다시 확인한 경우에만 해당 확인 시각과 버전을
+      인증된 계정별로 회사 서버에 새로 기록합니다. 같은 버전으로 다시 로그인한 사실만으로 확인 이력을 중복 생성하지
+      않습니다. 이용자는 FCM 국외 이전 및 Crashlytics 국외 이전 선택 동의를 앱 로그인 과정이나 앱 설정 화면에서 각각 독립적으로
+      변경하거나 철회할 수 있습니다. 서비스 이용 분석 및 기능 개선 실험 선택 동의는 앱 로그인 과정이나 앱·웹 설정 화면에서
+      독립적으로 변경하거나 철회할 수 있습니다. 회사는 선택 또는 적용 동의 문구 버전이 변경될 때 동의 또는 철회 시각과
+    적용 문구 버전을 기록합니다.</p>
+    <h3 id="ko-2.2">2.2 자동으로 생성·수집되는 정보</h3>
+    <p>서비스 이용 과정에서 다음 정보가 자동으로 생성되거나 수집될 수 있습니다.</p>
+    <ul>
+      <li>IP 주소, User-Agent, 접속 시각, 요청 경로</li>
+      <li>요청 ID, trace ID, 응답 상태, 처리 시간, 오류 코드</li>
+      <li>앱 설치 식별자, 기기 운영체제·모델, 앱 버전, 언어·지역 설정</li>
+      <li>충돌·비정상 종료·오류 정보, 스택 트레이스, 오류 발생 당시 앱·기기 상태</li>
+      <li>요청 빈도, 레이트리밋 적용 결과, 부정 이용 방지용 식별값</li>
+    </ul>
+    <p>이 정보는 서비스 보안, 장애 대응, 부정 이용 방지, 이용 통계 및 품질 개선을 위해 처리됩니다. 회사는 분석·오류 정보에 닉네임, 자유입력 메모, 공동 사진 원본 또는 퀴즈 답안 원문을 의도적으로 포함하지 않습니다.</p>
+    <p>웹 서비스의 비회원 방문 구간에서는 서비스 품질 측정과 유입 흐름 파악을 위해 브라우저 <code>sessionStorage</code>에 유지되는
+      비영구 랜덤 세션 식별자와 축소 허용 목록의 제한된 화면·상호작용 이벤트만 익명으로 수집할 수 있습니다. 이 익명 기록에는
+      원문 IP 주소나 로그인 계정 식별자를 저장하지 않으며(IP 주소는 레이트리밋 및 부정 이용 방지에만 일시 처리), 추후
+    로그인하더라도 회원 계정과 소급 결합(stitching)하거나 비회원 대상 기능 실험을 수행하지 않습니다.</p>
+    <h3 id="ko-2.3">2.3 다른 이용자에게 표시되는 정보</h3>
+    <p>서비스 기능에 따라 다음 정보가 정해진 상대방에게 표시될 수 있습니다.</p>
+    <ul>
+      <li>다른 이용자 또는 친구: 닉네임, 프로필 이미지, 온라인·오프라인 상태</li>
+      <li>같은 Space의 참가자: 닉네임, 프로필 이미지, 역할·참여 상태, 퀴즈 답안 및 비교 결과</li>
+      <li>같은 비교의 참가자: 공동 메모와 공동 사진</li>
+    </ul>
+    <p>서비스는 비교 세션의 현장 위치 또는 위치 좌표를 다른 이용자에게 표시하지 않으며 수집·저장하지도 않습니다.</p>
+    <p>공동 사진이나 메모 자체에 이용자 또는 제3자를 식별할 수 있는 정보가 포함된 경우, 회사는 개인정보 삭제 요구나 권리침해 신고를 검토하여 필요한 범위에서 삭제·마스킹 또는 접근제한 조치를 할 수 있습니다.</p>
+  </section>
+
+  <section id="ko-3" aria-labelledby="ko-3-heading">
+    <h2 id="ko-3-heading"><span class="n">3.</span> 개인정보의 수집 방법</h2>
+    <p>회사는 다음 방법으로 개인정보를 처리합니다.</p>
+    <ul>
+      <li>이용자가 앱에서 직접 입력, 선택 또는 업로드</li>
+      <li>Firebase Authentication 및 이용자가 선택한 로그인 제공자(Google, Apple, Kakao, Naver, Facebook)를 통한 인증</li>
+      <li>서비스 이용 과정에서 서버와 앱이 자동 생성</li>
+      <li>이용자가 대한민국 시·도와 시·군·구 목록에서 거주 행정구역을 직접 선택</li>
+      <li>Firebase Cloud Messaging 및 Firebase Crashlytics SDK를 통한 알림·오류 정보 처리</li>
+      <li>Apple App Store 및 Google Play로부터 구매 검증·결제·취소·환불 정보 수신</li>
+      <li>고객지원 또는 개인정보 권리행사 과정에서 이용자가 제출한 자료 수신</li>
+    </ul>
+  </section>
+
+  <section id="ko-4" aria-labelledby="ko-4-heading">
+    <h2 id="ko-4-heading"><span class="n">4.</span> 개인정보 처리의 법적 근거</h2>
+    <div class="table-wrap" role="region" aria-label="표 · 4. 개인정보 처리의 법적 근거" tabindex="0">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">처리 구분</th>
+            <th scope="col">주요 근거</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>가입·인증, 연령 확인, 프로필, 친구, 퀴즈, Space, 비교, Pearl</td>
+            <td>이용자와의 서비스 이용계약 체결·이행을 위해 필요한 처리</td>
+          </tr>
+          <tr>
+            <td>선택 프로필</td>
+            <td>이용자의 선택 또는 동의에 따른 처리</td>
+          </tr>
+          <tr>
+            <td>결제·환불·거래 및 소비자 분쟁 기록</td>
+            <td>계약 이행과 전자상거래 관련 법령상 의무</td>
+          </tr>
+          <tr>
+            <td>접속로그, 보안, 부정 이용 및 이용제한</td>
+            <td>서비스와 이용자를 보호하기 위한 회사의 정당한 이익 및 이용약관 이행</td>
+          </tr>
+          <tr>
+            <td>Firebase Cloud Messaging 국외 이전</td>
+            <td>이용자가 선택하여 제공하고 언제든 철회할 수 있는 별도의 개인정보 국외 이전 동의</td>
+          </tr>
+          <tr>
+            <td>Firebase Crashlytics 국외 이전</td>
+            <td>이용자가 선택하여 제공하고 언제든 철회할 수 있는 별도의 개인정보 국외 이전 동의</td>
+          </tr>
+          <tr>
+            <td>서비스 이용 분석 및 기능 개선 실험</td>
+            <td>이용자가 선택하여 제공하고 언제든 철회할 수 있는 별도의 동의(거부·철회 시 기본안(control) 고정 제공)</td>
+          </tr>
+          <tr>
+            <td>웹 비회원 익명 이용 통계</td>
+            <td>개인을 식별하지 않는 비영구 랜덤 세션 기반의 서비스 품질 개선 및 통계 작성(정당한 이익 및 관계 법령 허용 범위)</td>
+          </tr>
+          <tr>
+            <td>인앱 중요 통지 및 공동 기록 권리침해 신고·이의제기 처리</td>
+            <td>이용계약 이행, 타인의 권리 보호 및 관계 법령상 의무 이행</td>
+          </tr>
+          <tr>
+            <td>공동 기록의 제한적 유지</td>
+            <td>탈퇴하지 않은 참가자에게 공동 기록 기능을 제공하기 위한 계약 이행. 이용제한만으로 과거 기록을 삭제하지 않으며 탈퇴자의 직접 식별정보는 삭제·대체</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p>회사가 동의를 근거로 개인정보를 처리하는 경우 이용자는 동의를 거부하거나 철회할 수 있습니다. 다만 해당 정보가 특정 기능 제공에 필요한 경우 그 기능의 이용이 제한될 수 있습니다.</p>
+    <h3 id="ko-4.1">4.1 이용약관 및 개인정보 처리방침 변경</h3>
+    <p>회사는 이용약관 또는 개인정보 처리방침을 변경할 때 변경 내용과 시행일을 사전에 알립니다. 문구 정리, 연락처 변경
+      등 이용자의 권리·의무나 개인정보 처리에 실질적인 영향을 주지 않는 변경은 공지한 뒤 서비스를 계속 이용할 수
+    있습니다.</p>
+    <p>이용자의 권리를 축소하거나 의무를 확대하는 등 중대하거나 불리한 이용약관 변경은 관계 법령과 법률 검토 결과에 따라
+      별도의 동의를 요청할 수 있습니다. 개인정보 처리방침 변경은 원칙적으로 변경 내용을 고지하며, 중요한 처리 내용의
+      확인이 필요한 경우 별도의 확인을 요청할 수 있습니다. 새로운 개인정보 수집·이용, 제3자 제공 또는 국외 이전 등
+      별도 동의가 필요한 처리를 추가하는 경우에는 개인정보 처리방침 확인으로 대신하지 않고 해당 처리에 대한 동의를
+    별도로 받습니다.</p>
+    <p>회사가 재동의 또는 재확인을 요청한 경우 이용자가 이를 완료할 때까지 보호된 서비스 기능의 이용이 제한될 수
+      있습니다. 단순 공지 대상 변경은 로그인을 차단하지 않습니다. 회사는 변경된 문서의 버전과 이용자의 동의 또는 확인
+    시각을 새 기록으로 추가하며, 과거 기록을 새 버전으로 덮어쓰지 않습니다.</p>
+  </section>
+
+  <section id="ko-5" aria-labelledby="ko-5-heading">
+    <h2 id="ko-5-heading"><span class="n">5.</span> 개인정보의 처리 및 보유기간</h2>
+    <p>회사는 원칙적으로 처리 목적이 달성되거나 회원이 탈퇴하면 개인정보를 지체 없이 파기합니다. 다만 공동 기록 제공, 이용제한 집행 또는 관계 법령 준수를 위해 필요한 정보는 다음 기간 동안 제한적으로 보관합니다.</p>
+    <div class="table-wrap" role="region" aria-label="표 · 5. 개인정보의 처리 및 보유기간" tabindex="0">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">정보 구분</th>
+            <th scope="col">보유기간</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Firebase 인증계정</td>
+            <td>회원 탈퇴 시 회사가 계정 삭제를 요청하고 최대 24시간 안에 그 결과를 확인. Google의 live·backup 시스템에서는 삭제 요청 후 최대 180일 안에 순차 삭제</td>
+          </tr>
+          <tr>
+            <td>Sudal 회원정보, 기본·선택 프로필, 친구, 개인 퀴즈 답안</td>
+            <td>회원 탈퇴 또는 해당 정보 삭제 시까지</td>
+          </tr>
+          <tr>
+            <td>FCM 토큰·Firebase installation ID</td>
+            <td>로그아웃, 동의 철회, 기기 알림 권한 철회, 토큰·설치 ID 삭제 또는 회원 탈퇴 시 회사가 삭제를 요청. Google의 live·backup 시스템에서는 삭제 요청 후 최대 180일 안에 순차 삭제</td>
+          </tr>
+          <tr>
+            <td>정상 탈퇴 후 재가입 제한용 인증 식별정보</td>
+            <td>탈퇴 요청 접수 시점부터 24시간. 다만 탈퇴 정리가 완료되지 않은 경우에는 완료와 장애 처리를 위해 필요한 최소 정보만 별도 보관</td>
+          </tr>
+          <tr>
+            <td>연령 확인, 이용약관 동의 및 개인정보 처리방침 확인 이력</td>
+            <td>회원 탈퇴 후 3년. 새 계정과 연결하지 않음</td>
+          </tr>
+          <tr>
+            <td>별도 동의·철회 이력</td>
+            <td>회원 탈퇴 후 3년. 결제와 직접 관련된 동의·거래 증빙은 5년</td>
+          </tr>
+          <tr>
+            <td>로그인 확인 snapshot</td>
+            <td>외부 인증 성공·취소·실패 또는 로그아웃 시까지</td>
+          </tr>
+          <tr>
+            <td>공동 기록용 탈퇴자 표식</td>
+            <td>해당 공동 기록의 보유기간까지. 원래 인증정보 또는 재가입한 새 계정과 연결하지 않음</td>
+          </tr>
+          <tr>
+            <td>대한민국 거주 행정구역 코드·이름</td>
+            <td>이용자가 변경·삭제하거나 회원 탈퇴할 때까지</td>
+          </tr>
+          <tr>
+            <td>비교 결과</td>
+            <td>탈퇴하지 않은 참가자가 한 명 이상 남아 있는 동안. 모든 참가자가 탈퇴하면 서비스 화면 제공을 종료하고 직접 식별정보를 삭제하며, 개인을 식별할 수 없는 통계만 남길 수 있음</td>
+          </tr>
+          <tr>
+            <td>공동 사진·메모</td>
+            <td>탈퇴하지 않은 참가자가 한 명 이상 남아 있는 동안. 모든 참가자가 탈퇴하면 지체 없이 삭제. 기간제 이용제한만으로는 삭제하지 않음</td>
+          </tr>
+          <tr>
+            <td>퀴즈 제안</td>
+            <td>이용자가 취소하거나 검토 종료 후 1년까지. 공식 채택된 경우 별도 계약 또는 동의에서 정한 기간</td>
+          </tr>
+          <tr>
+            <td>고객지원·일반 문의 기록</td>
+            <td>처리 완료 후 3년</td>
+          </tr>
+          <tr>
+            <td>일반 애플리케이션·접속·보안 로그</td>
+            <td>생성일부터 최대 1년</td>
+          </tr>
+          <tr>
+            <td>개인정보처리시스템 관리자 접속기록</td>
+            <td>원칙적으로 1년. 관계 법령상 2년 보관 대상이 되는 경우 2년</td>
+          </tr>
+          <tr>
+            <td>Google Cloud <code>_Required</code> 로그 버킷의 필수 감사로그</td>
+            <td>400일</td>
+          </tr>
+          <tr>
+            <td>Firebase Crashlytics 오류 정보</td>
+            <td>90일</td>
+          </tr>
+          <tr>
+            <td>서비스 이용 행동 원시 이벤트, 실험 배정 및 실험 노출 기록</td>
+            <td>생성일부터 최대 90일. 동의 철회 또는 회원 탈퇴 시 신규 수집·노출 기록을 즉시 중단하고 최대 24시간 이내 삭제</td>
+          </tr>
+          <tr>
+            <td>재연결 키가 없는 불가역 집계 통계 및 탈퇴 시 원계정 비연결 파생 통계 1건</td>
+            <td>생성일부터 최대 24개월</td>
+          </tr>
+          <tr>
+            <td>웹 비회원 익명 이용 통계 및 비영구 세션 기록</td>
+            <td>생성일부터 최대 30일 보유 후 파기(로그인 계정 소급 결합 금지)</td>
+          </tr>
+          <tr>
+            <td>인앱 중요 통지</td>
+            <td>발송 후 1년과 통지 효력 기간 중 긴 기간(최대 3년). 회원 탈퇴 시 24시간 정리 작업에서 삭제하며, 원천 법적 증빙(결제 5년·이용제한 최대 3년·정책 동의 3년)은 별도 분리 원장에서 유지</td>
+          </tr>
+          <tr>
+            <td>공동 기록 권리침해 신고·조치·이의제기 기록</td>
+            <td>처리 완료 또는 최종 이의제기 종결 후 3년간 일반 회원정보와 분리 보관(탈퇴 시 일반 계정과 분리·재연결 금지)</td>
+          </tr>
+          <tr>
+            <td>회사가 관리하는 데이터베이스·파일 백업</td>
+            <td>주 1회 생성하며 생성일부터 최대 1년 이내 순차 삭제. 재해복구 목적 외에는 사용하지 않음</td>
+          </tr>
+          <tr>
+            <td>이용제한 우회 방지정보</td>
+            <td>이용제한 종료일까지, 최대 3년</td>
+          </tr>
+          <tr>
+            <td>계약 또는 청약철회 등에 관한 기록</td>
+            <td>5년</td>
+          </tr>
+          <tr>
+            <td>대금결제 및 재화 등의 공급에 관한 기록</td>
+            <td>5년</td>
+          </tr>
+          <tr>
+            <td>소비자 불만 또는 분쟁처리에 관한 기록</td>
+            <td>3년</td>
+          </tr>
+          <tr>
+            <td>표시·광고에 관한 기록</td>
+            <td>6개월</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p>법령상 보존하는 정보는 일반 회원정보와 논리적 또는 물리적으로 분리하여 보관하고, 정해진 목적 외에는 사용하지 않습니다.</p>
+  </section>
+
+  <section id="ko-6" aria-labelledby="ko-6-heading">
+    <h2 id="ko-6-heading"><span class="n">6.</span> 회원 탈퇴 및 재가입 시 개인정보 처리</h2>
+    <h3 id="ko-6.1">6.1 정상 탈퇴</h3>
+    <p>회원이 탈퇴를 요청하면 회사는 다음과 같이 처리합니다.</p>
+    <ol>
+      <li>탈퇴 요청을 즉시 접수하고 서비스 이용을 중단하며 처리 시작 시각을 기록합니다.</li>
+      <li>현재 유료·무상 Pearl, 결제 건별 사용·예약·환불 상태와 미확정 구명조끼 예약을 확인합니다.</li>
+      <li>본인이 결제한 미확정 예약은 해제하고, 다른 이용자가 회원의 구명조끼 슬롯을 위해 예약한 Pearl은 원래 결제한
+      이용자에게 반환합니다.</li>
+      <li>미사용 유료 가치와 진행 중인 환불은 일반 회원정보와 분리된 환불 기록으로 옮겨 Apple App Store 또는 Google
+      Play의 절차에 따라 계속 처리합니다.</li>
+      <li>결제·환불·분쟁 기록은 일반 회원정보와 분리하여 법정 보존기간 동안 보관하고, 환불 처리와 법적 의무 이외의
+      목적으로 사용하지 않습니다.</li>
+      <li>Sudal의 인증정보, 닉네임, 프로필 이미지, 선택 프로필, 친구 관계, 개인 퀴즈 답안, 알림 토큰, 인앱 중요 통지 및
+        계정에 연결된 원시 행동·실험 배정·노출 기록을 삭제하고, 프로필 이미지의 원본·파생 파일과 서비스 제공에 불필요한 관련
+        메타데이터를 삭제합니다. 재연결 키가 없는 탈퇴 파생 통계 1건은 제5조에 따라 최대 24개월 보관할 수 있으며 원래 계정이나
+      새 계정과 연결하지 않습니다. 공동 기록 권리침해 신고·조치·이의제기 기록은 제5조에 따라 일반 회원정보와 분리 보관합니다.</li>
+      <li>무상 Pearl은 소멸합니다.</li>
+      <li>공동 비교 결과, 사진 및 메모에서는 닉네임·프로필 이미지 등 탈퇴자를 직접 식별하는 정보를 삭제하고
+      <code>탈퇴한 사용자</code> 표식으로 대체합니다.</li>
+      <li>위 정리 작업이 완료되면 Firebase Authentication 계정을 삭제합니다.</li>
+      <li>백업에 포함된 정보는 제5조의 백업 보유기간 안에 순차적으로 삭제되며, 복구 목적 외에는 사용하지 않습니다.</li>
+    </ol>
+    <p>회사는 탈퇴 요청 접수 시점부터 최대 24시간 안에 위 개인정보 정리와 Firebase Authentication 계정 삭제 명령의
+      성공 여부 확인을 완료합니다. Google이 관리하는 live·backup 시스템의 순차 삭제에는 삭제 요청 후 최대 180일이 걸릴
+      수 있습니다. 정상
+      탈퇴자는 탈퇴 요청 접수 시점부터 최소 24시간이 지나고 모든 개인정보 정리 작업이 완료된 뒤, 이전에 사용한 로그인
+      제공자 계정으로 다시 가입할 수
+      있습니다. 정리 작업이 일찍 완료되더라도 24시간 전에는 재가입할 수 없습니다. 회사는 재가입 제한과 삭제 작업을
+      집행하기 위한 최소 인증 식별정보를 원칙적으로 24시간 동안 보관하며, 24시간 안에 삭제 작업을 완료하지 못한 경우에는
+      완료와 장애 처리에 필요한 최소 정보만 별도로 보관합니다. 재가입 시 새로운 Firebase 인증계정과 Sudal 회원 ID가
+      발급될 수 있으며, 과거 계정의 비교 기록, 친구 관계, 퀴즈 답안, 프로필 또는 Pearl은 새 계정에 연결하거나 복원하지
+      않습니다. 과거 계정의 환불이 아직 진행 중이어도 24시간 경과와 개인정보 정리 완료 조건을 충족하면 재가입할 수
+    있으며, 해당 환불을 새 계정 또는 새 Pearl Wallet에 연결하지 않습니다.</p>
+    <h3 id="ko-6.2">6.2 일반 환불과 결제 사업자 처리</h3>
+    <p>일반 환불과 탈퇴 후 계속되는 환불은 동일한 결제 건별 사용·예약·환불 내역을 기준으로 처리합니다. 미확정
+      구명조끼 예약에 사용 중인 Pearl은 해당 예약을 정상적으로 취소하여 반환된 뒤 환불할 수 있으며, 회사는 일반 환불만을
+    이유로 진행 중인 다른 참가자의 비교 예약을 임의로 해제하지 않습니다.</p>
+    <p>Apple App Store 또는 Google Play가 부분 환불, 전액 환불, 거절 또는 취소 결과를 결정한 경우 회사는
+      해당 결과를 확인하여 Pearl 회수와 거래기록에 반영합니다. 결제 사업자가 회사가 계산한 금액보다 적게 환불하거나 환불을
+      거절하면 환불 상태와 분쟁 처리에 필요한 기록을 별도로 유지합니다. 결제 사업자가 전액 환불하거나 chargeback을
+      처리하면 회사는 해당 결과를 거래기록에 반영합니다. 상세 환불 가능 금액과 계산 방식은 이용약관 또는 별도 환불정책에
+    따릅니다.</p>
+    <h3 id="ko-6.3">6.3 공동 기록의 처리</h3>
+    <p>비교 결과, 공동 사진 및 공동 메모는 여러 참가자가 함께 생성하고 비용을 부담하여 이용하는 기록입니다. 따라서 한 명이
+      탈퇴하더라도 탈퇴하지 않은 다른 참가자가 남아 있는 동안에는 탈퇴자의 직접 식별정보를 삭제·대체한 뒤 제한적으로
+    유지할 수 있습니다.</p>
+    <p>기간제 이용제한(BANNED)은 과거 비교 세션, 공동 사진 또는 공동 메모의 삭제 사유가 아닙니다. 이용제한 중에는 서비스
+      접근이 제한되지만 기록은 유지되며, 제한이 끝나면 기존 기록을 다시 이용할 수 있습니다. 이용제한을 받은 참가자가 직접
+    탈퇴하면 그 참가자의 직접 식별정보만 <code>탈퇴한 사용자</code>로 대체합니다.</p>
+    <p>해당 비교의 모든 참가자가 탈퇴하면 공동 사진과 공동 메모는 지체 없이 삭제합니다. 비교 결과는 서비스 화면 제공을
+    종료하고 직접 식별정보를 제거하며, 서비스 통계에 필요한 경우에만 개인을 식별할 수 없는 형태로 남길 수 있습니다.</p>
+    <p>탈퇴 여부와 관계없이 사진 또는 메모에 대한 개인정보 삭제 요청, 초상권 등 권리침해 신고가 접수되면 회사는 다른 참가자의 권리와 관계 법령을 함께 검토하여 삭제·마스킹·접근제한 등의 조치를 할 수 있습니다.</p>
+    <h3 id="ko-6.4">6.4 탈퇴 후 결제내역 제공</h3>
+    <p>회사는 탈퇴자의 결제·환불 기록을 일반 회원정보와 분리하여 보관합니다. 거래기록에는 주문번호, 결제일, 상품·수량·금액·실제 적용 단가, 환불 상태 및 거래 조회용 식별값 등이 포함될 수 있습니다.</p>
+    <p>탈퇴자가 거래내역을 요청하면 회사는 다음 자료 중 필요한 정보를 통해 본인과 거래의 관련성을 확인한 뒤 해당 기록을 제공합니다.</p>
+    <ul>
+      <li>Apple App Store 또는 Google Play 주문번호·구매 영수증</li>
+      <li>결제일, 금액, 상품명 등 거래정보</li>
+      <li>동일 로그인 제공자를 통한 인증 또는 그 밖의 합리적인 본인확인 자료</li>
+    </ul>
+    <p>이 확인 과정은 과거 계정을 복원하거나 새 계정과 과거 비교 기록을 연결하기 위한 목적으로 사용되지 않습니다.</p>
+    <h3 id="ko-6.5">6.5 이용제한 이용자의 탈퇴</h3>
+    <p>이용제한을 받은 이용자도 회원 탈퇴를 요청할 수 있습니다. 다만 탈퇴 후 이용제한 우회를 방지하기 위해 로그인 제공자 식별정보를 일방향 변환한 값, 제공자 종류, 이용제한 사유·기간 및 이의제기 기록을 이용제한 종료일까지, 최대 3년간 별도 보관할 수 있습니다.</p>
+    <p>이 정보는 재가입 여부 확인과 이용제한 집행에만 사용하며, 광고·프로파일링 또는 일반 서비스 분석 목적으로 사용하지 않습니다. 보유기간이 끝나면 지체 없이 삭제합니다.</p>
+  </section>
+
+  <section id="ko-7" aria-labelledby="ko-7-heading">
+    <h2 id="ko-7-heading"><span class="n">7.</span> 만 14세 미만 아동의 개인정보 처리</h2>
+    <p>서비스의 가입 대상은 만 14세 이상입니다.</p>
+    <ol>
+      <li>최초 회원 등록 단계에서 이용자에게 만 14세 이상 여부를 확인합니다.</li>
+      <li>만 14세 미만으로 확인된 이용자는 회원으로 가입하거나 서비스를 이용할 수 없습니다.</li>
+      <li>신규 회원 가입 절차에서는 만 14세 이상, 이용약관 및 개인정보 처리방침의 필수 확인을 완료하기 전에는 Firebase
+        인증을 시작하지 않습니다. 기존 회원 로그인 경로에서 미등록 계정이 확인되면 서비스 이용을 허용하지 않고 가입 절차를
+      안내하며, 필요한 경우 임시 인증정보의 삭제 절차를 진행합니다.</li>
+      <li>FCM 국외 이전, Crashlytics 국외 이전 및 서비스 이용 분석·기능 개선 실험 동의는 선택사항이며, 동의하지 않아도
+      가입하거나 서비스를 이용할 수 있습니다.</li>
+      <li>확인 뒤 인증에는 성공했지만 Sudal 회원 등록이 완료되지 않은 예외적인 경우에는 서비스 이용을 허용하지 않고
+      임시 인증정보의 삭제 절차를 진행합니다.</li>
+      <li>서비스 이용 중 만 14세 미만임이 확인되거나 합리적으로 의심되는 경우 회사는 이용을 제한하고, 법정대리인의 동의 기능을 제공하지 않는 동안에는 해당 계정의 개인정보를 관계 법령에 따라 삭제할 수 있습니다.</li>
+      <li>출생연도는 선택 프로필 정보이며, 법적 연령 확인을 대신하지 않습니다. 서비스는 만 14세 이상에 해당하는 출생연도 범위만 선택지로 제공합니다.</li>
+    </ol>
+    <p>회사가 향후 만 14세 미만 이용을 허용하는 경우에는 법정대리인 동의 및 확인 절차를 먼저 마련하고, 본 처리방침을 변경하여 시행합니다.</p>
+  </section>
+
+  <section id="ko-8" aria-labelledby="ko-8-heading">
+    <h2 id="ko-8-heading"><span class="n">8.</span> 개인정보의 제3자 제공</h2>
+    <p>회사는 원칙적으로 이용자의 개인정보를 제3자에게 제공하지 않습니다. 다음 경우에만 관계 법령에 따라 제공할 수 있습니다.</p>
+    <ul>
+      <li>이용자가 사전에 동의한 경우</li>
+      <li>관계 법령에 특별한 규정이 있거나 법적 의무를 이행하기 위해 필요한 경우</li>
+      <li>생명·신체에 급박한 위험이 있고 동의를 받을 수 없는 등 관계 법령이 허용하는 경우</li>
+    </ul>
+    <p>서비스 기능에 따라 닉네임, 프로필 이미지, 퀴즈 답안, 비교 결과, 공동 사진 및 공동 메모가 다른 참가자에게 표시되는 사항은 제2.3조에 따릅니다.</p>
+    <p>Google, Apple, Kakao, Naver 및 Facebook 로그인과 Apple App Store·Google Play
+      결제 과정에서 각 사업자는 이용자가 선택한 인증·결제 서비스를 자신의
+      개인정보 처리방침에 따라 독립적으로 처리할 수 있습니다. 회사는 해당
+      사업자로부터 서비스 제공에 필요한 계정 식별자, 인증정보, 주문번호, 영수증
+    또는 구매 토큰 등을 전달받습니다.</p>
+  </section>
+
+  <section id="ko-9" aria-labelledby="ko-9-heading">
+    <h2 id="ko-9-heading"><span class="n">9.</span> 개인정보 처리업무의 위탁</h2>
+    <p>회사는 서비스 제공을 위해 다음과 같이 개인정보 처리업무를 위탁합니다.</p>
+    <div class="table-wrap" role="region" aria-label="표 · 9. 개인정보 처리업무의 위탁" tabindex="0">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">수탁자</th>
+            <th scope="col">위탁업무</th>
+            <th scope="col">처리되는 정보</th>
+            <th scope="col">보유·이용기간</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Google Cloud Korea LLC (및 Google LLC / Google Cloud 하위처리자)</td>
+            <td>Cloud Run, Cloud SQL, Cloud Storage 등 서버·DB·파일 저장소 운영</td>
+            <td>서비스에서 처리하는 회원정보, 퀴즈·Space·비교 기록, 사진, Pearl·거래 정보, 행동·실험·통지·권리침해 기록, 로그</td>
+            <td>회사가 정한 보유기간 또는 위탁계약 종료 시까지</td>
+          </tr>
+          <tr>
+            <td>Google LLC (및 Google Cloud Korea LLC / Firebase 하위처리자)</td>
+            <td>Firebase Authentication 회원 인증</td>
+            <td>인증 식별자, 인증 토큰, 로그인 제공자 정보, 제공되는 경우 이메일·이름·프로필 이미지</td>
+            <td>회원 탈퇴 또는 위탁 목적 달성 시까지</td>
+          </tr>
+          <tr>
+            <td>Google LLC (및 Google Cloud Korea LLC / Firebase 하위처리자)</td>
+            <td>Firebase Cloud Messaging 푸시 알림</td>
+            <td>앱 설치 ID, FCM 토큰, 알림 내용, 전송·오류 정보</td>
+            <td>토큰 삭제, 회원 탈퇴 또는 위탁 목적 달성 시까지</td>
+          </tr>
+          <tr>
+            <td>Google LLC (및 Google Cloud Korea LLC / Firebase 하위처리자)</td>
+            <td>Firebase Crashlytics 오류 처리</td>
+            <td>앱 설치·기기 정보, 충돌·오류 정보, 스택 트레이스</td>
+            <td>제5조의 보유기간</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p>회사는 위탁계약 체결 시 목적 외 처리금지, 기술적·관리적 보호조치, 재위탁 제한, 관리·감독 및 손해배상 등에 관한 사항을 문서에 반영하고 수탁자를 관리·감독합니다.</p>
+    <p>회사는 수탁자나 위탁업무 내용이 변경되는 경우 지체 없이 본 처리방침을 통해 공개합니다.</p>
+  </section>
+
+  <section id="ko-10" aria-labelledby="ko-10-heading">
+    <h2 id="ko-10-heading"><span class="n">10.</span> 개인정보의 국외 이전</h2>
+    <p>회사는 Firebase 및 일부 Google 서비스 이용 과정에서 개인정보를 국외로
+      이전하거나 국외에서 처리합니다. 회사의 핵심 서버·데이터베이스·파일
+      저장소는 서비스가 지원하는 범위에서 Google Cloud 서울
+      리전(<code>asia-northeast3</code>)을 사용합니다. Firebase Authentication은 미국
+      데이터센터에서 처리됩니다. Firebase Cloud Messaging과 Crashlytics는 Google의 글로벌 인프라에서 처리될 수
+    있습니다.</p>
+    <div class="table-wrap" role="region" aria-label="표 · 10. 개인정보의 국외 이전" tabindex="0">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">이전받는 자</th>
+            <th scope="col">연락처</th>
+            <th scope="col">이전 국가</th>
+            <th scope="col">이전 항목</th>
+            <th scope="col">이전 목적</th>
+            <th scope="col">이전 시점·방법</th>
+            <th scope="col">보유·이용기간</th>
+            <th scope="col">이전 근거</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Google LLC</td>
+            <td><a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a> (국내대리인: 구글코리아 유한회사, 서울특별시 강남구 테헤란로 152, +82-2-531-9000)</td>
+            <td>미국</td>
+            <td>Firebase UID, 인증 토큰, 로그인 제공자 정보, 제공되는 경우 이메일·이름·프로필 이미지</td>
+            <td>Firebase Authentication 회원 인증</td>
+            <td>로그인·토큰 검증 시 암호화된 네트워크 전송</td>
+            <td>회원 탈퇴 또는 인증 목적 달성 시 회사가 삭제를 요청하며, Google live·backup 시스템에서는 요청 후 최대 180일 안에 순차 삭제</td>
+            <td>서비스 계약 이행에 필요한 처리위탁·보관</td>
+          </tr>
+          <tr>
+            <td>Google LLC (및 Google Cloud·Firebase 하위처리자)</td>
+            <td><a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a>, <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></td>
+            <td>아래 기재된 Google 글로벌 처리 국가</td>
+            <td>앱 설치 ID, FCM 토큰, 기기·앱 정보, 알림 내용, 알림 전송·오류 정보</td>
+            <td>푸시 알림</td>
+            <td>이용자가 선택 동의한 뒤 FCM 활성화·알림 발송·오류 발생 시 암호화된 네트워크 전송</td>
+            <td>FCM 설치 식별정보는 삭제 요청 후 Google live·backup 시스템에서 최대 180일 안에 순차 삭제</td>
+            <td>선택적으로 받는 별도의 FCM 개인정보 국외 이전 동의</td>
+          </tr>
+          <tr>
+            <td>Google LLC (및 Google Cloud·Firebase 하위처리자)</td>
+            <td><a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a>, <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></td>
+            <td>아래 기재된 Google 글로벌 처리 국가</td>
+            <td>앱 설치 ID, Crashlytics 설치 식별자, 기기·앱 정보, 충돌·오류 정보와 스택 트레이스</td>
+            <td>오류 분석</td>
+            <td>이용자가 선택 동의한 뒤 Crashlytics 활성화·오류 발생 시 암호화된 네트워크 전송</td>
+            <td>90일</td>
+            <td>선택적으로 받는 별도의 Crashlytics 개인정보 국외 이전 동의</td>
+          </tr>
+          <tr>
+            <td>Apple Services Pte. Ltd. (및 Apple Inc.)</td>
+            <td><a href="https://www.apple.com/kr/legal/privacy/contact/">https://www.apple.com/kr/legal/privacy/contact/</a> (080-330-8877)</td>
+            <td>싱가포르, 미국 (및 Apple 글로벌 처리 국가)</td>
+            <td>주문번호, 영수증, 상품·결제·환불 상태</td>
+            <td>App Store 인앱결제 검증 및 환불</td>
+            <td>구매·검증·환불 시 암호화된 네트워크 전송</td>
+            <td>관계 법령 및 Apple 정책에 따른 기간</td>
+            <td>유료서비스 계약 이행</td>
+          </tr>
+          <tr>
+            <td>Google Asia Pacific Pte. Ltd. (및 Google LLC)</td>
+            <td><a href="https://support.google.com/googleplay">https://support.google.com/googleplay</a>, <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a> (080-234-0051)</td>
+            <td>싱가포르, 미국 (및 Google 글로벌 처리 국가)</td>
+            <td>구매 토큰, 주문번호, 상품·결제·환불 상태</td>
+            <td>Google Play 인앱결제 검증 및 환불</td>
+            <td>구매·검증·환불 시 암호화된 네트워크 전송</td>
+            <td>관계 법령 및 Google 정책에 따른 기간</td>
+            <td>유료서비스 계약 이행</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Firebase의 글로벌 서비스는 서비스별 위치 선택 기능이 없는 경우 Google 또는 그 대리인이 시설을 운영하는 국가에서
+      처리될 수 있습니다. 2026년 7월 30일 공식 데이터센터·Cloud region·하위처리자 목록에서 확인한 처리 가능 국가는
+      미국, 캐나다,
+      멕시코, 브라질, 칠레, 아르헨티나, 우루과이, 영국, 아일랜드, 맨섬, 벨기에, 네덜란드, 독일, 오스트리아, 프랑스,
+      스페인, 이탈리아, 스위스, 덴마크, 핀란드, 노르웨이, 스웨덴, 폴란드, 루마니아, 불가리아, 이스라엘, 카타르, 사우디아라비아,
+      남아프리카공화국, 인도, 일본, 대한민국, 대만, 홍콩, 싱가포르, 인도네시아, 말레이시아, 태국, 필리핀 및 호주입니다.
+      회사는 처리 위치나 하위처리자가 변경될 때와 본 처리방침을 게시·변경할 때 실제 사용하는 Firebase·Google Cloud
+    서비스를 기준으로 공식 목록을 다시 확인하고 본 표 또는 국가 목록을 갱신합니다.</p>
+    <p>Google의 구체적인 데이터 처리 위치와 하위처리자 현황은 다음 공식 페이지에서 확인할 수 있습니다.</p>
+    <ul>
+      <li>Firebase 개인정보 보호 및 보안: <a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a></li>
+      <li>Google Cloud 하위처리자 목록: <a href="https://cloud.google.com/terms/subprocessors">https://cloud.google.com/terms/subprocessors</a></li>
+      <li>Google 데이터센터 위치: <a href="https://www.google.com/about/datacenters/locations/">https://www.google.com/about/datacenters/locations/</a></li>
+    </ul>
+    <p>이용자는 개인정보 보호 담당부서를 통해 국외 이전에 관해 문의할 수 있습니다. FCM·Crashlytics 국외 이전에 동의하지
+      않거나 동의를 철회해도 서비스의 핵심 기능을 이용할 수 있습니다. 다만 FCM에 동의하지 않으면 푸시 알림을 받을 수
+      없고, Crashlytics에 동의하지 않으면 회사가 이용자의 앱 충돌·오류 정보를 자동으로 확인할 수 없어 장애 조사와
+    디버깅이 제한될 수 있습니다.</p>
+    <p>회사는 두 SDK를 기본 비활성화하고, 인증된 계정의 선택 동의가 서버에 기록된 뒤에만 해당 SDK를 활성화합니다.
+      이용자는 앱 설정에서 각 동의를 독립적으로 켜거나 끌 수 있습니다. 철회하면 FCM token을 unregister하거나
+      Crashlytics 수집을 중단하고 해당 SDK를 비활성화하며, 철회를 이유로 로그아웃시키거나 다른 서비스 기능을 제한하지
+    않습니다. FCM은 선택 동의와 별도로 기기 알림 권한이 허용된 경우에만 활성화됩니다.</p>
+  </section>
+
+  <section id="ko-11" aria-labelledby="ko-11-heading">
+    <h2 id="ko-11-heading"><span class="n">11.</span> 자동 수집 기술, 분석 및 오류 정보</h2>
+    <p>회사는 제3자 광고 네트워크를 사용하지 않으며, 이용자의 개인정보를 맞춤형 광고에 이용하지 않습니다.
+    이용자가 각각 선택 동의한 경우 또는 웹 비회원 익명 통계 범위에서 다음 도구와 자체 1st-party 기능을 사용합니다.</p>
+    <div class="table-wrap" role="region" aria-label="표 · 11. 자동 수집 기술, 분석 및 오류 정보" tabindex="0">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">도구·기능</th>
+            <th scope="col">처리 정보</th>
+            <th scope="col">목적</th>
+            <th scope="col">보유기간</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Firebase Crashlytics (선택 동의)</td>
+            <td>기기·앱 정보, 충돌·비정상 종료·오류 정보, 스택 트레이스</td>
+            <td>장애 분석 및 앱 안정성 개선</td>
+            <td>90일</td>
+          </tr>
+          <tr>
+            <td>Firebase Cloud Messaging (선택 동의)</td>
+            <td>앱 설치 ID, FCM 토큰, 알림 전송·실패 정보</td>
+            <td>푸시 알림 제공</td>
+            <td>로그아웃, 동의 철회, 기기 알림 권한 철회, 토큰·설치 ID 삭제 또는 회원 탈퇴 시 회사가 삭제를 요청하며, Google live·backup 시스템에서는 요청 후 최대 180일 안에 순차 삭제</td>
+          </tr>
+          <tr>
+            <td>자체 1st-party 서비스 이용 분석 및 기능 개선 실험 (선택 동의)</td>
+            <td>허용된 제한 화면·상호작용 이벤트, 실험 배정·노출 기록(자유 입력·답안 원문·사진·결제 원문·광고식별자 제외)</td>
+            <td>서비스 사용성·제품 지표 분석 및 기능 개선 실험(A/B 테스트)</td>
+            <td>원시 행동·배정·노출 최대 90일(철회·탈퇴 시 즉시 중단 및 24시간 이내 삭제), 불가역 집계 및 탈퇴 비연결 파생 통계 1건 최대 24개월</td>
+          </tr>
+          <tr>
+            <td>자체 1st-party 웹 비회원 익명 이용 통계</td>
+            <td>브라우저 <code>sessionStorage</code> 비영구 랜덤 세션, 축소 허용 목록의 제한된 화면·상호작용 이벤트(Growth 행동 DB·애플리케이션 이벤트 로그에 원문 IP·계정 식별자 미저장)</td>
+            <td>웹 비회원 방문 품질 측정 및 유입 통계</td>
+            <td>최대 30일 보유 후 파기(로그인 계정 소급 결합 및 익명 실험 금지)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p>웹 비회원 익명 이용 통계에 사용되는 브라우저 <code>sessionStorage</code> 세션 식별자는 브라우저 탭을 닫으면 자동 삭제되며,
+      이용자는 웹 브라우저의 저장소(세션 스토리지) 차단 또는 삭제 설정을 통해 해당 저장을 거부할 수 있습니다.
+      현재 서비스는 Firebase Analytics, 제3자 광고 목적의 쿠키 또는 광고식별자(IDFA/AAID)를 사용하지 않습니다.
+    향후 제3자 분석 도구나 광고 기능을 도입하여 처리 내용이 변경되면 기능을 활성화하기 전에 본 처리방침을 변경하여 알립니다.</p>
+  </section>
+
+  <section id="ko-12" aria-labelledby="ko-12-heading">
+    <h2 id="ko-12-heading"><span class="n">12.</span> 개인정보의 파기 절차 및 방법</h2>
+    <p>회사는 보유기간이 지나거나 처리 목적이 달성된 개인정보를 지체 없이 파기합니다.</p>
+    <h3 id="ko-12.1">12.1 파기 절차</h3>
+    <ol>
+      <li>파기 사유가 발생한 정보를 식별합니다.</li>
+      <li>법령상 보존해야 하는 정보와 이용제한 우회 방지정보는 일반 회원정보와 분리합니다.</li>
+      <li>데이터베이스, 캐시, 로그, 파일 저장소 및 외부 처리업체별 절차에 따라 삭제합니다.</li>
+      <li>비동기 삭제 작업은 처리 결과와 잔존 여부를 확인합니다.</li>
+      <li>백업에 포함된 정보는 백업 보유기간이 끝날 때 순차적으로 삭제합니다.</li>
+    </ol>
+    <h3 id="ko-12.2">12.2 파기 방법</h3>
+    <ul>
+      <li>전자적 파일과 데이터베이스 정보는 복구 또는 재생이 어렵도록 삭제합니다.</li>
+      <li>공동 기록에 유지해야 하는 탈퇴자의 표시 정보는 원래 이용자를 직접 식별할 수 없는 <code>탈퇴한 사용자</code> 표식으로 대체합니다.</li>
+      <li>프로필 이미지와 공동 사진은 현재 파일, 파생 파일 및 회사가 관리하는 저장소 버전을 삭제 대상으로 처리합니다.</li>
+      <li>종이 문서가 있는 경우 분쇄하거나 소각합니다.</li>
+    </ul>
+  </section>
+
+  <section id="ko-13" aria-labelledby="ko-13-heading">
+    <h2 id="ko-13-heading"><span class="n">13.</span> 정보주체의 권리 및 행사방법</h2>
+    <p>이용자는 회사에 다음 권리를 행사할 수 있습니다.</p>
+    <ul>
+      <li>개인정보 열람 요구</li>
+      <li>개인정보 정정·삭제 요구</li>
+      <li>개인정보 처리정지 요구</li>
+      <li>동의 철회</li>
+      <li>회원 탈퇴</li>
+      <li>결제·환불 기록 및 처리 결과 확인</li>
+      <li>이용제한 조치와 재가입 방지정보에 대한 이의제기</li>
+    </ul>
+    <p>권리 행사는 앱·웹 내 설정, 이메일, 전화 또는 서면으로 할 수 있습니다. 회사는 본인 또는 정당한 대리인인지 확인한 후 관계
+      법령에 따라 처리합니다. 이용자는 FCM 국외 이전 및 Crashlytics 국외 이전 선택 동의를 앱 로그인 과정이나 앱 설정 화면에서
+      각각 독립적으로 변경하거나 철회할 수 있습니다. 서비스 이용 분석 및 기능 개선 실험 선택 동의는 앱 로그인 과정이나
+      앱·웹 설정 화면에서 독립적으로 변경하거나 철회할 수 있습니다. 회사는 철회 시각과 적용 문구 버전을 기록하고 해당 SDK 또는
+      분석·실험 수집을 즉시 중단합니다. 서비스 이용 분석·기능 개선 실험 동의를 철회하면 계정에 연결된 원시 행동·실험 기록을 24시간 이내 삭제하고
+      실험을 기본안(control)으로 고정합니다. 탈퇴한 이용자의 거래기록 요청은 제6.4조의 방법으로 본인과 거래의 관련성을
+    확인합니다.</p>
+    <p>법령상 보존해야 하는 결제·분쟁 기록, 다른 참가자의 권리와 연결된 공동 기록 또는 이용제한 우회를 막기 위해 제한적으로 보관하는 정보는 삭제 요구가 있더라도 해당 보유 목적과 기간의 범위에서 삭제가 제한될 수 있습니다. 이 경우 제한 사유와 처리 결과를 안내합니다.</p>
+    <p>회사는 현재 이용자의 권리 또는 법적 지위에 중대한 영향을 미치는 결정을 사람의 개입 없이 전적으로 자동화하여 내리지 않습니다. 이러한 기능을 도입하는 경우 관련 내용과 거부·설명 요구 방법을 본 처리방침에 추가합니다.</p>
+    <h3>권리행사 및 문의 접수처</h3>
+    <ul>
+      <li>담당자: 정영훈</li>
+      <li>이메일: <a href="mailto:contact@rootkernel.xyz">contact@rootkernel.xyz</a></li>
+      <li>전화번호: 010-2516-1729</li>
+      <li>주소: 서울특별시 구로구 오류로 36-25, 서울50플러스재단 1층 공유오피스 힘나</li>
+    </ul>
+  </section>
+
+  <section id="ko-14" aria-labelledby="ko-14-heading">
+    <h2 id="ko-14-heading"><span class="n">14.</span> 개인정보의 안전성 확보조치</h2>
+    <p>회사는 개인정보 보호를 위해 다음 조치를 시행합니다.</p>
+    <ul>
+      <li>Firebase 인증 토큰 검증과 서버 측 회원상태 재확인</li>
+      <li>HTTPS/TLS를 이용한 전송 구간 암호화</li>
+      <li>Google Cloud IAM과 서비스 계정을 이용한 최소 권한 접근통제</li>
+      <li>관리자·분석가·일반 이용자 역할과 권한 분리</li>
+      <li>비공개 사진 저장소와 제한된 유효기간의 다운로드 URL 사용</li>
+      <li>파일 형식·크기·저장경로 검증</li>
+      <li>사진 업로드 과정에서 서비스 제공에 불필요한 위치정보 등 메타데이터를 저장하지 않도록 처리</li>
+      <li>목적별 일방향 변환값과 변환키의 분리·접근통제</li>
+      <li>로그 내 인증·회원 식별정보의 마스킹과 접근권한 제한</li>
+      <li>요청 추적, 레이트리밋 및 부정 이용 탐지</li>
+      <li>개인정보 취급자 최소화, 권한 검토 및 보안 교육</li>
+      <li>수탁자 관리·감독과 개인정보 침해사고 대응 절차 운영</li>
+      <li>주 1회 백업 및 최대 1년 이내의 순차 삭제</li>
+    </ul>
+  </section>
+
+  <section id="ko-15" aria-labelledby="ko-15-heading">
+    <h2 id="ko-15-heading"><span class="n">15.</span> 개인정보 보호책임자 및 고충처리</h2>
+    <h3>개인정보 보호책임자</h3>
+    <ul>
+      <li>성명: 정영훈</li>
+      <li>소속·직책: 루트커널 대표</li>
+      <li>이메일: <a href="mailto:contact@rootkernel.xyz">contact@rootkernel.xyz</a></li>
+      <li>전화번호: 010-2516-1729</li>
+      <li>주소: 서울특별시 구로구 오류로 36-25, 서울50플러스재단 1층 공유오피스 힘나</li>
+    </ul>
+    <p>개인정보 처리에 관한 문의, 불만, 피해구제 또는 권리행사는 위 연락처로 접수할 수 있습니다.</p>
+    <p>개인정보 침해에 대한 상담 또는 피해구제가 필요한 경우 다음 기관에 문의할 수 있습니다.</p>
+    <ul>
+      <li>개인정보침해신고센터: <a href="https://privacy.kisa.or.kr">https://privacy.kisa.or.kr</a>, 국번 없이 118</li>
+      <li>개인정보분쟁조정위원회: <a href="https://www.kopico.go.kr">https://www.kopico.go.kr</a>, 1833-6972</li>
+      <li>대검찰청: <a href="https://www.spo.go.kr">https://www.spo.go.kr</a>, 국번 없이 1301</li>
+      <li>경찰청 사이버범죄 신고시스템: <a href="https://ecrm.police.go.kr">https://ecrm.police.go.kr</a>, 국번 없이 182</li>
+    </ul>
+  </section>
+
+  <section id="ko-16" aria-labelledby="ko-16-heading">
+    <h2 id="ko-16-heading"><span class="n">16.</span> 개인정보 처리방침의 변경</h2>
+    <p>회사가 개인정보 처리방침을 변경하는 경우 시행일 전에 앱 내 법적 문서 화면 또는 공개된 개인정보 처리방침 페이지를 통해 변경 내용과 시행일을 알립니다. 이용자의 권리에 중대한 영향을 미치는 변경은 관계 법령에서 정한 방법과 기간에 따라 별도로 알립니다.</p>
+    <ul>
+      <li>공고일: 2026년 12월 1일</li>
+      <li>시행일: 2026년 12월 1일</li>
+      <li>이전 개인정보 처리방침: 해당 없음</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>루트커널 · 대표 정영훈</p>
+    <p>사업자등록번호 838-78-00573 · 통신판매업 신고번호 제 2026-서울구로-1241 호</p>
+    <p><a href="/">rootkernel.xyz</a></p>
+  </footer>
+</article>
+
+<article id="en" lang="en">
+  <header>
+    <div class="bar">
+      <a class="brand" href="/en/">Root Kernel</a>
+      <nav class="lang" aria-label="Language"><a href="#ko" lang="ko">한국어</a><a href="#en" aria-current="true">English</a></nav>
+    </div>
+    <h1>Sudal Privacy Policy</h1>
+    <dl class="meta">
+      <div><dt>Personal information controller</dt><dd>Root Kernel (루트커널)</dd></div>
+      <div><dt>Representative</dt><dd>Yeonghun Jeong</dd></div>
+      <div><dt>Service</dt><dd>Sudal</dd></div>
+      <div><dt>Public URL</dt><dd><a href="https://rootkernel.xyz/sudal/privacy/">https://rootkernel.xyz/sudal/privacy/</a></dd></div>
+      <div><dt>Version</dt><dd><code>sudal-privacy-2026-12-01</code></dd></div>
+      <div><dt>Publication date</dt><dd><time datetime="2026-12-01T00:00:00+09:00">December 1, 2026</time></dd></div>
+      <div><dt>Effective date</dt><dd><time datetime="2026-12-01T00:00:00+09:00">December 1, 2026</time></dd></div>
+    </dl>
+  </header>
+
+  <p class="notice">In the event of any discrepancy or conflict in interpretation between the Korean and English versions, the Korean version shall prevail.</p>
+  <p>Root Kernel (the “Company”) values Users’ personal information when providing Sudal (the “Service”). The Company establishes and publishes this Privacy Policy to comply with the Personal Information Protection Act and other applicable laws.</p>
+
+  <aside class="summary" aria-labelledby="en-summary">
+    <h2 id="en-summary">Key points</h2>
+    <ul>
+      <li>The Service is open to persons <strong>aged 14 or older</strong>. At initial registration, the Company asks Users to confirm that they are at least 14. Entering a year of birth is optional.</li>
+      <li>At initial registration, Users must confirm that they are at least 14, agree to the Terms of Service, and acknowledge the Privacy Policy. Consent to international transfers for FCM and for Crashlytics, and consent to product analytics and feature experiments, are optional. Users can access the Service’s core features without giving these consents.</li>
+      <li>The Service <strong>does not use device GPS, location permissions, or location coordinates</strong>. Users select a province or metropolitan-level division and a city, county, or district in the Republic of Korea. The Service stores only the selected administrative area’s code and name.</li>
+      <li>The Company immediately accepts account closure requests, stops access to the Service, and begins deleting direct identifiers. Shared records use the label <code>Former user</code>. Users who close their accounts in the ordinary course may register a new account after 24 hours have passed from the request and the cleanup is complete. The new account is not linked to the previous account.</li>
+      <li>Payment and refund records are kept separately from ordinary membership information for the periods prescribed by applicable law.</li>
+      <li>Information used to prevent evasion of a use restriction may be kept separately until the restriction ends, for <strong>up to 3 years</strong>.</li>
+    </ul>
+  </aside>
+
+  <section id="en-1" aria-labelledby="en-1-heading">
+    <h2 id="en-1-heading"><span class="n">1.</span> Purposes of processing personal information</h2>
+    <p>The Company processes personal information to the extent necessary for the following purposes.</p>
+    <ol>
+      <li>Registering members, confirming age, signing in, and managing accounts</li>
+      <li>Providing profile features, such as nicknames and profile images</li>
+      <li>Providing friend relationships, online or offline status, and invitations</li>
+      <li>Providing quizzes, saving and editing answers, and providing quiz set history</li>
+      <li>Creating, joining, running, and closing Spaces and synchronizing participant status</li>
+      <li>Providing comparison results, shared photos, and shared notes to participants</li>
+      <li>Receiving and reviewing quiz proposals from Users and communicating the outcome</li>
+      <li>Managing Pearl balances, grants, spending, reservations, purchases, ordinary refunds and refunds handled separately after account closure, and transaction history</li>
+      <li>Providing push notifications, managing notification settings, and providing important in-app notices</li>
+      <li>Handling customer inquiries, privacy rights requests, reports and appeals concerning infringements of rights in shared records, payments, refunds, and disputes</li>
+      <li>Preventing misuse, enforcing use restrictions, and ensuring security and Service stability</li>
+      <li>Analyzing user behavior and running feature experiments with optional consent, compiling anonymous web usage statistics for nonmembers, analyzing errors, and improving Service quality</li>
+    </ol>
+    <p>The Company does not use personal information for purposes other than those above. If a purpose changes, the Company follows the notice or consent procedures required by applicable law.</p>
+  </section>
+
+  <section id="en-2" aria-labelledby="en-2-heading">
+    <h2 id="en-2-heading"><span class="n">2.</span> Categories of personal information processed</h2>
+    <h3 id="en-2.1">2.1 Registration and use of the Service</h3>
+    <div class="table-wrap" role="region" aria-label="Table · 2. Categories of personal information processed" tabindex="0">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Category</th>
+            <th scope="col">Information processed</th>
+            <th scope="col">Required or optional</th>
+            <th scope="col">Purpose</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Registration and authentication</td>
+            <td>Firebase UID, sign-in provider (Google, Apple, Kakao, Naver, Facebook), account identifiers for each provider, authentication tokens, email address, name, and profile image supplied by the sign-in provider if available, internal member ID, registration date, most recent sign-in time, and account status and role</td>
+            <td>Required</td>
+            <td>Member identification, sign-in, and account management</td>
+          </tr>
+          <tr>
+            <td>Age confirmation</td>
+            <td>Internal member ID or separately retained subject of the confirmation after account closure, result of confirmation of age 14 or older, confirmation time, applicable wording and version, and app version</td>
+            <td>Required</td>
+            <td>Confirming eligibility and protecting children’s personal information</td>
+          </tr>
+          <tr>
+            <td>Agreement to Terms of Service</td>
+            <td>Internal member ID or separately retained subject of the confirmation after account closure, terms version, time of agreement, and app version</td>
+            <td>Required</td>
+            <td>Confirming formation or amendment of the service agreement and handling disputes</td>
+          </tr>
+          <tr>
+            <td>Privacy Policy notice and acknowledgment</td>
+            <td>Internal member ID or separately retained subject of the confirmation after account closure, Privacy Policy version, time of acknowledgment, and app version</td>
+            <td>Required</td>
+            <td>Notifying Users of personal information processing, confirming acknowledgment, and handling disputes</td>
+          </tr>
+          <tr>
+            <td>Consent to international transfers for FCM</td>
+            <td>Internal member ID or separately retained subject of the confirmation after account closure, consent or withdrawal status and time, applicable wording and version, and app version</td>
+            <td>Optional</td>
+            <td>Confirming consent to international transfers of personal information for push notifications and the current setting</td>
+          </tr>
+          <tr>
+            <td>Consent to international transfers for Crashlytics</td>
+            <td>Internal member ID or separately retained subject of the confirmation after account closure, consent or withdrawal status and time, applicable wording and version, and app version</td>
+            <td>Optional</td>
+            <td>Confirming consent to international transfers of personal information for error analysis and the current setting</td>
+          </tr>
+          <tr>
+            <td>Consent to product analytics and feature experiments</td>
+            <td>Internal member ID or separately retained subject of the confirmation after account closure, consent or withdrawal status and time, applicable wording and version, and app and web versions</td>
+            <td>Optional</td>
+            <td>Confirming optional consent for user behavior analysis and feature experiments and the current setting</td>
+          </tr>
+          <tr>
+            <td>Other separate consent and withdrawal records</td>
+            <td>Consent where separate consent is required, such as consent to collect optional information, the version of each consent text, times of consent or withdrawal, and app and web versions</td>
+            <td>Required where applicable</td>
+            <td>Confirming what was consented to, processing withdrawals, and handling disputes</td>
+          </tr>
+          <tr>
+            <td>Sign-in confirmation snapshot</td>
+            <td>Confirmation status for age 14 or older, Terms of Service, and Privacy Policy, applicable wording and document versions, and sign-in attempt identifier</td>
+            <td>Required</td>
+            <td>Combining external authentication results with the required confirmations for the current sign-in attempt</td>
+          </tr>
+          <tr>
+            <td>Basic profile</td>
+            <td>Nickname, profile image, language and country or region settings, and profile ID</td>
+            <td>Required or set by default</td>
+            <td>Displaying profiles and configuring preferences within the Service</td>
+          </tr>
+          <tr>
+            <td>Optional profile</td>
+            <td>Gender, year of birth, and code and name of the administrative area of residence in the Republic of Korea</td>
+            <td>Optional</td>
+            <td>Completing profiles, improving the Service and compiling statistics, and granting Pearl rewards for profile entries</td>
+          </tr>
+          <tr>
+            <td>Friends and presence</td>
+            <td>The User’s and the other party’s profile IDs, friend relationship, creation and deletion times, most recent comparison time, connected and background status, and last active time</td>
+            <td>Required when the feature is used</td>
+            <td>Friend lists, browsing past comparisons, displaying online or offline status, and invitations</td>
+          </tr>
+          <tr>
+            <td>Quizzes</td>
+            <td>Profile ID, quiz and quiz set IDs, selected answers, and submission, modification, and completion times</td>
+            <td>Required when the feature is used</td>
+            <td>Answering quizzes, managing answers, and comparisons</td>
+          </tr>
+          <tr>
+            <td>Space</td>
+            <td>Member and profile IDs, Space ID, role, invitation, participation, readiness and departure status, entry and activity times, progress status, and records relating to entry codes</td>
+            <td>Required when the feature is used</td>
+            <td>Creating, joining, running, and closing Spaces and synchronizing status</td>
+          </tr>
+          <tr>
+            <td>Comparison results</td>
+            <td>Participant profiles, display names and avatars at the time of comparison, answer snapshots, results such as match rates, comparison time, and favorites</td>
+            <td>Required when the feature is used</td>
+            <td>Providing comparison results and history to participants</td>
+          </tr>
+          <tr>
+            <td>Shared notes</td>
+            <td>Author’s member and profile IDs, Space ID, note content, and creation and modification times</td>
+            <td>Optional</td>
+            <td>Providing a record that participants in the comparison can view together</td>
+          </tr>
+          <tr>
+            <td>Shared photos</td>
+            <td>Uploader’s member ID, Space ID, photo files, file format, size, storage path, and version, and upload and modification times</td>
+            <td>Optional</td>
+            <td>Providing photo records that participants in the comparison can view together</td>
+          </tr>
+          <tr>
+            <td>Quiz proposals</td>
+            <td>Member ID, title, body, question, answer choices, review status, and submission, modification, cancellation, and processing times</td>
+            <td>Optional</td>
+            <td>Receiving and reviewing quiz proposals and communicating the results</td>
+          </tr>
+          <tr>
+            <td>Notifications</td>
+            <td>Member ID, app installation ID, FCM token, operating system, app version, notification settings, last check time, and delivery and error information</td>
+            <td>Optional</td>
+            <td>Providing push notifications and managing device tokens</td>
+          </tr>
+          <tr>
+            <td>Important in-app notices</td>
+            <td>Member ID, notice type (transactions and refunds, use restrictions, changes to terms or policies, or Service termination), limited parameters, and sent, read, and dismissed times (excluding free-form input and raw transaction or payment identifiers)</td>
+            <td>Required when the feature is used</td>
+            <td>Delivering important notices regardless of push consent and synchronizing read status across devices</td>
+          </tr>
+          <tr>
+            <td>Error diagnostics</td>
+            <td>App installation ID, Crashlytics installation identifier, device and app information, crash and error information, and stack traces</td>
+            <td>Optional</td>
+            <td>Diagnosing issues and improving app stability</td>
+          </tr>
+          <tr>
+            <td>User behavior and feature experiments</td>
+            <td>Internal member ID, limited allowlisted screen and interaction events, event time, platform and app and web versions, experiment identifier, assigned variant, and assignment and exposure times (excluding free-form input, original quiz answers, original photos and notes, raw payment data, and advertising identifiers)</td>
+            <td>Optional</td>
+            <td>Analyzing usability and product metrics and running and evaluating feature experiments (A/B tests)</td>
+          </tr>
+          <tr>
+            <td>Pearl</td>
+            <td>Member ID, paid and free Pearl balances, quantity, actual unit price, and remaining quantity per purchase, allocation of reservations, spending, recovery, and refunds per payment, and transaction descriptions, references, and times</td>
+            <td>Required when the feature is used</td>
+            <td>Granting, spending, and settling Pearl and calculating ordinary refunds and refunds handled separately after account closure</td>
+          </tr>
+          <tr>
+            <td>Payments and refunds</td>
+            <td>Member ID, product ID, order and transaction IDs, payment provider, purchase tokens and receipts, one-way transformed values for transaction lookup, amount, currency, tax, and status, and times and reasons for refund requests, approvals, denials, partial refunds, cancellations, and recoveries</td>
+            <td>Required for payments</td>
+            <td>Verifying payments, granting and reclaiming Pearl, handling ordinary refunds and refunds separately after account closure, providing transaction history, and handling disputes</td>
+          </tr>
+          <tr>
+            <td>Customer support and exercise of rights</td>
+            <td>Information for replying, such as the requester’s name, email, and phone number if supplied, the inquiry, identity verification material, supporting evidence such as order numbers and receipts, and details and times of responses and actions</td>
+            <td>Required where applicable</td>
+            <td>Handling inquiries and privacy rights requests, providing transaction history after account closure, and handling disputes</td>
+          </tr>
+          <tr>
+            <td>Reports, actions, and appeals concerning infringements of rights in shared records</td>
+            <td>ID of the shared record in question, member IDs of the reporting and reported parties, report type (privacy, portrait rights, copyright), limited reason codes, visibility status (normally visible, temporarily blocked, masked, access-restricted, or deleted), handler and time, and appeals and their outcomes (excluding copies of original photos and notes)</td>
+            <td>Required where applicable</td>
+            <td>Receiving reports of infringements in shared photos or notes, enforcing visibility measures, handling appeals, and addressing disputes</td>
+          </tr>
+          <tr>
+            <td>Use restrictions</td>
+            <td>Member ID, account status, violation details, reason for, duration of, and date of final determination of the restriction, and records of appeals and their handling</td>
+            <td>Required where applicable</td>
+            <td>Preventing misuse and enforcing use restrictions</td>
+          </tr>
+          <tr>
+            <td>Information to prevent re-registration</td>
+            <td>One-way transformed sign-in provider identifier, provider type, reason for and start and end dates of the use restriction, and transformation key version</td>
+            <td>Required where applicable</td>
+            <td>Preventing evasion of use restrictions after account closure</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Users can use the Service’s core features without completing the optional profile. Pearl rewards conditional on supplying optional profile information may not be granted in that case.</p>
+    <p>The Company selects official quizzes. It does not offer questions that directly collect sensitive information such as political views, religion or beliefs, health, or sex life. If the Company offers such questions in the future, it will establish a separate consent procedure and amend this Policy. User-submitted quizzes are made available to other Users only if the Company adopts them after internal review.</p>
+    <p>The Company does not directly collect or store resident registration numbers, full payment card numbers, or account passwords. During payment, the app marketplace processes that information under its own privacy policy. The Company receives information needed to verify the transaction, such as an order number, receipt, or purchase token.</p>
+    <p>Firebase Authentication may process authentication information such as email addresses. As a general rule, the Company does not store email addresses as basic profile information in its ordinary Service database.</p>
+    <p>For new registrations in the mobile app, Users complete three required steps before Firebase authentication: confirming that they are at least 14, agreeing to the Terms of Service, and acknowledging the Privacy Policy. After authentication, the app shows the current status stored in the account for the three optional consents (international transfer for FCM, international transfer for Crashlytics, and product analytics and feature experiments). If an unregistered account is identified during sign-in for existing members, the Service is unavailable and the Company directs the User to register under Section 7. Members who complete registration in the app can sign in to use the web Service. In web settings they can check the current status of the optional <code>Product Analytics &amp; Feature Experiment</code> consent and independently give or withdraw it. Users can proceed with the Service after skipping or declining all optional consents. The app temporarily stores the required confirmations and versions only while external authentication is being completed and deletes them upon successful authentication, cancellation, failure, or sign-out.</p>
+    <p>The Company records the confirmation time and version anew on its server for each authenticated account only on initial registration or when a User completes a new confirmation after the applicable Terms of Service or Privacy Policy version changes. Signing in again on the same version alone does not create duplicate history. Users can independently change or withdraw the optional FCM and Crashlytics international transfer consents during app sign-in or on the app settings screen. Users can independently change or withdraw the optional product analytics and feature experiment consent during app sign-in or in app or web settings. When the consent choice or applicable consent text version changes, the Company records the time of consent or withdrawal and the applicable wording version.</p>
+    <h3 id="en-2.2">2.2 Information generated or collected automatically</h3>
+    <p>The following information may be generated or collected automatically during use of the Service.</p>
+    <ul>
+      <li>IP address, User-Agent, access time, and request path</li>
+      <li>Request ID, trace ID, response status, processing time, and error code</li>
+      <li>App installation identifier, device operating system and model, app version, and language and region settings</li>
+      <li>Crash, abnormal termination, and error information, stack traces, and the state of the app and device when an error occurred</li>
+      <li>Request frequency, results of rate limiting, and identifiers for preventing misuse</li>
+    </ul>
+    <p>This information is processed for Service security, incident response, prevention of misuse, usage statistics, and quality improvement. The Company does not intentionally include nicknames, free-text notes, original shared photos, or original quiz answers in analytics or error information.</p>
+    <p>During visits to the web Service by nonmembers, the Company may collect anonymously only a nonpersistent random session identifier kept in the browser’s <code>sessionStorage</code> and limited screen and interaction events from a reduced allowlist to measure Service quality and understand acquisition flows. These anonymous records do not store raw IP addresses or sign-in account identifiers. IP addresses are processed temporarily only for rate limiting and prevention of misuse. Even if a User later signs in, the Company does not retroactively link (stitch) those records to a member account or run feature experiments on nonmembers.</p>
+    <h3 id="en-2.3">2.3 Information displayed to other Users</h3>
+    <p>Depending on the feature, the following information may be displayed to the specified recipients.</p>
+    <ul>
+      <li>Other Users or friends: nickname, profile image, and online or offline status</li>
+      <li>Participants in the same Space: nickname, profile image, role and participation status, quiz answers, and comparison results</li>
+      <li>Participants in the same comparison: shared notes and shared photos</li>
+    </ul>
+    <p>The Service does not show the physical location or location coordinates of a comparison session to other Users and does not collect or store them.</p>
+    <p>If a shared photo or note contains information that can identify a User or third party, the Company may review a deletion request or report of infringement and delete or mask the information or restrict access to the extent necessary.</p>
+  </section>
+
+  <section id="en-3" aria-labelledby="en-3-heading">
+    <h2 id="en-3-heading"><span class="n">3.</span> How personal information is collected</h2>
+    <p>The Company processes personal information through the following means.</p>
+    <ul>
+      <li>Information the User directly enters, selects, or uploads in the app</li>
+      <li>Authentication through Firebase Authentication and the User’s chosen sign-in provider (Google, Apple, Kakao, Naver, Facebook)</li>
+      <li>Information generated automatically by the server and app during use of the Service</li>
+      <li>The User’s selection of their administrative area of residence from a list of provinces or metropolitan-level divisions and cities, counties, or districts in the Republic of Korea</li>
+      <li>Processing of notification and error information through the Firebase Cloud Messaging and Firebase Crashlytics SDKs</li>
+      <li>Receipt of purchase verification, payment, cancellation, and refund information from the Apple App Store and Google Play</li>
+      <li>Receipt of material submitted by Users in connection with customer support or the exercise of privacy rights</li>
+    </ul>
+  </section>
+
+  <section id="en-4" aria-labelledby="en-4-heading">
+    <h2 id="en-4-heading"><span class="n">4.</span> Legal bases for processing personal information</h2>
+    <div class="table-wrap" role="region" aria-label="Table · 4. Legal bases for processing personal information" tabindex="0">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Processing activity</th>
+            <th scope="col">Principal basis</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Registration and authentication, age confirmation, profiles, friends, quizzes, Space, comparisons, and Pearl</td>
+            <td>Processing necessary to enter into and perform the service agreement with the User</td>
+          </tr>
+          <tr>
+            <td>Optional profile</td>
+            <td>Processing based on the User’s choice or consent</td>
+          </tr>
+          <tr>
+            <td>Payment, refund, transaction, and consumer dispute records</td>
+            <td>Performance of the agreement and obligations under laws relating to electronic commerce</td>
+          </tr>
+          <tr>
+            <td>Access logs, security, misuse, and use restrictions</td>
+            <td>The Company’s legitimate interest in protecting the Service and Users and enforcing the Terms of Service</td>
+          </tr>
+          <tr>
+            <td>International transfer for Firebase Cloud Messaging</td>
+            <td>Separate consent to international transfers of personal information, given at the User’s option and revocable at any time</td>
+          </tr>
+          <tr>
+            <td>International transfer for Firebase Crashlytics</td>
+            <td>Separate consent to international transfers of personal information, given at the User’s option and revocable at any time</td>
+          </tr>
+          <tr>
+            <td>Product analytics and feature experiments</td>
+            <td>Separate consent, given at the User’s option and revocable at any time. The control variant is provided consistently after refusal or withdrawal.</td>
+          </tr>
+          <tr>
+            <td>Anonymous web usage statistics for nonmembers</td>
+            <td>Improving Service quality and compiling statistics using nonpersistent random sessions that do not identify individuals, based on legitimate interests and within the limits permitted by applicable law</td>
+          </tr>
+          <tr>
+            <td>Important in-app notices and reports and appeals concerning infringements of rights in shared records</td>
+            <td>Performance of the service agreement, protection of others’ rights, and compliance with legal obligations</td>
+          </tr>
+          <tr>
+            <td>Limited retention of shared records</td>
+            <td>Performance of the agreement to provide shared record features to participants who have not closed their accounts. A use restriction alone does not cause deletion of past records. Direct identifiers of departing members are deleted or replaced.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Where the Company relies on consent, Users may refuse or withdraw it. If the information is necessary to provide a particular feature, access to that feature may be limited.</p>
+    <h3 id="en-4.1">4.1 Changes to the Terms of Service and Privacy Policy</h3>
+    <p>When the Company changes the Terms of Service or Privacy Policy, it gives advance notice of the changes and effective date. For changes that do not materially affect Users’ rights or obligations or the processing of personal information, such as editorial changes or updated contact details, Users can continue to use the Service after notice.</p>
+    <p>For material or unfavorable changes to the Terms of Service that reduce Users’ rights, expand their obligations, or have a similar effect, the Company may request separate consent depending on applicable law and the outcome of legal review. For Privacy Policy changes, the Company generally gives notice of the changes and may request separate acknowledgment where important processing changes need to be acknowledged. For new processing that requires separate consent, such as new collection or use of personal information, disclosure to third parties, or international transfer, the Company obtains consent for that processing separately. Acknowledging the Privacy Policy does not substitute for that consent.</p>
+    <p>When the Company requests renewed consent or acknowledgment, access to protected Service features may be restricted until the User completes the request. Changes that require notice alone do not prevent sign-in. The Company adds the revised version and the time of the User’s consent or acknowledgment as a new record and does not overwrite previous records with the new version.</p>
+  </section>
+
+  <section id="en-5" aria-labelledby="en-5-heading">
+    <h2 id="en-5-heading"><span class="n">5.</span> Processing and retention periods</h2>
+    <p>As a general rule, the Company destroys personal information without delay once the purpose of processing is achieved or the member closes their account. Information needed to provide shared records, enforce use restrictions, or comply with applicable law is retained on a limited basis for the periods below.</p>
+    <div class="table-wrap" role="region" aria-label="Table · 5. Processing and retention periods" tabindex="0">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Information category</th>
+            <th scope="col">Retention period</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Firebase authentication account</td>
+            <td>On account closure, the Company requests deletion of the account and verifies the result within 24 hours. Google deletes the information in sequence from live and backup systems within 180 days of the deletion request.</td>
+          </tr>
+          <tr>
+            <td>Sudal membership information, basic and optional profiles, friends, and individual quiz answers</td>
+            <td>Until account closure or deletion of that information</td>
+          </tr>
+          <tr>
+            <td>FCM token and Firebase installation ID</td>
+            <td>The Company requests deletion upon sign-out, withdrawal of consent, revocation of device notification permission, deletion of the token or installation ID, or account closure. Google deletes the information in sequence from live and backup systems within 180 days of the deletion request.</td>
+          </tr>
+          <tr>
+            <td>Authentication identifiers used to prevent re-registration after ordinary account closure</td>
+            <td>24 hours from receipt of the account closure request. If account cleanup is incomplete, only the minimum information needed to complete it and handle failures is retained separately.</td>
+          </tr>
+          <tr>
+            <td>Age confirmation, agreement to the Terms of Service, and acknowledgment of the Privacy Policy</td>
+            <td>3 years after account closure. The records are not linked to a new account.</td>
+          </tr>
+          <tr>
+            <td>Separate consent and withdrawal history</td>
+            <td>3 years after account closure. Consent and transaction evidence directly related to payments is retained for 5 years.</td>
+          </tr>
+          <tr>
+            <td>Sign-in confirmation snapshot</td>
+            <td>Until external authentication succeeds, is canceled, or fails, or until sign-out</td>
+          </tr>
+          <tr>
+            <td>Label for a departed member in shared records</td>
+            <td>For the retention period of the shared record. The label is not linked to original credentials or a new account created on re-registration.</td>
+          </tr>
+          <tr>
+            <td>Code and name of the administrative area of residence in the Republic of Korea</td>
+            <td>Until the User changes or deletes it or closes their account</td>
+          </tr>
+          <tr>
+            <td>Comparison results</td>
+            <td>While at least one participant has not closed their account. When all participants have closed their accounts, the results are no longer displayed in the Service and direct identifiers are deleted. Only statistics that cannot identify individuals may remain.</td>
+          </tr>
+          <tr>
+            <td>Shared photos and notes</td>
+            <td>While at least one participant has not closed their account. They are deleted without delay when all participants have closed their accounts. A time-limited use restriction alone does not cause deletion.</td>
+          </tr>
+          <tr>
+            <td>Quiz proposals</td>
+            <td>Until the User cancels the proposal or 1 year after review ends. If officially adopted, the period in the separate agreement or consent applies.</td>
+          </tr>
+          <tr>
+            <td>Customer support and general inquiries</td>
+            <td>3 years after processing is complete</td>
+          </tr>
+          <tr>
+            <td>Ordinary application, access, and security logs</td>
+            <td>Up to 1 year from creation</td>
+          </tr>
+          <tr>
+            <td>Administrator access logs for personal information processing systems</td>
+            <td>Generally 1 year, or 2 years where a 2-year retention obligation applies under applicable law</td>
+          </tr>
+          <tr>
+            <td>Mandatory audit logs in the Google Cloud <code>_Required</code> log bucket</td>
+            <td>400 days</td>
+          </tr>
+          <tr>
+            <td>Firebase Crashlytics error information</td>
+            <td>90 days</td>
+          </tr>
+          <tr>
+            <td>Raw user behavior events and experiment assignments and exposures</td>
+            <td>Up to 90 days from creation. On withdrawal of consent or account closure, new collection and exposure recording stop immediately and the records are deleted within 24 hours.</td>
+          </tr>
+          <tr>
+            <td>Irreversible aggregate statistics with no relinking key and one derived statistic on account closure that is not linked to the original account</td>
+            <td>Up to 24 months from creation</td>
+          </tr>
+          <tr>
+            <td>Anonymous nonmember web usage statistics and nonpersistent session records</td>
+            <td>Destroyed after up to 30 days from creation. Retroactive linking to sign-in accounts is prohibited.</td>
+          </tr>
+          <tr>
+            <td>Important in-app notices</td>
+            <td>The longer of 1 year after delivery and the period the notice remains in effect, up to 3 years. Deleted during the 24-hour cleanup on account closure. Underlying legal evidence (payments, 5 years; use restrictions, up to 3 years; policy consent, 3 years) is kept in separate ledgers.</td>
+          </tr>
+          <tr>
+            <td>Reports, actions, and appeals concerning infringements of rights in shared records</td>
+            <td>Kept separately from ordinary membership information for 3 years after processing is complete or the final appeal is closed. On account closure, these records are separated from the ordinary account and must not be relinked.</td>
+          </tr>
+          <tr>
+            <td>Database and file backups managed by the Company</td>
+            <td>Created once a week and deleted in sequence within 1 year of creation. Used only for disaster recovery.</td>
+          </tr>
+          <tr>
+            <td>Information to prevent evasion of use restrictions</td>
+            <td>Until the restriction ends, for up to 3 years</td>
+          </tr>
+          <tr>
+            <td>Records relating to contracts or withdrawals from purchases</td>
+            <td>5 years</td>
+          </tr>
+          <tr>
+            <td>Records of payments and supply of goods or similar items</td>
+            <td>5 years</td>
+          </tr>
+          <tr>
+            <td>Records of handling consumer complaints or disputes</td>
+            <td>3 years</td>
+          </tr>
+          <tr>
+            <td>Records of labeling and advertising</td>
+            <td>6 months</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Information retained under applicable law is kept logically or physically separate from ordinary membership information and used only for the prescribed purposes.</p>
+  </section>
+
+  <section id="en-6" aria-labelledby="en-6-heading">
+    <h2 id="en-6-heading"><span class="n">6.</span> Processing personal information on account closure and re-registration</h2>
+    <h3 id="en-6.1">6.1 Ordinary account closure</h3>
+    <p>When a member requests account closure, the Company takes the following steps.</p>
+    <ol>
+      <li>Immediately accepts the request, stops access to the Service, and records the time processing began.</li>
+      <li>Checks current paid and free Pearl, spending, reservation, and refund status by purchase, and unconfirmed Life Jacket reservations.</li>
+      <li>Releases unconfirmed reservations the member paid for and returns Pearl that other Users reserved for the member’s Life Jacket slot to the Users who originally paid.</li>
+      <li>Moves unused paid value and pending refunds to refund records separate from ordinary membership information and continues processing under the Apple App Store or Google Play procedures.</li>
+      <li>Keeps payment, refund, and dispute records separately from ordinary membership information for the statutory retention periods and uses them only to process refunds and meet legal obligations.</li>
+      <li>Deletes Sudal credentials, nicknames, profile images, optional profiles, friend relationships, individual quiz answers, notification tokens, important in-app notices, and account-linked raw behavior, experiment assignment, and exposure records. The Company also deletes original and derived profile image files and related metadata unnecessary to provide the Service. One derived statistic on account closure with no relinking key may be retained for up to 24 months under Section 5 and is not linked to the old or new account. Records of reports, measures, and appeals concerning infringements of rights in shared records are kept separately from ordinary membership information under Section 5.</li>
+      <li>Free Pearl lapses.</li>
+      <li>Removes direct identifiers such as the departing member’s nickname and profile image from shared comparison results, photos, and notes and replaces them with the label <code>Former user</code>.</li>
+      <li>Deletes the Firebase Authentication account once the cleanup above is complete.</li>
+      <li>Deletes information from backups in sequence within the backup retention period in Section 5 and uses it only for recovery.</li>
+    </ol>
+    <p>Within 24 hours of receiving the account closure request, the Company completes the personal information cleanup above and verifies whether the Firebase Authentication account deletion command succeeded. Deletion in sequence from Google-managed live and backup systems may take up to 180 days after the deletion request. A member who closes their account in the ordinary course may register again using the same sign-in provider account after at least 24 hours have passed since the request and all personal information cleanup is complete. A member cannot re-register before 24 hours even if cleanup finishes early. The Company generally retains for 24 hours the minimum authentication identifiers needed to enforce the re-registration restriction and carry out deletion. If deletion cannot be completed within 24 hours, the Company retains separately only the minimum information needed to complete it and handle failures. On re-registration, a new Firebase authentication account and Sudal member ID may be issued. The old account’s comparison history, friendships, quiz answers, profile, and Pearl are not linked to the new account or restored. A member can re-register even if a refund for the old account is pending, as long as 24 hours have passed and cleanup is complete. The refund is not linked to the new account or new Pearl Wallet.</p>
+    <h3 id="en-6.2">6.2 Ordinary refunds and payment provider processing</h3>
+    <p>Ordinary refunds and refunds that continue after account closure are based on the same records of spending, reservations, and refunds for each purchase. Pearl held in an unconfirmed Life Jacket reservation may be refunded after the reservation is properly canceled and the Pearl is returned. The Company does not release another participant’s active comparison reservation at its discretion solely for an ordinary refund.</p>
+    <p>When the Apple App Store or Google Play determines a partial refund, full refund, denial, or cancellation, the Company verifies the outcome and reflects it in Pearl recovery and transaction records. If the payment provider refunds less than the amount calculated by the Company or denies the refund, the Company keeps the refund status and records needed to handle disputes separately. If the payment provider issues a full refund or processes a chargeback, the Company records that result in the transaction records. The Terms of Service or a separate refund policy governs the amount that may be refunded and how it is calculated.</p>
+    <h3 id="en-6.3">6.3 Handling shared records</h3>
+    <p>Comparison results, shared photos, and shared notes are created and used jointly by multiple participants who share the costs. If one participant closes their account while others remain, the Company may retain the records on a limited basis after deleting or replacing that participant’s direct identifiers.</p>
+    <p>A time-limited use restriction (BANNED) is not a reason to delete past comparison sessions, shared photos, or shared notes. Access to the Service is restricted during the restriction, but the records remain, and a participant can use them again after the restriction ends. If a participant subject to a use restriction closes their account, only that participant’s direct identifiers are replaced with <code>Former user</code>.</p>
+    <p>If all participants in a comparison close their accounts, the Company deletes shared photos and notes without delay. It stops displaying the comparison results in the Service and removes direct identifiers. It may retain the results in a form that cannot identify individuals only where needed for Service statistics.</p>
+    <p>Regardless of account closure, if the Company receives a request to delete personal information from a photo or note or a report of an infringement of portrait or other rights, the Company may delete or mask the information or restrict access after considering other participants’ rights and applicable law.</p>
+    <h3 id="en-6.4">6.4 Providing payment history after account closure</h3>
+    <p>The Company keeps payment and refund records of former members separately from ordinary membership information. Transaction records may include order numbers, payment dates, products, quantities, amounts, actual unit prices, refund status, and identifiers used to look up transactions.</p>
+    <p>If a former member requests transaction history, the Company uses the necessary information from the materials below to verify the person’s connection to the transaction, then provides the relevant records.</p>
+    <ul>
+      <li>Apple App Store or Google Play order number or purchase receipt</li>
+      <li>Transaction information such as payment date, amount, and product name</li>
+      <li>Authentication through the same sign-in provider or other reasonable evidence of identity</li>
+    </ul>
+    <p>This verification is not used to restore the old account or link the new account to past comparison records.</p>
+    <h3 id="en-6.5">6.5 Account closure during a use restriction</h3>
+    <p>Users under a use restriction may request account closure. To prevent evasion after account closure, the Company may separately retain the one-way transformed sign-in provider identifier, provider type, reason for and duration of the restriction, and appeal records until the restriction ends, for up to 3 years.</p>
+    <p>This information is used only to check for re-registration and enforce the restriction. It is not used for advertising, profiling, or general Service analytics. The Company deletes the information without delay when the retention period expires.</p>
+  </section>
+
+  <section id="en-7" aria-labelledby="en-7-heading">
+    <h2 id="en-7-heading"><span class="n">7.</span> Processing personal information of children under 14</h2>
+    <p>Registration is open to persons aged 14 or older.</p>
+    <ol>
+      <li>At initial registration, the Company asks the User to confirm that they are at least 14 years old.</li>
+      <li>A User found to be under 14 cannot register as a member or use the Service.</li>
+      <li>For new registrations, Firebase authentication does not begin until the User has completed the required confirmations for age 14 or older, Terms of Service, and Privacy Policy. If an unregistered account is identified during sign-in for existing members, the Service is unavailable and the Company directs the User to register. Where necessary, the Company follows the procedure for deleting temporary authentication information.</li>
+      <li>Consent to international transfer for FCM and for Crashlytics, and consent to product analytics and feature experiments, are optional. Users can register and use the Service without giving them.</li>
+      <li>In the exceptional case where authentication succeeds following confirmation but Sudal registration is incomplete, the Service is unavailable and the Company follows the procedure for deleting temporary authentication information.</li>
+      <li>If the Company confirms or reasonably suspects during use that a User is under 14, it restricts use and, while it does not provide a legal representative consent feature, may delete the account’s personal information under applicable law.</li>
+      <li>Year of birth is optional profile information and does not substitute for legal age confirmation. The Service offers only a range of birth years corresponding to persons aged 14 or older.</li>
+    </ol>
+    <p>If the Company allows use by persons under 14 in the future, it will first establish procedures to obtain and verify legal representative consent, and will amend and implement this Policy.</p>
+  </section>
+
+  <section id="en-8" aria-labelledby="en-8-heading">
+    <h2 id="en-8-heading"><span class="n">8.</span> Disclosure of personal information to third parties</h2>
+    <p>As a general rule, the Company does not provide personal information to third parties. It may do so under applicable law only in the following circumstances.</p>
+    <ul>
+      <li>The User has given prior consent.</li>
+      <li>Applicable law specifically provides for disclosure or disclosure is necessary to meet a legal obligation.</li>
+      <li>Applicable law permits disclosure, for example where there is an imminent threat to life or physical safety and consent cannot be obtained.</li>
+    </ul>
+    <p>Section 2.3 governs display of nicknames, profile images, quiz answers, comparison results, shared photos, and shared notes to other participants as part of Service features.</p>
+    <p>When a User signs in through Google, Apple, Kakao, Naver, or Facebook, or pays through the Apple App Store or Google Play, each provider may independently process the authentication or payment service the User selected under its own privacy policy. The Company receives account identifiers, authentication information, order numbers, receipts, purchase tokens, or other information needed to provide the Service from those providers.</p>
+  </section>
+
+  <section id="en-9" aria-labelledby="en-9-heading">
+    <h2 id="en-9-heading"><span class="n">9.</span> Outsourcing of personal information processing</h2>
+    <p>The Company outsources personal information processing as follows to provide the Service.</p>
+    <div class="table-wrap" role="region" aria-label="Table · 9. Outsourcing of personal information processing" tabindex="0">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Processor</th>
+            <th scope="col">Outsourced work</th>
+            <th scope="col">Information processed</th>
+            <th scope="col">Retention and use period</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Google Cloud Korea LLC (and Google LLC and Google Cloud subprocessors)</td>
+            <td>Operation of servers, databases, and file storage, including Cloud Run, Cloud SQL, and Cloud Storage</td>
+            <td>Membership information, quiz, Space and comparison records, photos, Pearl and transaction information, behavior, experiment, notice, and rights infringement records, and logs processed by the Service</td>
+            <td>Until the end of the retention period set by the Company or termination of the outsourcing agreement</td>
+          </tr>
+          <tr>
+            <td>Google LLC (and Google Cloud Korea LLC and Firebase subprocessors)</td>
+            <td>Member authentication through Firebase Authentication</td>
+            <td>Authentication identifiers, authentication tokens, sign-in provider information, and email address, name, and profile image if supplied</td>
+            <td>Until account closure or achievement of the outsourcing purpose</td>
+          </tr>
+          <tr>
+            <td>Google LLC (and Google Cloud Korea LLC and Firebase subprocessors)</td>
+            <td>Push notifications through Firebase Cloud Messaging</td>
+            <td>App installation ID, FCM token, notification content, and delivery and error information</td>
+            <td>Until token deletion, account closure, or achievement of the outsourcing purpose</td>
+          </tr>
+          <tr>
+            <td>Google LLC (and Google Cloud Korea LLC and Firebase subprocessors)</td>
+            <td>Error processing through Firebase Crashlytics</td>
+            <td>App installation and device information, crash and error information, and stack traces</td>
+            <td>The retention periods in Section 5</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p>When entering outsourcing agreements, the Company documents restrictions on processing outside the designated purpose, technical and organizational safeguards, limits on subcontracting, management and supervision, and compensation for damages. The Company manages and supervises its processors.</p>
+    <p>If a processor or the outsourced work changes, the Company discloses the change through this Policy without delay.</p>
+  </section>
+
+  <section id="en-10" aria-labelledby="en-10-heading">
+    <h2 id="en-10-heading"><span class="n">10.</span> International transfers of personal information</h2>
+    <p>The Company transfers personal information abroad or processes it abroad when using Firebase and certain Google services. Its core servers, databases, and file storage use the Google Cloud Seoul region (<code>asia-northeast3</code>) to the extent supported by the service. Firebase Authentication is processed in U.S. data centers. Firebase Cloud Messaging and Crashlytics may be processed on Google’s global infrastructure.</p>
+    <div class="table-wrap" role="region" aria-label="Table · 10. International transfers of personal information" tabindex="0">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Recipient</th>
+            <th scope="col">Contact</th>
+            <th scope="col">Destination</th>
+            <th scope="col">Information transferred</th>
+            <th scope="col">Purpose</th>
+            <th scope="col">Time and method of transfer</th>
+            <th scope="col">Retention and use period</th>
+            <th scope="col">Basis for transfer</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Google LLC</td>
+            <td><a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a> (Korean representative: Google Korea LLC, 152 Teheran-ro, Gangnam-gu, Seoul, +82-2-531-9000)</td>
+            <td>United States</td>
+            <td>Firebase UID, authentication tokens, sign-in provider information, and email address, name, and profile image if supplied</td>
+            <td>Member authentication through Firebase Authentication</td>
+            <td>Encrypted transmission over the network during sign-in or token verification</td>
+            <td>The Company requests deletion upon account closure or achievement of the authentication purpose. Google deletes the information in sequence from live and backup systems within 180 days of the request.</td>
+            <td>Outsourced processing and storage necessary to perform the service agreement</td>
+          </tr>
+          <tr>
+            <td>Google LLC (and Google Cloud and Firebase subprocessors)</td>
+            <td><a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a>, <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></td>
+            <td>Google global processing locations listed below</td>
+            <td>App installation ID, FCM token, device and app information, notification content, and delivery and error information</td>
+            <td>Push notifications</td>
+            <td>Encrypted transmission over the network when FCM is enabled, a notification is sent, or an error occurs after the User gives optional consent</td>
+            <td>Google deletes FCM installation identifiers in sequence from its live and backup systems within 180 days of the deletion request.</td>
+            <td>Separate, optional consent to international transfers of personal information for FCM</td>
+          </tr>
+          <tr>
+            <td>Google LLC (and Google Cloud and Firebase subprocessors)</td>
+            <td><a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a>, <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></td>
+            <td>Google global processing locations listed below</td>
+            <td>App installation ID, Crashlytics installation identifier, device and app information, crash and error information, and stack traces</td>
+            <td>Error analysis</td>
+            <td>Encrypted transmission over the network when Crashlytics is enabled or an error occurs after the User gives optional consent</td>
+            <td>90 days</td>
+            <td>Separate, optional consent to international transfers of personal information for Crashlytics</td>
+          </tr>
+          <tr>
+            <td>Apple Services Pte. Ltd. (and Apple Inc.)</td>
+            <td><a href="https://www.apple.com/kr/legal/privacy/contact/">https://www.apple.com/kr/legal/privacy/contact/</a> (080-330-8877)</td>
+            <td>Singapore, United States, and Apple’s global processing locations</td>
+            <td>Order number, receipt, product, and payment and refund status</td>
+            <td>App Store in-app purchase verification and refunds</td>
+            <td>Encrypted transmission over the network during purchase, verification, or refund</td>
+            <td>Period prescribed by applicable law and Apple policy</td>
+            <td>Performance of the paid service agreement</td>
+          </tr>
+          <tr>
+            <td>Google Asia Pacific Pte. Ltd. (and Google LLC)</td>
+            <td><a href="https://support.google.com/googleplay">https://support.google.com/googleplay</a>, <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a> (080-234-0051)</td>
+            <td>Singapore, United States, and Google’s global processing locations</td>
+            <td>Purchase token, order number, product, and payment and refund status</td>
+            <td>Google Play in-app purchase verification and refunds</td>
+            <td>Encrypted transmission over the network during purchase, verification, or refund</td>
+            <td>Period prescribed by applicable law and Google policy</td>
+            <td>Performance of the paid service agreement</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Where global Firebase services do not offer a service-specific location choice, processing may take place in countries where Google or its agents operate facilities. The possible processing locations identified on July 30, 2026, from official lists of data centers, Cloud regions, and subprocessors are the United States, Canada, Mexico, Brazil, Chile, Argentina, Uruguay, the United Kingdom, Ireland, the Isle of Man, Belgium, the Netherlands, Germany, Austria, France, Spain, Italy, Switzerland, Denmark, Finland, Norway, Sweden, Poland, Romania, Bulgaria, Israel, Qatar, Saudi Arabia, South Africa, India, Japan, the Republic of Korea, Taiwan, Hong Kong, Singapore, Indonesia, Malaysia, Thailand, the Philippines, and Australia. When processing locations or subprocessors change and when publishing or amending this Policy, the Company checks the official lists again against the Firebase and Google Cloud services actually used and updates the table or list of locations.</p>
+    <p>Google’s processing locations and subprocessors can be checked on the following official pages.</p>
+    <ul>
+      <li>Firebase privacy and security: <a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a></li>
+      <li>Google Cloud subprocessors: <a href="https://cloud.google.com/terms/subprocessors">https://cloud.google.com/terms/subprocessors</a></li>
+      <li>Google data center locations: <a href="https://www.google.com/about/datacenters/locations/">https://www.google.com/about/datacenters/locations/</a></li>
+    </ul>
+    <p>Users can ask about international transfers through the privacy contact. Refusing or withdrawing consent for FCM or Crashlytics international transfers does not prevent access to the Service’s core features. Without FCM consent, Users cannot receive push notifications. Without Crashlytics consent, the Company cannot automatically see a User’s app crash or error information, which may limit incident investigation and debugging.</p>
+    <p>Both SDKs are disabled by default. The Company enables an SDK only after optional consent from an authenticated account is recorded on the server. Users can independently turn each consent on or off in app settings. On withdrawal, the Company unregisters the FCM token or stops Crashlytics collection and disables the corresponding SDK. Withdrawal does not sign Users out or restrict other Service features. FCM is enabled only when device notification permission has been granted in addition to optional consent.</p>
+  </section>
+
+  <section id="en-11" aria-labelledby="en-11-heading">
+    <h2 id="en-11-heading"><span class="n">11.</span> Automatic collection technologies, analytics, and error information</h2>
+    <p>The Company does not use third-party advertising networks or use personal information for personalized advertising. It uses the following tools and first-party features where a User has separately opted in or within the scope of anonymous web usage statistics for nonmembers.</p>
+    <div class="table-wrap" role="region" aria-label="Table · 11. Automatic collection technologies, analytics, and error information" tabindex="0">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Tool or feature</th>
+            <th scope="col">Information processed</th>
+            <th scope="col">Purpose</th>
+            <th scope="col">Retention period</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Firebase Crashlytics (optional consent)</td>
+            <td>Device and app information, crash, abnormal termination and error information, and stack traces</td>
+            <td>Diagnosing issues and improving app stability</td>
+            <td>90 days</td>
+          </tr>
+          <tr>
+            <td>Firebase Cloud Messaging (optional consent)</td>
+            <td>App installation ID, FCM token, and notification delivery and failure information</td>
+            <td>Providing push notifications</td>
+            <td>The Company requests deletion upon sign-out, withdrawal of consent, revocation of device notification permission, deletion of the token or installation ID, or account closure. Google deletes the information in sequence from live and backup systems within 180 days of the request.</td>
+          </tr>
+          <tr>
+            <td>First-party product analytics and feature experiments (optional consent)</td>
+            <td>Limited allowlisted screen and interaction events, and experiment assignment and exposure records (excluding free-form input, original answers, photos, raw payment data, and advertising identifiers)</td>
+            <td>Analyzing usability and product metrics and running feature experiments (A/B tests)</td>
+            <td>Raw behavior, assignment, and exposure records for up to 90 days. On consent withdrawal or account closure, collection stops immediately and the records are deleted within 24 hours. Irreversible aggregated statistics and one derived statistic on account closure not linked to the original account are kept for up to 24 months.</td>
+          </tr>
+          <tr>
+            <td>First-party anonymous nonmember web usage statistics</td>
+            <td>Nonpersistent random session in the browser’s <code>sessionStorage</code> and limited screen and interaction events from a reduced allowlist (raw IP addresses and account identifiers are not stored in the Growth behavior database or application event logs)</td>
+            <td>Measuring the quality of nonmember web visits and compiling acquisition statistics</td>
+            <td>Destroyed after up to 30 days. Retroactive linkage to sign-in accounts and anonymous experiments are prohibited.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p>The browser’s <code>sessionStorage</code> session identifier used for anonymous nonmember web usage statistics is automatically deleted when the browser tab closes. Users can decline this storage through their browser settings to block or clear session storage. The Service currently does not use Firebase Analytics, cookies for third-party advertising, or advertising identifiers (IDFA/AAID). If processing changes because the Company introduces third-party analytics tools or advertising features in the future, it will amend this Policy and notify Users before activating the features.</p>
+  </section>
+
+  <section id="en-12" aria-labelledby="en-12-heading">
+    <h2 id="en-12-heading"><span class="n">12.</span> Procedure and methods for destroying personal information</h2>
+    <p>The Company destroys personal information without delay when its retention period expires or the purpose for processing is achieved.</p>
+    <h3 id="en-12.1">12.1 Destruction procedure</h3>
+    <ol>
+      <li>Identify information that is due for destruction.</li>
+      <li>Separate information that must be kept by law and information to prevent evasion of use restrictions from ordinary membership information.</li>
+      <li>Delete information according to the procedures for each database, cache, log, file storage system, and external processor.</li>
+      <li>For asynchronous deletion, confirm the result and check whether any information remains.</li>
+      <li>Delete information from backups in sequence when the backup retention period expires.</li>
+    </ol>
+    <h3 id="en-12.2">12.2 Destruction methods</h3>
+    <ul>
+      <li>Electronic files and database records are deleted so that they are difficult to recover or reproduce.</li>
+      <li>Display information that must remain in a shared record after account closure is replaced with the label <code>Former user</code>, which does not directly identify the original User.</li>
+      <li>Deletion of profile images and shared photos covers current files, derived files, and storage versions managed by the Company.</li>
+      <li>Paper documents, where applicable, are shredded or incinerated.</li>
+    </ul>
+  </section>
+
+  <section id="en-13" aria-labelledby="en-13-heading">
+    <h2 id="en-13-heading"><span class="n">13.</span> Data subject rights and how to exercise them</h2>
+    <p>Users may exercise the following rights with the Company.</p>
+    <ul>
+      <li>Request access to personal information</li>
+      <li>Request correction or deletion of personal information</li>
+      <li>Request suspension of processing</li>
+      <li>Withdraw consent</li>
+      <li>Close an account</li>
+      <li>Review payment and refund records and processing outcomes</li>
+      <li>Dispute use restrictions and information used to prevent re-registration</li>
+    </ul>
+    <p>Users may exercise their rights through in-app or web settings, by email, by phone, or in writing. The Company verifies the User’s identity or the authorized representative’s authority and handles the request under applicable law. Users can independently change or withdraw the optional FCM and Crashlytics international transfer consents during app sign-in or on the app settings screen. Users can independently change or withdraw the optional product analytics and feature experiment consent during app sign-in or in app or web settings. When consent is withdrawn, the Company records the withdrawal time and applicable wording version and immediately stops the relevant SDK or analytics and experiment collection. When product analytics and feature experiment consent is withdrawn, the Company deletes account-linked raw behavior and experiment records within 24 hours and fixes the experiment on the control variant. For transaction records requested by a former member, the Company verifies the person’s connection to the transaction as described in Section 6.4.</p>
+    <p>For payment and dispute records required by law, shared records that involve the rights of other participants, or information retained on a limited basis to prevent evasion of use restrictions, deletion may be limited to the extent of the retention purpose and period even if deletion is requested. The Company communicates the reason for the limitation and the outcome.</p>
+    <p>The Company currently does not make decisions solely by automated means without human involvement that materially affect a User’s rights or legal position. If it introduces such a feature, it will add details and how to object or request an explanation to this Policy.</p>
+    <h3>Contact for rights requests and inquiries</h3>
+    <ul>
+      <li>Contact person: Yeonghun Jeong</li>
+      <li>Email: <a href="mailto:contact@rootkernel.xyz">contact@rootkernel.xyz</a></li>
+      <li>Phone: 010-2516-1729</li>
+      <li>Address: Himna Shared Office, 1st floor, Seoul 50 Plus Foundation, 36-25 Oryu-ro, Guro-gu, Seoul, Republic of Korea</li>
+    </ul>
+  </section>
+
+  <section id="en-14" aria-labelledby="en-14-heading">
+    <h2 id="en-14-heading"><span class="n">14.</span> Measures to safeguard personal information</h2>
+    <p>The Company takes the following measures to safeguard personal information.</p>
+    <ul>
+      <li>Verification of Firebase authentication tokens and server-side rechecking of membership status</li>
+      <li>Encryption in transit using HTTPS/TLS</li>
+      <li>Least-privilege access controls using Google Cloud IAM and service accounts</li>
+      <li>Separation of administrator, analyst, and ordinary User roles and permissions</li>
+      <li>Private photo storage and download URLs with limited validity</li>
+      <li>Validation of file format, size, and storage path</li>
+      <li>Processing photo uploads so that metadata unnecessary to providing the Service, such as location information, is not stored</li>
+      <li>Separation and access control of purpose-specific one-way transformed values and transformation keys</li>
+      <li>Masking of authentication and membership identifiers in logs and restriction of access permissions</li>
+      <li>Request tracing, rate limiting, and detection of misuse</li>
+      <li>Minimizing the number of personnel who handle personal information, reviewing permissions, and providing security training</li>
+      <li>Managing and supervising processors and operating procedures for responding to personal information breaches</li>
+      <li>Weekly backups and deletion in sequence within 1 year</li>
+    </ul>
+  </section>
+
+  <section id="en-15" aria-labelledby="en-15-heading">
+    <h2 id="en-15-heading"><span class="n">15.</span> Privacy officer and complaint handling</h2>
+    <h3>Privacy officer</h3>
+    <ul>
+      <li>Name: Yeonghun Jeong</li>
+      <li>Organization and title: Chief Executive Officer of Root Kernel</li>
+      <li>Email: <a href="mailto:contact@rootkernel.xyz">contact@rootkernel.xyz</a></li>
+      <li>Phone: 010-2516-1729</li>
+      <li>Address: Himna Shared Office, 1st floor, Seoul 50 Plus Foundation, 36-25 Oryu-ro, Guro-gu, Seoul, Republic of Korea</li>
+    </ul>
+    <p>Use these contact details for inquiries or complaints about personal information processing, for redress, or to exercise privacy rights.</p>
+    <p>For assistance or redress concerning a personal information infringement, contact any of the following organizations.</p>
+    <ul>
+      <li>Personal Information Infringement Report Center: <a href="https://privacy.kisa.or.kr">https://privacy.kisa.or.kr</a>, 118 without an area code</li>
+      <li>Personal Information Dispute Mediation Committee: <a href="https://www.kopico.go.kr">https://www.kopico.go.kr</a>, 1833-6972</li>
+      <li>Supreme Prosecutors’ Office: <a href="https://www.spo.go.kr">https://www.spo.go.kr</a>, 1301 without an area code</li>
+      <li>Korean National Police Agency Cybercrime Reporting System: <a href="https://ecrm.police.go.kr">https://ecrm.police.go.kr</a>, 182 without an area code</li>
+    </ul>
+  </section>
+
+  <section id="en-16" aria-labelledby="en-16-heading">
+    <h2 id="en-16-heading"><span class="n">16.</span> Changes to this Privacy Policy</h2>
+    <p>If the Company amends this Policy, it announces the changes and their effective date before they take effect, on the in-app legal documents screen or the public Privacy Policy page. Changes that materially affect Users’ rights are announced separately in the manner and within the periods prescribed by applicable law.</p>
+    <ul>
+      <li>Publication date: December 1, 2026</li>
+      <li>Effective date: December 1, 2026</li>
+      <li>Previous Privacy Policy: None</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>Root Kernel · Chief Executive Officer Yeonghun Jeong</p>
+    <p>Business registration no. 838-78-00573 · Mail-order business registration no. No. 2026-서울구로-1241 (2026 Seoul Guro 1241)</p>
+    <p><a href="/en/">rootkernel.xyz</a></p>
+  </footer>
+</article>
+
+</main>
+</body>
+</html>

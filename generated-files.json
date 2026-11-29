@@ -105,6 +105,11 @@
   "services/web/index.html",
   "site.webmanifest",
   "sitemap.xml",
+  "sudal/consents/crashlytics-international-transfer/index.html",
+  "sudal/consents/fcm-international-transfer/index.html",
+  "sudal/consents/product-analytics/index.html",
+  "sudal/privacy/index.html",
+  "sudal/terms/index.html",
   "technology/index.html",
   "two-thumbs/privacy/index.html",
   "vendor/three.module.min.js"
