@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember Quest 개인정보처리방침 · Privacy Policy</title>
+<meta name="description" content="루트커널의 Android 앱 Ember Quest 개인정보처리방침입니다. The privacy policy of Ember Quest, an Android app by Root Kernel.">
+<link rel="canonical" href="https://rootkernel.xyz/ember-quest/privacy/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="/favicon.ico">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121314" media="(prefers-color-scheme: dark)">
+<script>
+  // One language at a time: #ko or #en (or a section such as #en-4) in the address, else the browser's language.
+  // Without script both articles show, Korean first.
+  (function () {
+    var root = document.documentElement;
+    function pick() {
+      var m = /^(ko|en)(?:-|$)/.exec(location.hash.slice(1));
+      var lang = m ? m[1] : /^ko\b/i.test(navigator.language || '') ? 'ko' : 'en';
+      root.setAttribute('data-lang', lang);
+      root.lang = lang;
+    }
+    pick();
+    addEventListener('hashchange', function () {
+      pick();
+      if (location.hash === '#ko' || location.hash === '#en') scrollTo(0, 0);
+    });
+  })();
+</script>
+<style>
+  :root { --bg: #ffffff; --fg: #1d1d1f; --muted: #5f6368; --line: #e3e3e6; --panel: #f4f5f6; --accent: #0b7f7a; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #121314; --fg: #e8e8ea; --muted: #a2a5a9; --line: #2c2e31; --panel: #1b1d1f; --accent: #3fd0c9; }
+  }
+  html[data-lang="ko"] #en, html[data-lang="en"] #ko { display: none; }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--bg); color: var(--fg);
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", Pretendard, "Noto Sans KR", "Malgun Gothic", "Segoe UI", Roboto, system-ui, sans-serif;
+    font-size: 16px; line-height: 1.75; word-break: keep-all; overflow-wrap: break-word;
+  }
+  main { max-width: 720px; margin: 0 auto; padding: 40px 20px 72px; }
+  article { scroll-margin-top: 40px; }
+  html:not([data-lang]) article + article { margin-top: 96px; padding-top: 56px; border-top: 1px solid var(--line); }
+  .bar { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: 40px; font-size: 14px; }
+  .brand { color: var(--fg); font-weight: 700; text-decoration: none; }
+  .lang { display: flex; gap: 4px; }
+  .lang a { color: var(--muted); text-decoration: none; padding: 6px 12px; border-radius: 999px; }
+  .lang a[aria-current="true"] { color: var(--fg); background: var(--panel); font-weight: 600; }
+  h1 { font-size: 30px; line-height: 1.3; letter-spacing: -.02em; margin: 0 0 8px; }
+  .meta { color: var(--muted); font-size: 14px; margin: 0 0 32px; }
+  .scope { color: var(--muted); font-size: 14px; }
+  .summary { background: var(--panel); border-radius: 14px; padding: 20px 24px; margin: 28px 0 8px; }
+  .summary h2 { font-size: 16px; margin: 0 0 8px; }
+  .summary ul { margin: 0; }
+  section { scroll-margin-top: 24px; }
+  h2 { font-size: 19px; line-height: 1.45; margin: 44px 0 12px; }
+  h2 .n { color: var(--accent); margin-right: .5em; font-variant-numeric: tabular-nums; }
+  h3 { font-size: 16px; margin: 0 0 8px; }
+  p, ul, dl { margin: 0 0 14px; }
+  ul { padding-left: 1.2em; }
+  li + li { margin-top: 6px; }
+  dl.items { border-top: 1px solid var(--line); }
+  dl.items > div { display: grid; grid-template-columns: 9em 1fr; gap: 4px 20px; padding: 12px 0; border-bottom: 1px solid var(--line); }
+  dl.items dt { font-weight: 600; }
+  dd { margin: 0; }
+  .card { border: 1px solid var(--line); border-radius: 14px; padding: 16px 20px; margin: 0 0 12px; }
+  .card dl { display: grid; grid-template-columns: 6.5em 1fr; gap: 6px 16px; margin: 0; }
+  .card dt { color: var(--muted); }
+  a { color: var(--accent); text-underline-offset: 2px; }
+  footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+  footer p { margin: 0 0 4px; }
+  @media (max-width: 560px) {
+    main { padding-top: 24px; }
+    h1 { font-size: 26px; }
+    dl.items > div, .card dl { grid-template-columns: 1fr; gap: 2px; }
+    .card dd + dt { margin-top: 8px; }
+  }
+  @media print { .lang { display: none; } }
+</style>
+</head>
+<body>
+<main>
+
+<article id="ko" lang="ko">
+  <header>
+    <div class="bar">
+      <a class="brand" href="/">루트커널</a>
+      <nav class="lang" aria-label="언어"><a href="#ko" aria-current="true">한국어</a><a href="#en" lang="en">English</a></nav>
+    </div>
+    <h1>Ember Quest 개인정보처리방침</h1>
+    <p class="meta">시행일 2026년 12월 1일</p>
+  </header>
+
+  <p>루트커널(이하 “회사”)은 Android 앱 Ember Quest(이하 “앱”)를 이용하는 분의 개인정보를 보호합니다. 이 방침은 앱이 다루는 정보와 회사가 받는 정보를 설명합니다.</p>
+  <p class="scope">적용 대상: Google Play로 배포하는 Android 앱 Ember Quest(패키지 xyz.rootkernel.emberquest)</p>
+  <aside class="summary" aria-labelledby="ko-summary">
+    <h2 id="ko-summary">요약</h2>
+    <ul>
+      <li>앱은 개인정보를 수집하지 않습니다.</li>
+      <li>클리어한 스테이지 수만 기기에 저장하며, 이 정보는 기기 밖으로 나가지 않습니다.</li>
+      <li>앱은 Android 권한을 요청하지 않으며 인터넷에 연결하지 않습니다.</li>
+      <li>회원가입·로그인, 광고, 인앱 결제가 없고, 이용 분석·자동 오류 보고 SDK를 비롯한 외부 SDK가 없습니다.</li>
+      <li>정보 화면에서 ‘개인정보처리방침’을 누르면 기기의 브라우저로 이 페이지를 엽니다.</li>
+    </ul>
+  </aside>
+  <section id="ko-1">
+    <h2><span class="n">1</span>기기 안에서 처리하는 정보</h2>
+    <p>앱은 이름, 연락처, 기기 식별자, 위치 같은 개인정보를 수집하지 않습니다. 기기에 저장하는 정보는 다음 한 가지입니다.</p>
+    <dl class="items">
+      <div><dt>스테이지 진행</dt><dd>앱은 공을 튕겨 표적을 밝히는 퍼즐 게임으로, 12개 스테이지를 차례로 엽니다. 다음 스테이지를 열기 위해 클리어한 스테이지 수를 기기의 앱 전용 저장소에 보관합니다. 이 정보는 기기 밖으로 나가지 않으며 회사로 보내지 않습니다.</dd></div>
+    </dl>
+    <p>클리어한 스테이지 수는 스테이지 선택 화면에서 확인할 수 있습니다. 앱 전용 저장소의 진행 상황은 Android 백업과 기기 간 이전에서 제외합니다. Android 설정에서 앱 데이터를 지우거나 앱을 삭제하면 저장된 진행 상황이 지워집니다.</p>
+  </section>
+  <section id="ko-2">
+    <h2><span class="n">2</span>인터넷 연결과 외부 링크</h2>
+    <p>앱은 인터넷에 연결하지 않으며, 회사나 외부 서비스의 서버와 통신하지 않습니다. 게임은 인터넷 연결 없이 이용할 수 있습니다. 회사는 앱과 통신하는 서버를 운영하지 않습니다.</p>
+    <p>정보 화면에서 ‘개인정보처리방침’을 누르면 기기의 브라우저로 이 페이지를 엽니다. 페이지는 브라우저가 불러오며, 이 링크에는 진행 상황이나 추적용 식별자를 덧붙이지 않습니다. 앱에서 기기 밖으로 이어지는 동작은 이것 하나뿐입니다.</p>
+  </section>
+  <section id="ko-3">
+    <h2><span class="n">3</span>앱 권한</h2>
+    <p>앱은 어떤 Android 권한도 요청하지 않습니다. 인터넷 권한이 없으므로 앱은 네트워크에 연결할 수 없습니다.</p>
+    <p>앱은 위치, 카메라, 마이크, 연락처, 사진·파일, 알림, 블루투스 권한도 요청하지 않습니다.</p>
+  </section>
+  <section id="ko-4">
+    <h2><span class="n">4</span>외부 SDK, Google Play와 아동의 이용</h2>
+    <p>앱에는 회원가입·로그인, 광고, 인앱 결제가 없으며, 외부 광고·이용 분석·자동 오류 보고 SDK를 비롯한 제3자 SDK를 포함하지 않습니다.</p>
+    <p>Google Play가 설치와 이용 과정에서 처리하는 정보에는 <a href="https://policies.google.com/privacy?hl=ko">Google 개인정보처리방침</a>이 적용됩니다. 회사는 Google Play Console에서 제공하는 설치 통계와 앱 오류 보고를 앱 품질 개선에 사용할 수 있습니다.</p>
+    <p>앱은 만 13세 미만 아동을 대상으로 하지 않습니다. 앱은 누구에게서도 개인정보를 수집하지 않으므로 아동의 개인정보도 수집하지 않습니다.</p>
+  </section>
+  <section id="ko-5">
+    <h2><span class="n">5</span>이메일 문의로 받는 개인정보</h2>
+    <p>회사에 이메일로 문의하면 보낸 분의 이메일 주소와 이름, 문의 내용을 받아 문의 확인과 답변에 사용합니다. 이 정보는 답변을 마친 날부터 3년 동안 보관합니다.</p>
+    <p>회사는 문의로 받은 개인정보를 판매하거나 제3자에게 제공하지 않습니다. 다만 법령에 특별한 규정이 있거나 법령에 정한 절차에 따른 요구가 있는 경우는 예외입니다. 앱의 외부 링크는 위의 2번에서 설명합니다.</p>
+  </section>
+  <section id="ko-6">
+    <h2><span class="n">6</span>개인정보의 파기</h2>
+    <p>문의 정보의 보유 기간이 끝나면 지체 없이 파기합니다. 전자 파일은 복구할 수 없는 방법으로 지우고, 종이 문서는 분쇄합니다. 법령에 따라 보관해야 하는 정보는 다른 정보와 분리해 그 기간 동안만 보관합니다.</p>
+    <p>기기 안의 스테이지 진행은 위의 1번에 적은 방법으로 지울 수 있습니다.</p>
+  </section>
+  <section id="ko-7">
+    <h2><span class="n">7</span>이용자의 권리와 행사 방법</h2>
+    <ul>
+      <li>이용자는 회사가 처리하는 자신의 개인정보의 열람, 정정·삭제, 처리정지를 요구할 수 있습니다.</li>
+      <li><a href="mailto:contact@rootkernel.xyz">contact@rootkernel.xyz</a>로 요구하면, 요구를 받은 날부터 10일 이내에 조치하고 그 결과를 알려 드립니다.</li>
+      <li>법정대리인이나 위임을 받은 사람도 대신 요구할 수 있습니다.</li>
+      <li>법령에서 보관하도록 정한 정보는 그 기간 동안 삭제를 요구할 수 없습니다.</li>
+      <li>기기의 스테이지 진행은 위의 1번에 적은 방법으로 확인하거나 지울 수 있습니다.</li>
+    </ul>
+    <p><strong>유럽경제지역(EEA)과 영국의 이용자:</strong> 회사는 문의 내용을 답변이라는 정당한 이익을 근거로 처리합니다. 이용자는 열람, 정정, 삭제, 처리 제한, 이동을 요구하거나 처리에 반대할 수 있으며, 거주 국가의 개인정보 감독기관에 민원을 제기할 수 있습니다.</p>
+  </section>
+  <section id="ko-8">
+    <h2><span class="n">8</span>개인정보의 안전성 확보 조치</h2>
+    <ul>
+      <li>앱은 개인정보를 수집하지 않으며, 스테이지 진행은 Android 앱 전용 저장소에 보관합니다.</li>
+      <li>스테이지 진행은 백업과 기기 이전에서 제외하며, 앱은 인터넷 권한이 없어 네트워크로 정보를 보내지 않습니다.</li>
+      <li>회사가 받은 문의 정보는 담당자만 접근할 수 있는 업무용 계정에 보관합니다.</li>
+    </ul>
+  </section>
+  <section id="ko-9">
+    <h2><span class="n">9</span>쿠키 등 자동 수집 장치</h2>
+    <p>앱은 쿠키나 이와 비슷한 자동 수집 장치를 쓰지 않습니다. 이 페이지도 쿠키를 쓰지 않습니다.</p>
+  </section>
+  <section id="ko-10">
+    <h2><span class="n">10</span>개인정보 보호책임자</h2>
+    <p>개인정보 처리에 관한 문의, 불만 처리, 피해 구제는 개인정보 보호책임자에게 연락하시기 바랍니다. 확인 후 답장드립니다.</p>
+    <dl class="items">
+      <div><dt>성명</dt><dd>정영훈</dd></div>
+      <div><dt>직위</dt><dd>대표</dd></div>
+      <div><dt>연락처</dt><dd><a href="mailto:contact@rootkernel.xyz">contact@rootkernel.xyz</a></dd></div>
+    </dl>
+  </section>
+  <section id="ko-11">
+    <h2><span class="n">11</span>권익침해 구제 방법</h2>
+    <p>개인정보 침해를 신고하거나 상담하려면 다음 기관에 문의할 수 있습니다.</p>
+    <ul>
+      <li>개인정보 분쟁조정위원회: (국번 없이) 1833-6972, <a href="https://www.kopico.go.kr">www.kopico.go.kr</a></li>
+      <li>개인정보침해 신고센터: (국번 없이) 118, <a href="https://privacy.kisa.or.kr">privacy.kisa.or.kr</a></li>
+      <li>대검찰청: (국번 없이) 1301, <a href="https://www.spo.go.kr">www.spo.go.kr</a></li>
+      <li>경찰청: (국번 없이) 182, <a href="https://ecrm.police.go.kr">ecrm.police.go.kr</a></li>
+    </ul>
+  </section>
+  <section id="ko-12">
+    <h2><span class="n">12</span>개인정보처리방침의 변경</h2>
+    <p>이 방침은 2026년 12월 1일부터 적용합니다. 방침을 바꿀 때는 시행 7일 전부터 이 페이지에 바뀌는 내용과 시행일을 알립니다.</p>
+  </section>
+  <footer>
+    <p>루트커널 · 대표 정영훈 · 사업자등록번호 838-78-00573 · <a href="mailto:contact@rootkernel.xyz">contact@rootkernel.xyz</a></p>
+    <p><a href="/">rootkernel.xyz</a></p>
+  </footer>
+</article>
+
+<article id="en" lang="en">
+  <header>
+    <div class="bar">
+      <a class="brand" href="/en/">Root Kernel</a>
+      <nav class="lang" aria-label="Language"><a href="#ko" lang="ko">한국어</a><a href="#en" aria-current="true">English</a></nav>
+    </div>
+    <h1>Ember Quest Privacy Policy</h1>
+    <p class="meta">Effective December 1, 2026</p>
+  </header>
+
+  <p>Root Kernel (“we”) protects the personal information of people who use Ember Quest, our Android app (“the app”). This policy explains what the app handles and what we receive.</p>
+  <p class="scope">Applies to: Ember Quest, the Android app distributed on Google Play (package xyz.rootkernel.emberquest)</p>
+  <aside class="summary" aria-labelledby="en-summary">
+    <h2 id="en-summary">At a glance</h2>
+    <ul>
+      <li>The app collects no personal information.</li>
+      <li>It saves only the number of stages you have cleared, on your device, and that never leaves your device.</li>
+      <li>It requests no Android permissions and never connects to the internet.</li>
+      <li>There is no sign-up or sign-in, no advertising and no in-app purchases, and no third-party SDK, including analytics or automatic crash-reporting SDKs.</li>
+      <li>Tapping the Privacy Policy button on the app’s info screen opens this page in your browser.</li>
+    </ul>
+  </aside>
+  <section id="en-1">
+    <h2><span class="n">1</span>Information handled on your device</h2>
+    <p>The app does not collect personal information such as your name, contact details, device identifiers or location. It saves only the following on your device.</p>
+    <dl class="items">
+      <div><dt>Stage progress</dt><dd>The app is a puzzle game in which you bounce a ball to light targets, and it opens its 12 stages in order. To know which stage to open next, it keeps the number of stages you have cleared in app-private storage on your device. This never leaves your device and is not sent to us.</dd></div>
+    </dl>
+    <p>You can see how many stages you have cleared on the stage select screen. Progress in app-private storage is excluded from Android backups and device-to-device transfers. Clearing the app’s data in Android settings or uninstalling the app removes the saved progress.</p>
+  </section>
+  <section id="en-2">
+    <h2><span class="n">2</span>Internet connection and the external link</h2>
+    <p>The app does not connect to the internet and does not communicate with servers run by us or by any external service. The game works without an internet connection. We run no server that the app talks to.</p>
+    <p>Tapping the Privacy Policy button (<span lang="ko">개인정보처리방침</span>) on the app’s info screen opens this page in your device’s browser. The browser loads the page; the link carries no progress data or tracking identifiers. This is the only action in the app that reaches beyond your device.</p>
+  </section>
+  <section id="en-3">
+    <h2><span class="n">3</span>App permissions</h2>
+    <p>The app requests no Android permissions. Without the internet permission, the app cannot connect to the network.</p>
+    <p>The app does not request location, camera, microphone, contacts, photos and files, notifications, or Bluetooth permissions either.</p>
+  </section>
+  <section id="en-4">
+    <h2><span class="n">4</span>Third-party SDKs, Google Play and children</h2>
+    <p>The app has no sign-up or sign-in, no advertising and no in-app purchases, and includes no third-party SDK, such as an advertising, analytics or automatic crash-reporting SDK.</p>
+    <p>The <a href="https://policies.google.com/privacy?hl=en">Google Privacy Policy</a> applies to information Google Play handles during installation and use. We may use install statistics and app error reports provided by Google Play Console to improve app quality.</p>
+    <p>The app is not directed at children under 13. Because it collects no personal information from anyone, it collects none from children.</p>
+  </section>
+  <section id="en-5">
+    <h2><span class="n">5</span>Personal information received through email</h2>
+    <p>If you email us, we receive your email address, name and message to read and answer your inquiry. We retain this information for 3 years after we finish answering.</p>
+    <p>We do not sell personal information received through inquiries or give it to third parties, except where a law specifically provides for it or a request follows the procedure set by law. The app’s external link is described in section 2.</p>
+  </section>
+  <section id="en-6">
+    <h2><span class="n">6</span>Destruction of personal information</h2>
+    <p>When the retention period for an inquiry ends, we destroy the information without delay. We erase electronic files so they cannot be recovered and shred paper records. Information a law requires us to keep is stored apart from other information and only for that period.</p>
+    <p>You can erase stage progress on your device as described in section 1.</p>
+  </section>
+  <section id="en-7">
+    <h2><span class="n">7</span>Your rights</h2>
+    <ul>
+      <li>You can ask to see, correct or delete the personal information we process about you, or ask us to stop processing it.</li>
+      <li>Send your request to <a href="mailto:contact@rootkernel.xyz">contact@rootkernel.xyz</a>. We act on it and tell you the result within 10 days of receiving it.</li>
+      <li>A legal representative or someone you authorize can also make the request for you.</li>
+      <li>We cannot delete information a law requires us to keep until that period ends.</li>
+      <li>You can view or erase stage progress on your device as described in section 1.</li>
+    </ul>
+    <p><strong>If you are in the European Economic Area or the United Kingdom:</strong> we process inquiries on the basis of our legitimate interest in answering them. You may ask us to access, correct, erase, restrict or port your information, or object to its processing, and you may lodge a complaint with the data protection authority where you live.</p>
+  </section>
+  <section id="en-8">
+    <h2><span class="n">8</span>Security measures</h2>
+    <ul>
+      <li>The app collects no personal information and keeps stage progress in Android’s app-private storage.</li>
+      <li>Stage progress is excluded from backups and device transfers, and the app has no internet permission, so it sends nothing over the network.</li>
+      <li>We keep inquiry information in work accounts accessible only to the people who handle it.</li>
+    </ul>
+  </section>
+  <section id="en-9">
+    <h2><span class="n">9</span>Cookies</h2>
+    <p>The app uses no cookies or similar automatic collection tools, and this page sets no cookies.</p>
+  </section>
+  <section id="en-10">
+    <h2><span class="n">10</span>Privacy officer</h2>
+    <p>For questions, complaints or remedies about personal information, contact our privacy officer. We reply after reviewing your message.</p>
+    <dl class="items">
+      <div><dt>Name</dt><dd>Yeonghun Jeong</dd></div>
+      <div><dt>Title</dt><dd>Founder &amp; CEO</dd></div>
+      <div><dt>Contact</dt><dd><a href="mailto:contact@rootkernel.xyz">contact@rootkernel.xyz</a></dd></div>
+    </dl>
+  </section>
+  <section id="en-11">
+    <h2><span class="n">11</span>Remedies in Korea</h2>
+    <p>To report an infringement of your personal information or ask for advice, you can contact these Korean agencies:</p>
+    <ul>
+      <li>Personal Information Dispute Mediation Committee: 1833-6972 (in Korea), <a href="https://www.kopico.go.kr">www.kopico.go.kr</a></li>
+      <li>Personal Information Infringement Report Center (KISA): 118 (in Korea), <a href="https://privacy.kisa.or.kr">privacy.kisa.or.kr</a></li>
+      <li>Supreme Prosecutors’ Office: 1301 (in Korea), <a href="https://www.spo.go.kr">www.spo.go.kr</a></li>
+      <li>Korean National Police Agency: 182 (in Korea), <a href="https://ecrm.police.go.kr">ecrm.police.go.kr</a></li>
+    </ul>
+  </section>
+  <section id="en-12">
+    <h2><span class="n">12</span>Changes to this policy</h2>
+    <p>This policy takes effect on December 1, 2026. When we change it, we post the changes and their effective date on this page at least 7 days before they take effect.</p>
+  </section>
+  <footer>
+    <p>Root Kernel · Founder &amp; CEO Yeonghun Jeong · Business Reg. No. 838-78-00573 · <a href="mailto:contact@rootkernel.xyz">contact@rootkernel.xyz</a></p>
+    <p><a href="/en/">rootkernel.xyz</a></p>
+  </footer>
+</article>
+
+</main>
+</body>
+</html>
