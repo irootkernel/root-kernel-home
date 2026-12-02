@@ -6,7 +6,7 @@
 // "15+ years"; AI-SPARK is a patent application, never granted; the financial client is only "a Korean
 // financial institution"; no solo-company or headcount wording and no numbers to boast; the tools are public on
 // GitHub, never "all open source".
-import * as KO from './content.js?v=52f09691b565';
+import * as KO from './content.js?v=56eb8222fe4c';
 
 export const { MAIL, GITHUB, repoUrl, playUrl, LOGO, SVC_KEYS, SCENARIO_AREA, SVC_SLUG_REDIRECT, TOOL_ORDER, RELEASES } = KO;
 export const DEMOS = false;
@@ -100,7 +100,7 @@ export const PRODUCTS = [
   prod('two-thumbs', {
     line: 'An Android app that turns your phone into a Bluetooth keyboard and trackpad',
     note: 'Hold it sideways and type on an iPhone, iPad or Mac with both thumbs. It has no internet permission: what you type goes only to the device you connect over Bluetooth.',
-    desc: 'Turns an Android phone, foldable or tablet into a Bluetooth keyboard and trackpad. Held sideways it is a keyboard for both thumbs; held upright, a phone-style keyboard. The other device needs no app. A number pad and media keys have panels of their own, and the arrow keys, shortcuts and macros are one key away. Korean input is built in. No internet permission, no account, no ads: what you type goes only to the device you connect over Bluetooth. Two Thumbs Pro, one purchase, adds the split keyboard, the trackpad beside the keys and more.',
+    desc: 'Turns an Android phone, foldable or tablet into a Bluetooth keyboard and trackpad. Held sideways it is a keyboard for both thumbs; held upright, a phone-style keyboard. The other device needs no app. A number pad and media keys have panels of their own, and the arrow keys, shortcuts and macros are one key away. Korean input is built in. No internet permission, no account, no ads: what you type goes only to the device you connect over Bluetooth. Dadak Pro, one purchase, adds the split keyboard, the trackpad beside the keys and more.',
   }),
   prod('sudal', {
     line: 'A real-time would-you-rather game that starts conversations',
@@ -158,7 +158,7 @@ export const META = {
   services: 'Root Kernel offers three services',
   openSource: 'Tools Root Kernel builds and uses itself, all public on GitHub. The AI Harness, Aquarium for Codex and Claude Code, covers testing, code review and procedure; the AI Agent tools run, deliberate and dispatch Agents.',
   kernel: 'We do not hand everything to AI. Deterministic work runs as CLI and MCP Tools, and only Non-deterministic work that needs judgment and generation goes to AI/LLMs.',
-  products: 'Two Thumbs · Sudal · Doksuri · Ember Quest. Products Root Kernel builds itself. Two Thumbs is on Google Play; Sudal, Doksuri and Ember Quest are in development.',
+  products: 'Dadak · Sudal · Doksuri · Ember Quest. Products Root Kernel builds itself. Dadak is on Google Play; Sudal, Doksuri and Ember Quest are in development.',
   contactTitle: 'Contact',
   contact: `Write to ${MAIL} and we will reply once we have read it.`,
 };
