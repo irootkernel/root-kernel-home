@@ -63,7 +63,6 @@
     font: inherit; font-size: 15px; font-weight: 600; min-height: 44px; padding: 0 18px; margin: 0;
     border: 0; border-radius: 999px; cursor: pointer; color: var(--fg); background: var(--panel);
   }
-  button.primary { color: var(--bg); background: var(--accent); }
   button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
   .count { margin-left: auto; color: var(--muted); font-size: 14px; font-variant-numeric: tabular-nums; white-space: nowrap; }
   .count.over { color: var(--warn); font-weight: 600; }
@@ -91,7 +90,6 @@
     <div>
       <textarea id="text" rows="4" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" aria-describedby="count"></textarea>
       <div class="row">
-        <button type="button" id="paste" class="primary" hidden><span data-l="ko">붙여넣기</span><span data-l="en" lang="en">Paste</span></button>
         <button type="button" id="clear"><span data-l="ko">지우기</span><span data-l="en" lang="en">Clear</span></button>
         <span class="count" id="count"><span id="used">0</span> / 2,952<span data-l="ko">바이트</span><span data-l="en" lang="en"> bytes</span></span>
       </div>
@@ -733,7 +731,7 @@ var qrcodegen;
   var LIMIT = 2952;   // version 40-L: 2,956 data codewords, less 4 for the ECI designator and the byte header
   var root = document.documentElement;
   var box = document.getElementById('text');
-  var paste = document.getElementById('paste'), clear = document.getElementById('clear');
+  var clear = document.getElementById('clear');
   var count = document.getElementById('count'), used = document.getElementById('used');
   var code = document.getElementById('code'), canvas = document.getElementById('qr');
   var empty = document.getElementById('empty'), over = document.getElementById('over');
@@ -807,20 +805,6 @@ var qrcodegen;
     }
   }
 
-  // Paste where the browser lets the page read the clipboard: its text takes the box's place, so a clipboard without
-  // text empties the box and the code. Elsewhere the button stays hidden, and a refused read changes nothing (pasting
-  // into the box by hand always works)
-  if (navigator.clipboard && typeof navigator.clipboard.readText === 'function') {
-    paste.hidden = false;
-    paste.addEventListener('click', function () {
-      navigator.clipboard.readText().then(function (t) {
-        if (typeof t !== 'string') return;
-        box.value = t;
-        render();
-        code.scrollIntoView({ block: 'nearest' });
-      }, function () {});
-    });
-  }
   clear.addEventListener('click', function () { box.value = ''; render(); });
   box.addEventListener('input', render);
   addEventListener('resize', draw);
