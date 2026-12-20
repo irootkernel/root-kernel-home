@@ -6,9 +6,9 @@
 // time, fast-forward aware, cancellable); cleanup goes through run.defer; and it tolerates being abandoned
 // by run.within(p, maxMs) — each actor is "claimed" by the newest verb, so an older tween that is still
 // running stops writing instead of fighting the new one.
-import { clamp, lerp, sstep, ease, REDUCED } from '../core.js?v=d83f01c07381';
-import { SVC_KEYS, LOGO } from '../content.js?v=d83f01c07381';
-import { DEPTH, travelSeconds, rectAt, fromRect, toRect } from './director.js?v=d83f01c07381';
+import { clamp, lerp, sstep, ease, REDUCED } from '../core.js?v=38d34aa8f5ee';
+import { SVC_KEYS, LOGO } from '../content.js?v=38d34aa8f5ee';
+import { DEPTH, travelSeconds, rectAt, fromRect, toRect } from './director.js?v=38d34aa8f5ee';
 
 /* =========================================================================
    The real adapter.

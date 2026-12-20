@@ -6,7 +6,7 @@
 // "15+ years"; AI-SPARK is a patent application, never granted; the financial client is only "a Korean
 // financial institution"; no solo-company or headcount wording and no numbers to boast; the tools are public on
 // GitHub, never "all open source".
-import * as KO from './content.js?v=d83f01c07381';
+import * as KO from './content.js?v=38d34aa8f5ee';
 
 export const { MAIL, GITHUB, repoUrl, playUrl, LOGO, SVC_KEYS, SCENARIO_AREA, SVC_SLUG_REDIRECT, TOOL_ORDER, RELEASES } = KO;
 export const DEMOS = false;
@@ -53,7 +53,7 @@ export const TRACK = [
   ['2026.06', 'Founded Root Kernel'],
   ['2026.07', 'Ember Quest · selected for the AX support program for game development (round 2)'],
   ['2026.08–12', 'Corporate banking upgrade project at a Korean financial institution'],
-  ['2026.10', 'Released Two Thumbs on Google Play'],
+  ['2026.10', 'Released Dadak on Google Play'],
   ['2026.12–2027.09', 'Next-generation corporate banking project at a Korean financial institution'],
 ];
 

@@ -2,9 +2,9 @@
 // conversation | frame | vertical 6-step rail. Used by the poster / calm tiers and studio.html.
 // runStandalone() is a deliberately small orchestrator for studio.html; the real one is the journey's.
 
-import { esc, bus, Runs, isCancel, setSpeed, getSpeed, REDUCED, clamp, ease } from '../core.js?v=d83f01c07381';
-import { PROCEDURE, COPY, toolLabel } from '../content.js?v=d83f01c07381';
-import { createTicker } from '../log.js?v=d83f01c07381';
+import { esc, bus, Runs, isCancel, setSpeed, getSpeed, REDUCED, clamp, ease } from '../core.js?v=38d34aa8f5ee';
+import { PROCEDURE, COPY, toolLabel } from '../content.js?v=38d34aa8f5ee';
+import { createTicker } from '../log.js?v=38d34aa8f5ee';
 
 /* ---------- layout ---------- */
 

@@ -3,8 +3,8 @@
 // Messages are never deleted: older ones fold behind an "이전 기록 N줄" toggle.
 // Every delay goes through the caller's Run (core.js), so Esc / restart cancel cleanly.
 
-import { mk, rnd, rand, REDUCED, isNarrow } from './core.js?v=d83f01c07381';
-import { SPEAKER } from './content.js?v=d83f01c07381';
+import { mk, rnd, rand, REDUCED, isNarrow } from './core.js?v=38d34aa8f5ee';
+import { SPEAKER } from './content.js?v=38d34aa8f5ee';
 
 /* ---------- streaming ---------- */
 
