@@ -3,10 +3,10 @@
 // test → build, ▸▸ 3배, depth);
 // this adds the swap with #gauge, the COPY.skip jump (after the human gate only), the rework caption
 // ("rework · r2 · Podway record") and a depth read-out that follows the camera while the world runs.
-import { mk, bus } from '../core.js?v=56eb8222fe4c';
-import { COPY } from '../content.js?v=56eb8222fe4c';
-import { mountRail } from '../studio/standalone.js?v=56eb8222fe4c';
-import { hideOverlay } from '../world/labels.js?v=56eb8222fe4c';
+import { mk, bus } from '../core.js?v=d83f01c07381';
+import { COPY } from '../content.js?v=d83f01c07381';
+import { mountRail } from '../studio/standalone.js?v=d83f01c07381';
+import { hideOverlay } from '../world/labels.js?v=d83f01c07381';
 
 const fmt = (m) => (m < -0.5 ? `+${Math.round(-m).toLocaleString('en-US')} m` : m < 0.5 ? '0 m' : `−${Math.round(m).toLocaleString('en-US')} m`);
 

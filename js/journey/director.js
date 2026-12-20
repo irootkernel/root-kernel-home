@@ -6,7 +6,7 @@
 // the world chunk: it is useless without three.js, so it stays off the first-paint path.
 //
 // No three.js import here (this module is on the first-paint path).
-import { clamp, ease, isNarrow, REDUCED } from '../core.js?v=56eb8222fe4c';
+import { clamp, ease, isNarrow, REDUCED } from '../core.js?v=d83f01c07381';
 
 // route depths (meters; negative = above the surface)
 export const DEPTH = { company: 0, services: 200, tools: 4000, kernel: 10935, products: -40 };

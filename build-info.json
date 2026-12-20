@@ -1,7 +1,7 @@
 {
   "site": "root-kernel",
   "generation": "v5",
-  "assetVersion": "56eb8222fe4c",
+  "assetVersion": "d83f01c07381",
   "threeVersion": "08fd7545d13d",
   "routes": [
     "/",
@@ -64,15 +64,15 @@
   "sitemap": 40,
   "versionedSpecifiers": 81,
   "sourceSha256": {
-    "src/index.html": "23262718f38f2374953caa323516c51eeb6f0a34edaa734ad7badb827f496a27",
-    "src/index.en.html": "92761d3eba4d6418053419d1c05cd0a4f2f490f8fe3e59eab911b996da8972bf",
+    "src/index.html": "aa3f18bb4d098cb1b2e76cca19a87e07d813abcd73c39133bc3477b764623cb7",
+    "src/index.en.html": "7ab2688b9143a9b564a1aa61083d3d10bd84cd0dc2f33a5ef0e6e4073ceef2fc",
     "src/css/base.css": "67f21ce05532292ba04e68e98f3e55787f4e53f6587c1ac7e2abcc674d49baa8",
     "src/css/journey.css": "853ef7d387b43b2aa892ad08cdea6184f9e7bff1a65699496e420eafb57eb8d8",
     "src/css/sites.css": "77da632d0c89d3e4c897d5bec1444268d87afbdd2f2480919a10824649988610",
     "src/css/strengths.css": "1bd502bbf43eba176dfee4838ba5401b6f4eb917655f357d44935a279e495e00",
     "src/css/studio.css": "0615252025fbf67de45ac0cfe4fb254a023c5e26278ad4a373a9069f4d7ce674",
-    "src/js/content.en.js": "18f95a5d403dc3484abe4c84ce44063a7f4780e9f2bea108db552ccb48216336",
-    "src/js/content.js": "7c88007748a38b3426fd71b2598eacaa4a32de8a343b98a8e4b7a595d983f073",
+    "src/js/content.en.js": "ce2f5728be7c4955ac635cf157b9e57fdf174f706d0912f1ee052854f5aebc60",
+    "src/js/content.js": "b83eab102e764ab16018f752ab8fd6097a48e950621e1553e8bc18688c71d439",
     "src/js/core.js": "9bf169166a39cf0b05fa47f8a3f3ba620414bc60e35070547f19f2191a085ba6",
     "src/js/intro.js": "4f3330c44e20d5a7898f65ba71addf4e1498b4bfc55e8507d69dd1de265d95c2",
     "src/js/journey/adapter.js": "b59a9760e2c075f8a62d62a22359b5a4fa84e9245bd40eb27e565ce2a0b9af9f",

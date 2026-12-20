@@ -68,7 +68,7 @@ export const FOUNDER_PROFILE = [
 ];
 
 // Guardrails: never name or hint the financial client beyond "국내 금융권".
-export const CLIENT_LABEL = '국내 금융권 기업뱅킹 고도화 Project 참여(2026.08–12)';
+export const CLIENT_LABEL = '국내 금융권 기업뱅킹 차세대 프로젝트 참여(2026.12–2027.09)';
 // AI-SPARK is always "출원", never "등록".
 export const AI_SPARK = 'AI-SPARK 국내 특허 출원(2026.04)';
 
@@ -78,8 +78,9 @@ export const TRACK = [
   ['2026.04', 'AI-SPARK 국내 특허 출원'],
   ['2026.06', '루트커널 설립'],
   ['2026.07', 'Ember Quest · 게임제작환경 AX 지원사업 2차 선정'],
-  ['2026.08–12', '국내 금융권 기업뱅킹 고도화 Project 참여'],
+  ['2026.08–12', '국내 금융권 기업뱅킹 고도화 프로젝트 참여'],
   ['2026.10', 'Two Thumbs Google Play 출시'],
+  ['2026.12–2027.09', '국내 금융권 기업뱅킹 차세대 프로젝트 참여'],
 ];
 
 // The four things people can hire Root Kernel for. Key order == lantern index at −200 m.
@@ -288,7 +289,7 @@ export const COPY = {
       make: '회사마다 다른 결재선과 권한, 이미 쌓인 데이터를 반영해 설계합니다. 신청하는 사람과 승인하는 사람의 화면과 권한을 나눠 구현합니다.',
       scope: '인사·근태 · 전자결재 · 재고·구매 · 회계 연동 · Cloud·DB 인프라',
       deliver: '승인한 Spec · 동작하는 시스템 · Test 기록 · Review 반영 목록 · 운영 안내',
-      basis: '대표는 SAP Labs Korea에서 SAP HANA 코어와 클라우드 DB 인프라를 개발했습니다. 현재 국내 금융권 기업뱅킹 고도화 Project에 참여하고 있습니다(2026.08–12).',
+      basis: '대표는 SAP Labs Korea에서 SAP HANA 코어와 클라우드 DB 인프라를 개발했습니다. 현재 국내 금융권 기업뱅킹 차세대 프로젝트에 참여하고 있습니다(2026.12–2027.09).',
     },
     ax: {
       make: 'AI Agent는 정해진 범위 안에서만 일하고, 모르는 질문은 추측하지 않고 사람에게 넘깁니다. 개발팀에는 Spec·Test·Review·승인 절차를 갖춘 AI Harness를 도입하고, 실제 작업 한 건으로 교육합니다.',

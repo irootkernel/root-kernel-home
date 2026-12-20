@@ -6,7 +6,7 @@
 // "15+ years"; AI-SPARK is a patent application, never granted; the financial client is only "a Korean
 // financial institution"; no solo-company or headcount wording and no numbers to boast; the tools are public on
 // GitHub, never "all open source".
-import * as KO from './content.js?v=56eb8222fe4c';
+import * as KO from './content.js?v=d83f01c07381';
 
 export const { MAIL, GITHUB, repoUrl, playUrl, LOGO, SVC_KEYS, SCENARIO_AREA, SVC_SLUG_REDIRECT, TOOL_ORDER, RELEASES } = KO;
 export const DEMOS = false;
@@ -43,7 +43,7 @@ export const FOUNDER_PROFILE = [
   { k: 'Certificates', v: 'CKA · CKAD (2022)' },
 ];
 
-export const CLIENT_LABEL = 'Corporate banking upgrade project at a Korean financial institution (2026.08–12)';
+export const CLIENT_LABEL = 'Next-generation corporate banking project at a Korean financial institution (2026.12–2027.09)';
 export const AI_SPARK = 'AI-SPARK · Korean patent application (2026.04)';
 
 export const TRACK = [
@@ -54,6 +54,7 @@ export const TRACK = [
   ['2026.07', 'Ember Quest · selected for the AX support program for game development (round 2)'],
   ['2026.08–12', 'Corporate banking upgrade project at a Korean financial institution'],
   ['2026.10', 'Released Two Thumbs on Google Play'],
+  ['2026.12–2027.09', 'Next-generation corporate banking project at a Korean financial institution'],
 ];
 
 // The three service areas, in content.js's order. "Product" is the visitor's own product (the site's own products
@@ -143,7 +144,7 @@ export const COPY = {
       make: 'Every company has its own approval lines, permissions and existing data, and we design around them. Requesters and approvers get separate screens and permissions.',
       scope: 'HR · attendance · e-approval · inventory · purchasing · accounting integration · Cloud · DB infrastructure',
       deliver: 'Approved Spec · working system · test records · review changes · operations guide',
-      basis: 'Our founder developed the SAP HANA core and cloud DB infrastructure at SAP Labs Korea, and is now on a corporate banking upgrade project at a Korean financial institution (2026.08–12).',
+      basis: 'Our founder developed the SAP HANA core and cloud DB infrastructure at SAP Labs Korea, and is now on a next-generation corporate banking project at a Korean financial institution (2026.12–2027.09).',
     },
     ax: {
       make: 'Our AI Agents work only within a defined scope and hand questions they cannot answer to a person instead of guessing. For development teams, we introduce an AI Harness with Spec, test, review and approval steps, and train the team on a real task.',
